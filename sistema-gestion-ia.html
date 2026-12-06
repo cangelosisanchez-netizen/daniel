@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestión de IA · ISO/IEC 42001 — Dr. Daniel Horacio Cangelosi Sánchez</title>
+  <meta name="description" content="Qué es un Sistema de Gestión de Inteligencia Artificial (SGIA) bajo la norma ISO/IEC 42001 y cómo acompaño a organizaciones a implementarlo y auditarlo.">
+  <link rel="canonical" href="https://cangelosisanchez.com/sistema-gestion-ia.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --tinta: #0A1A2F; --tinta-2: #1F4E79; --papel: #FFFFFF; --papel-2: #F2F2F2;
+      --celeste: #D9EAF7; --gris: #111111; --gris-2: #3A4350; --gris-suave: #E0E4E8;
+      --titular: "Playfair Display", Georgia, "Times New Roman", serif;
+      --texto: Georgia, "Times New Roman", serif;
+      --sans: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { font-family:var(--texto); background:var(--papel); color:var(--gris); line-height:1.62; -webkit-font-smoothing:antialiased; }
+    a { color:var(--tinta-2); }
+    a:hover { color:var(--tinta); }
+    .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+    .saltar { position:absolute; left:-999px; top:8px; background:var(--tinta); color:#fff; padding:0.6rem 1rem; font-family:var(--sans); z-index:200; }
+    .saltar:focus { left:8px; }
+
+    nav { position:sticky; top:0; z-index:100; background:var(--tinta); border-bottom:3px solid var(--tinta-2); padding:0 6%; height:62px; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+    .nav-logo { font-family:var(--titular); color:#fff; font-size:1.05rem; font-weight:700; text-decoration:none; letter-spacing:-0.015em; }
+    .nav-logo:hover { color:var(--celeste); }
+    .nav-volver { color:rgba(255,255,255,0.85); font-family:var(--sans); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; }
+    .nav-volver:hover { color:#fff; }
+
+    section { padding:4.2rem 6%; border-bottom:1px solid var(--tinta); }
+    .ancho { max-width:1100px; margin:0 auto; }
+    .etiqueta { font-family:var(--sans); font-size:0.68rem; letter-spacing:0.26em; text-transform:uppercase; color:var(--tinta-2); margin-bottom:0.6rem; font-weight:600; }
+    h1 { font-family:var(--titular); font-size:clamp(2.2rem,5vw,4rem); color:var(--tinta); font-weight:700; line-height:1; letter-spacing:-0.025em; margin-bottom:1.4rem; }
+    h2 { font-family:var(--titular); font-size:clamp(1.6rem,3vw,2.4rem); color:var(--tinta); font-weight:700; letter-spacing:-0.022em; line-height:1.08; margin-bottom:1.6rem; padding-bottom:0.8rem; border-bottom:3px double var(--tinta); }
+    h3 { font-family:var(--titular); font-size:1.25rem; color:var(--tinta); line-height:1.2; margin-bottom:0.7rem; }
+    p.lead { font-size:1.12rem; max-width:720px; color:var(--gris-2); }
+
+    .btn { display:inline-block; padding:0.85rem 1.8rem; border:1px solid var(--tinta); color:var(--tinta); background:transparent; text-decoration:none; font-family:var(--sans); font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:600; transition:background 0.2s, color 0.2s, border-color 0.2s; }
+    .btn:hover { background:var(--tinta); color:#fff; }
+    .btn.solido { background:var(--tinta); color:#fff; }
+    .btn.solido:hover { background:var(--tinta-2); border-color:var(--tinta-2); }
+    .btn:focus-visible, a:focus-visible { outline:3px solid var(--tinta-2); outline-offset:3px; }
+    .nota { font-family:var(--sans); font-size:0.85rem; color:var(--gris-2); margin-top:0.9rem; }
+
+    /* HERO */
+    #inicio { padding-top:4.5rem; padding-bottom:4.5rem; }
+    .hero-sello { display:inline-block; font-family:var(--sans); font-size:0.72rem; letter-spacing:0.24em; text-transform:uppercase; color:var(--tinta-2); border-bottom:1px solid var(--tinta); padding-bottom:0.8rem; margin-bottom:1.6rem; }
+    .hero-acciones { margin-top:2rem; }
+
+    /* DEFINICIÓN */
+    #que-es { background:var(--papel-2); }
+    .definicion { display:grid; grid-template-columns:1.3fr 1fr; gap:3rem; align-items:start; }
+    .definicion blockquote { font-family:var(--titular); font-size:clamp(1.2rem,2.2vw,1.6rem); color:var(--tinta); line-height:1.3; border-left:4px solid var(--tinta-2); padding-left:1.4rem; }
+    .definicion ul { list-style:none; font-family:var(--sans); font-size:0.95rem; }
+    .definicion li { padding:0.75rem 0; border-bottom:1px solid var(--gris-suave); }
+    .definicion li strong { color:var(--tinta); }
+
+    /* GRILLAS */
+    .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); }
+    .grid-4 { display:grid; grid-template-columns:repeat(4,1fr); }
+    .col { padding:0 1.6rem; border-right:1px solid var(--gris-suave); }
+    .col:first-child { padding-left:0; }
+    .col:last-child { border-right:none; padding-right:0; }
+    .col ul { list-style:none; font-size:0.98rem; }
+    .col li { padding:0.45rem 0 0.45rem 1rem; position:relative; }
+    .col li::before { content:""; position:absolute; left:0; top:1.05rem; width:6px; height:6px; background:var(--tinta-2); }
+    .num { font-family:var(--titular); font-size:2.4rem; font-weight:800; color:var(--tinta-2); line-height:1; margin-bottom:0.6rem; }
+    .icono { width:30px; height:30px; color:var(--tinta-2); margin-bottom:0.8rem; }
+
+    /* PROCESO */
+    #proceso { background:var(--tinta); color:#fff; }
+    #proceso h2 { color:#fff; border-color:rgba(255,255,255,0.45); }
+    #proceso .etiqueta { color:var(--celeste); }
+    #proceso h3 { color:#fff; }
+    #proceso .col { border-color:rgba(255,255,255,0.18); }
+    #proceso .num { color:var(--celeste); }
+    #proceso p { color:rgba(255,255,255,0.86); }
+
+    /* SOBRE MÍ */
+    .sobre { display:grid; grid-template-columns:260px 1fr; gap:3rem; align-items:start; }
+    .sobre img { width:100%; border:1px solid var(--gris-suave); display:block; }
+    .sobre ul { list-style:none; margin-top:1.4rem; font-family:var(--sans); font-size:0.92rem; }
+    .sobre li { padding:0.6rem 0; border-bottom:1px solid var(--gris-suave); }
+
+    /* CTA */
+    #diagnostico { background:var(--celeste); text-align:center; }
+    #diagnostico h2 { border-bottom:none; padding-bottom:0; margin-bottom:1rem; }
+    #diagnostico p.lead { margin:0 auto; }
+    .cta-acciones { margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+
+    footer { background:var(--tinta); color:rgba(255,255,255,0.8); padding:2rem 6%; font-family:var(--sans); font-size:0.82rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; }
+    footer a { color:#fff; text-decoration:none; margin-left:1.2rem; }
+    footer a:first-child { margin-left:0; }
+    footer a:hover { text-decoration:underline; color:#fff; }
+
+    @media (max-width: 900px) {
+      .definicion, .sobre { grid-template-columns:1fr; }
+      .sobre img { max-width:260px; }
+      .grid-3, .grid-4 { grid-template-columns:1fr; row-gap:2rem; }
+      .col { padding:0 0 1.6rem; border-right:none; border-bottom:1px solid var(--gris-suave); }
+      #proceso .col { border-color:rgba(255,255,255,0.18); }
+      .col:last-child { border-bottom:none; }
+    }
+    @media (min-width: 901px) and (max-width: 1100px) { .grid-4 { grid-template-columns:repeat(2,1fr); row-gap:2rem; } .grid-4 .col:nth-child(2) { border-right:none; } .grid-4 .col:nth-child(3) { padding-left:0; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <nav aria-label="Principal">
+    <a class="nav-logo" href="index.html">Dr. Cangelosi Sánchez</a>
+    <a class="nav-volver" href="index.html">← Volver al sitio principal</a>
+  </nav>
+
+  <main id="contenido">
+
+    <!-- HERO -->
+    <section id="inicio">
+      <div class="ancho">
+        <span class="hero-sello">Sistemas de Gestión de IA · ISO/IEC 42001</span>
+        <h1>Inteligencia artificial con reglas claras</h1>
+        <p class="lead">Acompaño a empresas, medios y universidades a ordenar el uso de la inteligencia artificial bajo la norma ISO/IEC 42001: menos riesgos legales y operativos, decisiones que se pueden auditar y supervisión humana en cada etapa.</p>
+        <div class="hero-acciones">
+          <a class="btn solido" href="#diagnostico">Solicitar diagnóstico inicial</a>
+          <p class="nota">Sesión de 30 minutos, sin cargo, para directivos y responsables de área.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ ES -->
+    <section id="que-es" aria-labelledby="t-que-es">
+      <div class="ancho">
+        <p class="etiqueta">Conceptos básicos</p>
+        <h2 id="t-que-es">¿Qué es un Sistema de Gestión de IA?</h2>
+        <div class="definicion">
+          <blockquote>Un Sistema de Gestión de Inteligencia Artificial (SGIA) es el conjunto de políticas, roles, procesos y controles con que una organización decide cómo usa la IA, evalúa sus riesgos y rinde cuentas de sus resultados.</blockquote>
+          <ul>
+            <li><strong>La norma:</strong> ISO/IEC 42001:2023 establece los requisitos para implementar, mantener y mejorar de forma continua un SGIA.</li>
+            <li><strong>Para quién:</strong> cualquier organización que desarrolle, provea o simplemente use herramientas de IA.</li>
+            <li><strong>Qué ordena:</strong> la política de IA, el inventario de sistemas en uso, la evaluación de riesgos e impactos y la supervisión humana.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIESGOS -->
+    <section id="riesgos" aria-labelledby="t-riesgos">
+      <div class="ancho">
+        <p class="etiqueta">Diagnóstico</p>
+        <h2 id="t-riesgos">Qué arriesga una organización que usa IA sin gobernanza</h2>
+        <p class="lead" style="margin-bottom:2.4rem;">El uso no autorizado o desordenado de herramientas de IA por parte de los equipos (conocido como Shadow AI) genera vulnerabilidades en tres frentes.</p>
+        <div class="grid-3">
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 006 0L7 7zm10 0l-3 7a3 3 0 006 0l-3-7z"/></svg>
+            <h3>Legales y reputacionales</h3>
+            <ul>
+              <li>Exposición de información confidencial de la organización y de sus clientes.</li>
+              <li>Posibles infracciones de propiedad intelectual y derechos de autor.</li>
+              <li>Responsabilidad ante decisiones automatizadas con sesgos o discriminatorias.</li>
+            </ul>
+          </article>
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2m0 8v2"/></svg>
+            <h3>Económicos y operativos</h3>
+            <ul>
+              <li>Errores de los modelos en precios, logística o evaluaciones de crédito.</li>
+              <li>Gasto en licencias duplicadas o en herramientas no autorizadas.</li>
+              <li>Menor competitividad en licitaciones y contratos que exigen garantías de privacidad.</li>
+            </ul>
+          </article>
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19c8 0 14-6 14-15C10 4 5 9 5 15v4zm0 0l7-7"/></svg>
+            <h3>Ambientales y de sostenibilidad</h3>
+            <ul>
+              <li>Consumo energético innecesario por procesamiento redundante en la nube.</li>
+              <li>Dificultad para informar el impacto del uso de IA en los reportes de sostenibilidad (ESG).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPIOS -->
+    <section id="principios" aria-labelledby="t-principios">
+      <div class="ancho">
+        <p class="etiqueta">Enfoque</p>
+        <h2 id="t-principios">Gobernar la IA no es frenarla</h2>
+        <p class="lead" style="margin-bottom:2.4rem;">Un SGIA define quién decide, con qué datos y bajo qué controles. Tres principios guían mi trabajo.</p>
+        <div class="grid-3">
+          <article class="col">
+            <h3>Supervisión humana</h3>
+            <p>La IA sugiere; una persona capacitada valida la decisión final. Cada uso queda definido con su responsable (lo que se conoce como <em>human in the loop</em>).</p>
+          </article>
+          <article class="col">
+            <h3>Protección de los datos</h3>
+            <p>Criterios y procedimientos para que la información confidencial no salga del control de la organización ni se use para entrenar modelos externos.</p>
+          </article>
+          <article class="col">
+            <h3>Valor estratégico</h3>
+            <p>Una gestión documentada y auditable que la organización puede mostrar a clientes, inversores y organismos de control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" aria-labelledby="t-proceso">
+      <div class="ancho">
+        <p class="etiqueta">Cómo trabajo</p>
+        <h2 id="t-proceso">Tres etapas, a la medida de cada organización</h2>
+        <div class="grid-3">
+          <article class="col">
+            <div class="num">01</div>
+            <h3>Diagnóstico</h3>
+            <p>Relevamiento de las herramientas de IA en uso, de quién las usa y con qué datos, y del grado de madurez de la organización.</p>
+          </article>
+          <article class="col">
+            <div class="num">02</div>
+            <h3>Diseño e implementación</h3>
+            <p>Política de IA, roles y responsabilidades, inventario de sistemas, evaluación de riesgos e impactos y capacitación de los equipos.</p>
+          </article>
+          <article class="col">
+            <div class="num">03</div>
+            <h3>Auditoría interna</h3>
+            <p>Verificación del cumplimiento de los requisitos de la norma ISO/IEC 42001 y plan de mejora continua.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTORES -->
+    <section id="sectores" aria-labelledby="t-sectores">
+      <div class="ancho">
+        <p class="etiqueta">Sectores</p>
+        <h2 id="t-sectores">Gobernanza de IA según el desafío de cada sector</h2>
+        <div class="grid-4">
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 21V5a1 1 0 011-1h8a1 1 0 011 1v16M14 9h5a1 1 0 011 1v11M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
+            <h3>Empresas</h3>
+            <p>Proteger la propiedad intelectual y escalar el uso de IA con procesos alineados a ISO/IEC 42001.</p>
+          </article>
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            <h3>PyMEs y distribuidores</h3>
+            <p>Ordenar la operación, reducir fallas y asegurar que las herramientas de IA justifiquen su costo.</p>
+          </article>
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8"/></svg>
+            <h3>Radios y medios</h3>
+            <p>Verificar contenidos automatizados, proteger los derechos sobre voces y audio y cuidar la credibilidad.</p>
+          </article>
+          <article class="col">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg>
+            <h3>Universidades e instituciones</h3>
+            <p>Establecer un marco ético e institucional para la docencia, la investigación y la gestión.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" aria-labelledby="t-sobre">
+      <div class="ancho sobre">
+        <img src="dr-daniel-horacio-cangelosi-sanchez.jpg" alt="Dr. Daniel Horacio Cangelosi Sánchez" loading="lazy" decoding="async">
+        <div>
+          <p class="etiqueta">Quién lo acompaña</p>
+          <h2 id="t-sobre">Dr. Daniel Horacio Cangelosi Sánchez</h2>
+          <p class="lead">Soy Doctor en Educación, Auditor Interno en Sistema de Gestión en Inteligencia Artificial ISO 42001:2023 y Diplomado en Gestión de Inteligencia Artificial ISO 42001:2023 (G-CERTi LATAM). Trabajo con directivos y equipos para que la incorporación de la inteligencia artificial sea ordenada, segura y verificable.</p>
+          <ul>
+            <li>Investigador Colaborador · Centro Nacional de Inteligencia Artificial (CENIA), Chile</li>
+            <li>Miembro activo · Instituto Legal Tech, Universidad Católica de Córdoba</li>
+            <li>Capacitador en inteligencia artificial para empresarios · Instituto Legal Tech, Universidad Católica de Córdoba</li>
+            <li>Ponencia: "El iceberg de la inteligencia artificial: gobernanza operativa, impacto ecológico y dilemas éticos bajo la ISO/IEC 42001:2023" (2026)</li>
+          </ul>
+          <p style="margin-top:1.4rem;"><a href="index.html" style="font-family:var(--sans); font-weight:600;">Ver trayectoria completa →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="diagnostico" aria-labelledby="t-cta">
+      <div class="ancho">
+        <h2 id="t-cta">Empiece por un diagnóstico</h2>
+        <p class="lead">Solicite una sesión inicial de 30 minutos para conocer el estado del uso de IA en su organización y los primeros pasos para ordenarlo.</p>
+        <div class="cta-acciones">
+          <a class="btn solido" href="mailto:cangelosisanchez@gmail.com?subject=Diagn%C3%B3stico%20inicial%20%C2%B7%20Sistema%20de%20Gesti%C3%B3n%20de%20IA%20ISO%2FIEC%2042001">Solicitar por correo</a>
+          <a class="btn" href="https://wa.me/5492616295351?text=Hola%20Dr.%20Cangelosi%2C%20quisiera%20solicitar%20un%20diagn%C3%B3stico%20sobre%20Sistema%20de%20Gesti%C3%B3n%20de%20IA." target="_blank" rel="noopener" aria-label="Solicitar por WhatsApp (se abre en una pestaña nueva)">Solicitar por WhatsApp</a>
+        </div>
+        <p class="nota">Sin cargo y sin compromiso.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Dr. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina</span>
+    <span><a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a><a href="https://www.linkedin.com/in/cangelosi-sanchez/" target="_blank" rel="noopener">LinkedIn</a><a href="index.html">Sitio principal</a></span>
+  </footer>
+</body>
+</html>
