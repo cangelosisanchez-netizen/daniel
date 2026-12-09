@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr. Daniel Horacio Cangelosi Sánchez — Inclusive Education and Artificial Intelligence</title>
+  <title>Dr. Daniel Horacio Cangelosi Sánchez · AI management, education and inclusion</title>
   <meta name="description" content="PhD in Education with 40 years of experience in inclusive education, visual impairment, public policy and artificial intelligence applied to education, working with institutions in 19 countries. President of Fundación SalEduDis.">
   <meta name="author" content="Dr. Daniel Horacio Cangelosi Sánchez">
   <meta name="keywords" content="inclusive education, artificial intelligence in education, public policy, Latin America, Argentina, Fundación SalEduDis, CENIA, disability, teacher training, human rights">
@@ -77,7 +77,7 @@
     .nav-links a { color:rgba(255,255,255,0.82); text-decoration:none; font-family:var(--sans); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; white-space:nowrap; transition:color 0.2s; padding:4px 0; border-bottom:1px solid transparent; }
     .nav-links a:hover { color:#FFFFFF; border-bottom-color:var(--celeste); }
 
-    /* HERO — front page */
+    /* HERO · front page */
     #inicio { min-height:100vh; background:var(--papel); display:grid; grid-template-columns:1.1fr 1fr; align-items:center; padding:96px 6% 4rem; gap:3.5rem; border-bottom:1px solid var(--tinta); }
     .hero-texto h1 { font-family:var(--titular); font-size:clamp(2.1rem,4.4vw,3.9rem); color:var(--tinta); font-weight:700; line-height:0.98; letter-spacing:-0.025em; margin-bottom:0.7rem; }
     .hero-titulo { color:var(--rojo); font-family:var(--sans); font-size:0.72rem; letter-spacing:0.24em; text-transform:uppercase; margin-bottom:1.4rem; padding-bottom:0.9rem; border-bottom:1px solid var(--tinta); display:inline-block; }
@@ -129,7 +129,7 @@
     .dato-label { font-family:var(--sans); font-size:0.66rem; text-transform:uppercase; letter-spacing:0.18em; color:var(--rojo); display:block; margin-bottom:0.3rem; }
     .dato-valor { font-size:0.94rem; color:var(--tinta); }
 
-    /* CREDENCIALES — plancha de papel tramado (tono suave) */
+    /* CREDENCIALES · plancha de papel tramado (tono suave) */
     #credenciales { background:var(--celeste); }
     #credenciales.oscuro h2 { color:var(--tinta); border-color:var(--tinta); }
     #credenciales .etiqueta { color:var(--rojo); }
@@ -145,7 +145,7 @@
     .cred-nombre { color:var(--tinta); font-size:0.96rem; font-family:var(--titular); font-weight:700; letter-spacing:-0.01em; margin-bottom:0.25rem; }
     .cred-sub { color:var(--gris); font-family:var(--sans); font-size:0.74rem; letter-spacing:0.04em; }
 
-    /* CREDENCIALES v2 — destacado + pestañas + logos */
+    /* CREDENCIALES v2 · destacado + pestañas + logos */
     .cred-hero { display:grid; grid-template-columns:auto 1fr auto; gap:1.6rem; align-items:center; background:var(--blanco); border:1px solid var(--tinta); border-left:6px solid var(--tinta-2); padding:1.6rem 1.8rem; margin-bottom:2.2rem; }
     .cred-hero-sello { width:74px; height:74px; display:flex; align-items:center; justify-content:center; background:var(--tinta); color:#FFFFFF; font-family:var(--titular); font-size:1.7rem; font-weight:700; }
     .cred-hero-tag { display:block; font-family:var(--sans); font-size:0.66rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--tinta-2); margin-bottom:0.35rem; font-weight:600; }
@@ -475,56 +475,279 @@
     .idiomas a { color:var(--tinta-2); text-decoration:none; padding:0.35rem 0.2rem; border-bottom:1px solid transparent; }
     .idiomas a:hover { border-bottom-color:var(--tinta-2); }
     .idiomas a[aria-current="page"] { color:var(--tinta); font-weight:600; border-bottom-color:var(--tinta); }
+
+    /* ===== REDISEÑO 2026-12 ===== */
+    .hero-identidad { font-family:var(--sans); font-size:0.8rem; letter-spacing:0.04em; color:var(--tinta-2); margin:0 0 1.6rem; max-width:56ch; }
+    #inicio h1 { font-size:clamp(2rem,4.2vw,3.6rem); max-width:18ch; }
+    .hero-figura { margin:0; max-width:400px; width:100%; justify-self:center; }
+    .hero-figura img { width:100%; height:auto; display:block; border:1px solid var(--gris-suave); }
+    .leyenda-ia { font-family:var(--sans); font-size:0.72rem; letter-spacing:0.04em; color:#4A4A4A; margin-top:0.45rem; }
+    .oscuro .leyenda-ia { color:rgba(255,255,255,0.85); }
+    @media(max-width:768px){
+      .hero-figura { max-width:none; }
+      .hero-figura img { aspect-ratio:4/5; object-fit:cover; object-position:center 8%; max-height:62vh; }
+    }
+    .bajada { font-size:1.05rem; max-width:70ch; margin:-0.6rem 0 2rem; }
+    .tarjetas { display:grid; gap:1.1rem; grid-template-columns:repeat(3,1fr); list-style:none; }
+    .tarjetas.cinco { grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); }
+    .tarjeta { background:var(--blanco); border:1px solid var(--gris-suave); border-top:4px solid var(--tinta-2); padding:1.4rem 1.3rem 1.5rem; display:flex; flex-direction:column; }
+    .tarjeta h3 { font-family:var(--titular); font-size:1.14rem; font-weight:700; line-height:1.22; color:var(--tinta); margin-bottom:0.6rem; }
+    .tarjeta p { font-size:0.95rem; line-height:1.55; }
+    .tarjeta .publico { font-family:var(--sans); font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tinta-2); font-weight:600; margin-bottom:0.5rem; }
+    .tarjeta .rotulo-t { font-family:var(--sans); font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--tinta-2); font-weight:600; margin:0.9rem 0 0.25rem; }
+    .tarjeta .dato-t { font-family:var(--titular); font-weight:700; font-size:1.04rem; line-height:1.3; color:var(--tinta); margin-bottom:0.7rem; }
+    .tarjeta .mas { margin-top:auto; padding-top:0.9rem; font-family:var(--sans); font-size:0.78rem; font-weight:600; }
+    .tarjeta-img { margin:-1.4rem -1.3rem 1rem; aspect-ratio:4/3; overflow:hidden; background:var(--papel-2); }
+    .tarjeta-img img { width:100%; height:100%; object-fit:cover; display:block; }
+    .cierre { font-family:var(--titular); font-weight:700; font-size:clamp(1.15rem,1.9vw,1.5rem); line-height:1.35; color:var(--tinta); max-width:44ch; margin:2.2rem 0 1.2rem; }
+    .acciones { margin-top:1.8rem; display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem 1.2rem; }
+    .acciones .btn { margin:0; }
+    .enlace-flecha { font-family:var(--sans); font-size:0.85rem; font-weight:600; }
+    #problema { background:var(--papel-2); }
+    #metodo { background:var(--blanco); }
+    .fases { list-style:none; counter-reset:fase; display:grid; grid-template-columns:repeat(3,1fr); gap:2.2rem; position:relative; }
+    .fase { counter-increment:fase; background:var(--papel-2); border:1px solid var(--tinta); padding:1.5rem 1.4rem 1.6rem; position:relative; }
+    .fase:not(:last-child)::after { content:"\2192"; position:absolute; right:-1.75rem; top:50%; transform:translateY(-50%); font-size:1.6rem; color:var(--tinta-2); font-family:var(--sans); }
+    .fase-nombre { font-family:var(--sans); font-size:0.74rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--tinta-2); font-weight:700; margin-bottom:0.4rem; }
+    .fase h3 { font-family:var(--titular); font-size:1.25rem; font-weight:700; color:var(--tinta); line-height:1.2; margin-bottom:1rem; padding-bottom:0.7rem; border-bottom:1px solid var(--tinta); }
+    .fase dl { margin:0; }
+    .fase dt { font-family:var(--sans); font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tinta-2); font-weight:600; margin-top:0.8rem; }
+    .fase dd { margin:0.2rem 0 0; font-size:0.94rem; line-height:1.5; }
+    .fase dd p + p { margin-top:0.5rem; }
+    .inclusivo { margin-top:2.4rem; background:var(--celeste); border-left:6px solid var(--tinta-2); padding:1.4rem 1.6rem; max-width:900px; font-size:1rem; }
+    .inclusivo strong { color:var(--tinta); }
+    .nota-menor { font-family:var(--sans); font-size:0.8rem; color:#3A3A3A; margin-top:1rem; max-width:80ch; }
+    #confianza { background:var(--celeste); }
+    #confianza { padding-bottom:0; }
+    .logos-banda { background:var(--tinta); margin:2.6rem -6vw 0; padding:2rem 0 2.4rem; overflow:hidden; }
+    .logos-banda .carrusel-pausa { margin:0 6% 0.4rem; }
+    #formacion { background:var(--blanco); }
+    .linea-info { font-family:var(--sans); font-size:0.88rem; color:var(--tinta); margin-top:1.4rem; }
+    .linea-info strong { font-weight:700; }
+    .idioma-trabajo { font-family:var(--sans); font-size:0.95rem; font-weight:600; color:var(--tinta); background:var(--celeste); border-left:4px solid var(--tinta-2); padding:0.7rem 1rem; margin-top:1rem; display:inline-block; }
+    .temas { margin-top:2.4rem; }
+    .temas h3 { font-family:var(--sans); font-size:0.78rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--tinta); font-weight:600; padding-bottom:0.45rem; border-bottom:1px solid var(--tinta); margin-bottom:0.8rem; }
+    .temas ol { padding-left:1.4rem; }
+    .temas li { padding:0.35rem 0; font-family:var(--titular); font-weight:700; color:var(--tinta); }
+    .bloque-cierre { margin-top:2.6rem; background:var(--tinta); color:#FFFFFF; padding:1.8rem 2rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 2rem; }
+    .bloque-cierre h3 { font-family:var(--titular); font-size:1.3rem; color:#FFFFFF; margin-bottom:0.3rem; }
+    .bloque-cierre p { color:rgba(255,255,255,0.9); }
+    .bloque-cierre .btn { border-color:#FFFFFF; color:var(--tinta); background:#FFFFFF; margin:0; }
+    .bloque-cierre .btn:hover { background:var(--celeste); color:var(--tinta); }
+    #inclusion { background:var(--papel-2); }
+    .respaldo { margin-top:2rem; }
+    .respaldo ul { list-style:none; border-top:3px double var(--tinta); max-width:860px; }
+    .respaldo li { padding:0.7rem 0; border-bottom:1px solid var(--gris-suave); font-family:var(--titular); font-weight:700; color:var(--tinta); }
+    .fundacion { margin-top:2rem; display:flex; flex-wrap:wrap; gap:1rem 1.6rem; align-items:center; background:var(--blanco); border:1px solid var(--tinta); padding:1.3rem 1.5rem; max-width:860px; }
+    .fundacion img { width:80px; height:auto; }
+    .fundacion p { flex:1 1 300px; }
+    #sobre-mi { background:var(--blanco); }
+    .bio { max-width:78ch; }
+    .bio p { margin-bottom:1.05rem; font-size:1.02rem; }
+    .bio p:first-child::first-letter { font-family:var(--titular); font-weight:700; float:left; font-size:3.6rem; line-height:0.82; padding:0.06em 0.12em 0 0; color:var(--tinta); }
+    .desplegables { margin-top:2.2rem; border-top:3px double var(--tinta); }
+    .desplegable { border-bottom:1px solid var(--tinta); }
+    .desplegable > summary { list-style:none; cursor:pointer; padding:1.1rem 2.6rem 1.1rem 0; position:relative; font-family:var(--titular); font-weight:700; font-size:clamp(1.05rem,1.7vw,1.3rem); color:var(--tinta); }
+    .desplegable > summary::-webkit-details-marker { display:none; }
+    .desplegable > summary::after { content:"+"; position:absolute; right:0.4rem; top:50%; transform:translateY(-50%); font-family:var(--sans); font-size:1.6rem; color:var(--tinta-2); }
+    .desplegable[open] > summary::after { content:"\2212"; }
+    .desplegable > summary:focus-visible { outline:3px solid var(--tinta-2); outline-offset:2px; }
+    .desplegable-cuerpo { padding:0.4rem 0 2.2rem; }
+    .desplegable-cuerpo .inv-intro { margin-bottom:1.6rem; }
+    .paises-txt { margin:1rem 0 0; font-size:0.98rem; }
+    .paises-txt p { margin-bottom:0.4rem; }
+    .leyenda-mapa { display:flex; gap:1.4rem; font-family:var(--sans); font-size:0.8rem; margin:0 0 0.6rem; color:var(--tinta); }
+    .leyenda-mapa span::before { content:""; display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:0.4rem; vertical-align:-1px; }
+    .leyenda-mapa .lp::before { background:var(--tinta); }
+    .leyenda-mapa .lv::before { background:#FFFFFF; border:3px solid #5B8DB8; }
+    .mapa-claro { background:var(--tinta); padding:0.6rem; margin-bottom:1rem; }
+    .mapa-claro .mapa-wrap { margin:0; border-color:rgba(255,255,255,0.25); }
+    .mapa-wrap .m-virt .marca { fill:#7FB2DD; }
+    .mapa-lista button.m-pres { color:var(--tinta); border-color:var(--tinta); background:var(--blanco); }
+    .mapa-lista button.m-virt { color:var(--tinta); border:1px dashed #1F4E79; background:var(--celeste); }
+    .mapa-lista button:hover, .mapa-lista button[aria-pressed="true"] { background:var(--tinta) !important; color:#FFFFFF !important; }
+    .mapa-lista button:focus-visible { outline:3px solid var(--tinta-2); }
+    .formacion-lista { list-style:none; border-top:1px solid var(--gris-suave); }
+    .formacion-lista li { padding:0.65rem 0; border-bottom:1px solid var(--gris-suave); font-size:0.98rem; color:var(--tinta); }
+    .con-foto { display:grid; grid-template-columns:1.5fr 1fr; gap:2.2rem; align-items:start; }
+    .con-foto figure { margin:0; }
+    .con-foto img, .foto-real img { width:100%; height:auto; display:block; border:1px solid var(--gris-suave); }
+    figcaption { font-family:var(--sans); font-size:0.78rem; color:#3A3A3A; margin-top:0.5rem; line-height:1.45; }
+    .medio-nuevo { background:var(--celeste); border-left:4px solid var(--tinta-2); padding:1rem 1.2rem; margin-bottom:1.6rem; font-size:1rem; color:var(--tinta); max-width:860px; }
+    .foto-real { max-width:560px; margin:0 0 2rem; }
+    #recursos { background:var(--papel-2); }
+    .libro-prep { display:grid; grid-template-columns:auto 1fr; gap:2rem; align-items:start; background:var(--blanco); border:1px solid var(--tinta); padding:1.6rem; margin-bottom:2.6rem; max-width:980px; }
+    .libro-prep img { width:170px; border:1px solid var(--gris-suave); }
+    .libro-prep h3 { font-family:var(--titular); font-size:1.45rem; color:var(--tinta); line-height:1.15; margin-bottom:0.3rem; }
+    .libro-prep .sub { font-family:var(--titular); font-style:italic; color:var(--tinta-2); margin-bottom:0.8rem; }
+    .estado { display:inline-block; background:var(--tinta-2); color:#FFFFFF; font-family:var(--sans); font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; padding:0.25rem 0.6rem; margin:0.8rem 0 1rem; font-weight:600; }
+    .sub-h { font-family:var(--sans); font-size:0.78rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--tinta); font-weight:600; padding-bottom:0.45rem; border-bottom:1px solid var(--tinta); margin:0 0 1.4rem; }
+    .publicados { display:grid; grid-template-columns:repeat(2,minmax(0,220px)) 1fr; gap:2rem; align-items:start; }
+    .form-breve { margin-top:1rem; max-width:460px; }
+    .form-breve[hidden] { display:none; }
+    .campo { display:flex; flex-direction:column; gap:0.3rem; margin-bottom:0.9rem; text-align:left; }
+    .campo label, .campo legend { font-family:var(--sans); font-size:0.82rem; font-weight:600; color:inherit; }
+    .campo input, .campo select, .campo textarea { font:inherit; font-size:1rem; padding:0.6rem 0.7rem; border:1px solid #5A6470; background:#FFFFFF; color:var(--gris); width:100%; }
+    .campo input:focus-visible, .campo select:focus-visible, .campo textarea:focus-visible { outline:3px solid var(--tinta-2); outline-offset:1px; }
+    .campo [aria-invalid="true"] { border:2px solid #B00020; }
+    .err { font-family:var(--sans); font-size:0.8rem; color:#B00020; font-weight:600; }
+    .oscuro .err, #contacto .err { color:#FFD6DC; }
+    .privacidad { font-family:var(--sans); font-size:0.78rem; margin-top:0.5rem; }
+    fieldset.campo { border:none; padding:0; }
+    .casillas { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0.35rem 1rem; }
+    .casillas label { font-weight:400; display:flex; gap:0.5rem; align-items:center; }
+    .casillas input { width:auto; }
+    #contacto { text-align:left; }
+    #contacto h2 { margin:0 0 1.2rem; max-width:none; }
+    #contacto .bajada { color:rgba(255,255,255,0.88); margin:0 0 2rem; }
+    .contacto-grid { display:grid; grid-template-columns:1.5fr 1fr; gap:3rem; align-items:start; }
+    #contacto .campo label, #contacto .campo legend { color:#FFFFFF; }
+    .dos-col { display:grid; grid-template-columns:1fr 1fr; gap:0 1rem; }
+    .canales { list-style:none; }
+    .canales li { padding:0.8rem 0; border-bottom:1px solid rgba(255,255,255,0.25); color:#FFFFFF; font-family:var(--sans); font-size:0.92rem; }
+    .canales .k { display:block; font-size:0.68rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--rojo-claro); margin-bottom:0.2rem; }
+    .canales a { color:#FFFFFF; }
+    #contacto .idioma-trabajo { background:rgba(255,255,255,0.1); color:#FFFFFF; border-left-color:var(--celeste); }
+    #contacto .privacidad { color:rgba(255,255,255,0.85); margin:0.6rem 0 0; }
+    #contacto .social-links { justify-content:flex-start; }
+    .form-resumen:empty { display:none; }
+    .form-resumen { background:#FFFFFF; color:#B00020; border:2px solid #B00020; padding:0.7rem 1rem; margin-bottom:1rem; font-family:var(--sans); font-size:0.88rem; font-weight:600; }
+    @media(max-width:1000px){
+      .fases, .tarjetas { grid-template-columns:1fr; }
+      .fase:not(:last-child)::after { content:"\2193"; right:auto; left:50%; top:auto; bottom:-2rem; transform:translateX(-50%); }
+      .con-foto, .contacto-grid, .publicados, .libro-prep { grid-template-columns:1fr; }
+
+    }
+    @media(max-width:560px){ .dos-col, .casillas { grid-template-columns:1fr; } }
+    html.a11y-hc .fase, html.a11y-hc .tarjeta { border-color:#FFFFFF !important; }
+    html.a11y-hc .leyenda-ia, html.a11y-hc figcaption { color:#FFFFFF !important; }
+    #confianza #logros { margin:2.6rem -6vw 0; padding:2.4rem 6vw 2rem; }
+    .logros-h { font-family:var(--titular); font-size:clamp(1.3rem,2.2vw,1.8rem); color:#FFFFFF; font-weight:700; padding-bottom:0.6rem; margin-bottom:1.4rem; border-bottom:3px double rgba(255,255,255,0.45); }
+    #confianza #logros + .logos-banda { margin-top:0; border-top:1px solid rgba(255,255,255,0.2); }
+    .bio-orcid { margin-top:0.4rem; }
+    .guia { background:var(--tinta); border-color:var(--tinta); color:#FFFFFF; }
+    .guia h3 { color:#FFFFFF; }
+    .guia .sub { color:var(--celeste); }
+    .guia .estado { background:var(--celeste); color:var(--tinta); margin-top:0; }
+    .guia .btn.solido { background:#FFFFFF; color:var(--tinta); border-color:#FFFFFF; margin:0.4rem 0 0; }
+    .guia .btn.solido:hover { background:var(--celeste); }
+    .guia .peso { text-transform:none; letter-spacing:0; font-weight:400; }
+    .guia-tapa { width:170px; aspect-ratio:3/4; background:#FFFFFF; color:var(--tinta); border-top:10px solid var(--tinta-2); padding:1rem 0.9rem; display:flex; flex-direction:column; gap:0.7rem; }
+    .guia-tapa span { font-family:var(--sans); font-size:0.58rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--tinta-2); font-weight:600; }
+    .guia-tapa strong { font-family:var(--titular); font-size:1.1rem; line-height:1.15; }
+    @media(max-width:1000px){ .guia-tapa { display:none; } }
   </style>
 </head>
 <body>
-<a class="saltar" href="#inicio">Skip to content</a>
+<a class="saltar" href="#principal">Skip to content</a>
 <div class="progreso" aria-hidden="true"><span id="progreso"></span></div>
 
 <nav aria-label="Main">
   <span class="nav-logo">Dr. Cangelosi Sánchez</span>
   <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-barras" aria-hidden="true"></span>Menu</button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#actualidad">News</a></li>
-    <li><a href="#perfil">Profile</a></li>
-    <li><a href="#credenciales">Credentials</a></li>
-    <li><a href="#gobernanza-ia">AI Governance</a></li>
-    <li><a href="#servicios">Services</a></li>
-    <li><a href="#libros">Books</a></li>
-    <li><a href="#investigacion">Research</a></li>
-    <li><a href="#distinciones">Awards</a></li>
-    <li><a href="#red">Network</a></li>
+    <li><a href="#metodo">Method</a></li>
+    <li><a href="#formacion">Training</a></li>
+    <li><a href="#inclusion">Inclusion</a></li>
+    <li><a href="#sobre-mi">About</a></li>
+    <li><a href="#recursos">Resources</a></li>
     <li><a href="#contacto">Contact</a></li>
   </ul>
 </nav>
 
-<!-- HERO -->
+<main id="principal">
+<!-- 1. PORTADA -->
 <header id="inicio">
   <div class="hero-texto">
     <p class="idiomas"><span class="sr-only">Language: </span><a href="index.html" hreflang="es" lang="es">Español</a> · <a href="index-en.html" hreflang="en" lang="en" aria-current="page">English</a> · <a href="index-it.html" hreflang="it" lang="it">Italiano</a></p>
-    <p class="hero-titulo">PhD in Education · <span class="rota" id="rota" aria-hidden="true">inclusive education</span><span class="sr-only">inclusive education, visual impairment, public policy and artificial intelligence applied to education</span></p>
-    <h1>Daniel Horacio<br>Cangelosi Sánchez</h1>
-    <p class="hero-gancho">When technology moves faster than institutions, method is needed.</p>
-    <p class="hero-bajada">40 years of experience in education and work with institutions in 19 countries across America, Europe and Asia. Today I support governments, universities and companies in adopting artificial intelligence responsibly, under ISO/IEC 42001.</p>
-    <a href="sistema-gestion-ia.html" class="btn solido">AI Management System</a>
-    <a href="#servicios" class="btn">Inclusive education</a>
-    <a href="https://saledudis.github.io/fundacionsaledudis/" target="_blank" rel="noopener" class="btn">Fundación SalEduDis</a>
+    <h1>Managing AI isn't the expensive part. Improvising with it is.</h1>
+    <p class="hero-bajada">I help small and medium-sized organizations use artificial intelligence with clear rules, controlled risks and inclusion criteria, through a management system based on ISO/IEC 42001.</p>
+    <p class="hero-identidad">Dr. Daniel Cangelosi Sánchez · PhD in Education · Trained as an ISO/IEC 42001 internal auditor</p>
+    <a href="#contacto" class="btn solido">Request a proposal</a>
+    <a href="#metodo" class="btn">See the method</a>
     <div class="hero-cifras">
       <div class="hero-cifra"><span class="num" data-n="40">40</span><span class="lbl">years of experience</span></div>
       <div class="hero-cifra"><span class="num" data-n="19">19</span><span class="lbl">countries</span></div>
       <div class="hero-cifra"><span class="num" data-n="260">260</span><span class="lbl">training activities</span></div>
     </div>
   </div>
-  <div class="hero-imgs">
-    <img src="dr-daniel-horacio-cangelosi-sanchez.jpg" alt="Dr. Daniel Horacio Cangelosi Sánchez" class="hero-img-principal">
-  </div>
+  <figure class="hero-figura">
+    <img src="portada_web.jpg" alt="Portrait of Dr. Daniel Cangelosi Sánchez generated with artificial intelligence from real photographs." width="900" height="1200" fetchpriority="high">
+    <figcaption class="leyenda-ia">AI-generated image.</figcaption>
+  </figure>
 </header>
 
-<!-- LOGROS DESTACADOS -->
-<section id="logros">
-  <p class="etiqueta">What supports my work</p>
-  <h2>Key achievements</h2>
-  <div class="logros-grid">
+<!-- 2. EL PROBLEMA -->
+<section id="problema">
+  <h2>Does any of this sound familiar?</h2>
+  <ul class="tarjetas">
+    <li class="tarjeta"><h3>Your team already uses AI, but nobody has set the rules.</h3><p>Everyone picks their own tools. There are no shared criteria and no record of what is used, for what, or who is accountable.</p></li>
+    <li class="tarjeta"><h3>Sensitive data is going into tools your organization doesn't control.</h3><p>Student, patient, case-file or press-source data ends up on public platforms, with no clarity on where it is stored or who can see it.</p></li>
+    <li class="tarjeta"><h3>AI-assisted decisions go out without review.</h3><p>Reports, client replies or hiring shortlists go out without human oversight. That opens the door to errors, bias and the exclusion of people with disabilities.</p></li>
+  </ul>
+  <p class="cierre">Bringing order to AI doesn't mean slowing innovation. It means working with a method.</p>
+  <a href="#metodo" class="btn">See the method</a>
+</section>
+
+<!-- 3. MÉTODO CANGELOSI -->
+<section id="metodo">
+  <h2>The Cangelosi Method: from improvisation to management</h2>
+  <p class="bajada">Three phases you can hire together or separately. Start with the one your organization needs today.</p>
+  <ol class="fases">
+    <li class="fase">
+      <p class="fase-nombre">Phase 1: Understand</p>
+      <h3>Executive workshop: AI with rules</h3>
+      <dl>
+        <dt>Who it is for</dt><dd>Owners and leadership teams</dd>
+        <dt>What it includes</dt><dd>Real uses of AI in your sector, the most common risks and first rules you can apply</dd>
+        <dt>Outcome</dt><dd>A map of how your organization uses AI today and its 3 priority risks</dd>
+        <dt>Duration</dt><dd>4 hours</dd>
+      </dl>
+    </li>
+    <li class="fase">
+      <p class="fase-nombre">Phase 2: Assess</p>
+      <h3>Responsible and inclusive AI assessment</h3>
+      <dl>
+        <dt>Who it is for</dt><dd>Organizations that want to know where they stand</dd>
+        <dt>What it includes</dt><dd>Inventory of tools and uses, gap analysis against ISO/IEC 42001, risk and impact assessment, including the impact on people with disabilities</dd>
+        <dt>Outcome</dt><dd>Executive report and prioritized roadmap</dd>
+        <dt>Duration</dt><dd>3 to 4 weeks</dd>
+      </dl>
+    </li>
+    <li class="fase">
+      <p class="fase-nombre">Phase 3: Govern</p>
+      <h3>AI management system</h3>
+      <dl>
+        <dt>Who it is for</dt><dd>Organizations that want to organize or certify their use of AI</dd>
+        <dt>What it includes</dt><dd><p>Essential: AI policy, roles, procedures and team training.</p><p>Certifiable: all of the above, plus documented controls, impact assessment and preparation for audit and certification.</p></dd>
+        <dt>Outcome</dt><dd>A working management system, ready for audit</dd>
+        <dt>Duration</dt><dd>Depends on the size of the organization</dd>
+      </dl>
+    </li>
+  </ol>
+  <p class="inclusivo"><strong>With an inclusive lens.</strong> In both the assessment and the management system, the impact assessment considers how AI-assisted decisions affect people with disabilities. I bring the judgment of 40 years of work in inclusive education and disability.</p>
+  <p class="nota-menor">I implement the system; I do not certify it. Certification is granted by an independent body, as good practice under the standard requires.</p>
+  <div class="acciones">
+    <a href="#contacto" class="btn solido">Request a proposal</a>
+    <a href="sistema-gestion-ia.html" class="enlace-flecha">See the method in detail (in Spanish) <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- 4. POR QUÉ CONFIAR (PENDIENTE 1: título A hasta confirmación; alternativas B "Experiencia que se traduce en resultados", C "Por qué confiar en este método") -->
+<section id="confianza">
+  <h2>What backs every proposal</h2>
+  <ul class="tarjetas cinco">
+    <li class="tarjeta"><p class="dato-t">Diploma in AI Management ISO/IEC 42001:2023 and Internal Auditor training (G-CERTi LATAM, 2026)</p><p>I work with the international standard, not with homemade recipes.</p></li>
+    <li class="tarjeta"><p class="dato-t">PhD in Education (Universidad Católica de Córdoba, 2023)</p><p>Every assessment rests on method and evidence, not impressions.</p></li>
+    <!-- PENDIENTE 2: nombre oficial del programa con la UCC -->
+    <li class="tarjeta"><p class="dato-t">AI program for business leaders with Universidad Católica de Córdoba (Río Cuarto) and Instituto Legal Tech (UCC)</p><p>I know the questions and timelines of a business executive.</p></li>
+    <li class="tarjeta"><p class="dato-t">260 training activities over 40 years</p><p>I know how to train adult teams so they apply what they learn.</p></li>
+    <li class="tarjeta"><p class="dato-t">Work with institutions in 19 countries</p><p>I adapt every proposal to your organization's reality.</p></li>
+  </ul>
+  <div class="acciones"><a href="#contacto" class="btn solido">Request a proposal</a></div>
+  <div id="logros">
+    <h3 class="logros-h">Key achievements</h3>
+    <div class="logros-grid">
     <article class="logro">
       <div class="logro-big">1 of 11</div>
       <span class="logro-yr">2026 · 2027</span>
@@ -556,530 +779,12 @@
       <div class="logro-desc">Recognition from the city of Esquel. Mayor of Esquel.</div>
     </article>
   </div>
-</section>
-
-<!-- ACTUALIDAD -->
-<section id="actualidad">
-  <p class="etiqueta">What is happening now</p>
-  <h2>Recent activity</h2>
-  <div class="actualidad-grid">
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="programa-ia-aplicada-al-liderazgo-universidad-catolica-de-co.jpg" alt="Artificial intelligence training for business leaders — Instituto Legal Tech, Universidad Católica de Córdoba" style="object-position:center 20%;" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">2026</span>
-        <div class="act-titulo">Artificial intelligence trainer for business leaders</div>
-        <div class="act-desc">Instituto Legal Tech · Universidad Católica de Córdoba · Río Cuarto</div>
-      </div>
-    </div>
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="AI course for older adults — Universidad Nacional de la Patagonia San Juan Bosco" style="object-position:center 30%;" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">2026</span>
-        <div class="act-titulo">Artificial Intelligence teacher for older adults</div>
-        <div class="act-desc">Universidad Nacional de la Patagonia San Juan Bosco, Argentina</div>
-      </div>
-    </div>
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="dr-cangelosi-sanchez-ecd-in-crisis-research-fellow-2026-2027.jpg" alt="Dr. Cangelosi Sánchez — ECD in Crisis Research Fellow 2026-2027" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Distinction 2026</span>
-        <div class="act-titulo">1 of 11 selected from more than 420 applicants</div>
-        <div class="act-desc">ECD in Crisis Research Fellow 2026–2027 · Moving Minds Alliance</div>
-      </div>
-    </div>
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="investigador-colaborador-cenia-chile.jpg" alt="Collaborating Researcher, CENIA Chile" style="object-position:center 18%;" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Affiliation</span>
-        <div class="act-titulo">Collaborating Researcher</div>
-        <div class="act-desc">Centro Nacional de Inteligencia Artificial (CENIA) · Chile</div>
-      </div>
-    </div>
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="investigacion-sobre-ia-generativa-en-la-practica-docente.jpg" alt="Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia" style="object-position:center 40%;" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Research</span>
-        <div class="act-titulo">Teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia (Creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia)</div>
-        <div class="act-desc">Fundación Universitaria San Martín</div>
-      </div>
-    </div>
-    <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="revision-de-tesis-doctorales-universidad-gerardo-barrios-el-.jpg" alt="Evaluation of a graduate thesis project — Universidad Gerardo Barrios, El Salvador" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Academic evaluation</span>
-        <div class="act-titulo">Evaluator of a graduate thesis project</div>
-        <div class="act-desc">Universidad Gerardo Barrios · El Salvador</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="ia-para-decisiones-inteligentes-y-nuevos-ingresos-pami-y-uni.jpg" alt="AI for Smart Decisions and New Income — PAMI and Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Current course</span>
-        <div class="act-titulo">AI for Smart Decisions and New Income (IA para Decisiones Inteligentes y Nuevos Ingresos)</div>
-        <div class="act-desc">Online · PAMI · Universidad Nacional de la Patagonia San Juan Bosco</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="introduccion-a-la-inteligencia-artificial-para-la-vida-cotid.jpg" alt="Introduction to Artificial Intelligence for Everyday Life — Universidad Nacional de la Patagonia San Juan Bosco, Trelew campus" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Current course</span>
-        <div class="act-titulo">Introduction to AI for Everyday Life (Introducción a la IA para la Vida Cotidiana)</div>
-        <div class="act-desc">Universidad Nacional de la Patagonia San Juan Bosco, Trelew campus · Distance learning</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="ponencia-el-iceberg-de-la-inteligencia-artificial-vii-congre.jpg" alt="Paper: El iceberg de la inteligencia artificial — VII Congreso Internacional San Martín Investiga, Colombia" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Paper 2026</span>
-        <div class="act-titulo">“El iceberg de la inteligencia artificial: gobernanza operativa, impacto ecológico y dilemas éticos bajo la ISO/IEC 42001:2023” (The artificial intelligence iceberg: operational governance, ecological impact and ethical dilemmas under ISO/IEC 42001:2023)</div>
-        <div class="act-desc">VII Congreso Internacional San Martín Investiga · Fundación Universitaria San Martín, Colombia</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="ponencia-de-la-paz-total-a-la-guerra-total-2022-2030-junto-a.jpg" alt="Paper: De la paz total a la guerra total en Colombia, 2022-2030, with Dr. Hugo Hernán Ortiz O." loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Paper 2026</span>
-        <div class="act-titulo">“De la paz total a la guerra total en Colombia, 2022-2030” (From total peace to total war in Colombia, 2022-2030)</div>
-        <div class="act-desc">With H. H. Ortiz · VII Congreso Internacional San Martín Investiga · Fundación Universitaria San Martín, Colombia</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="ponente-en-la-conferencia-de-cientificos-latinoamericanos-oa.jpg" alt="Outstanding paper at the 1st Conference of Latin American Scientists, OACIDI" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Distinction</span>
-        <div class="act-titulo">Recognition for the outstanding paper of Block #4: Southern Cone Region</div>
-        <div class="act-desc">1st Conference of Latin American Scientists · OACIDI · 2026</div>
-      </div>
-    </div>
-    <div class="act-card poster">
-      <div class="act-img-wrap">
-        <img src="dr-cangelosi-sanchez-universita-cattolica-del-sacro-cuore-mi.jpg" alt="Dr. Cangelosi Sánchez — Università Cattolica del Sacro Cuore, Milan" loading="lazy" decoding="async">
-      </div>
-      <div class="act-info">
-        <span class="act-badge">Italy · 2025</span>
-        <div class="act-titulo">Università Cattolica del Sacro Cuore, Milan</div>
-        <div class="act-desc">The role of the inclusion support teacher; the Argentine education system</div>
-      </div>
-    </div>
   </div>
-</section>
-
-<!-- PERFIL -->
-<section id="perfil">
-  <p class="etiqueta">Who I am</p>
-  <h2>Professional profile</h2>
-  <div class="perfil-grid">
-    <div class="perfil-texto">
-      <p>I hold a PhD in Education from the Universidad Católica de Córdoba and have 40 years of experience in education, inclusion of people with disabilities and public policy. My career began in 1986 as a literacy teacher and continued as a specialized teacher for blind and low-vision people at Escuela N.º 527 in Esquel, director of Escuela N.º 524 in Puerto Madryn, and Technical School Supervisor of Special Education at the Ministry of Education of Chubut. Between 2022 and 2024 I was Educational Coordinator and Consultant for Perkins School for the Blind.</p>
-      <p>I currently research inclusive education and the use of artificial intelligence in education: I am an ECD in Crisis Research Fellow of Moving Minds Alliance (1 of 11 selected from more than 420 applicants), Collaborating Researcher at Chile's Centro Nacional de Inteligencia Artificial, and Coordinating Researcher at the Fundación Universitaria San Martín (Colombia). I supervise doctoral theses at the Universidad de Cartagena, am an Associate Professor at the Universidad de la Marina Mercante, and chair Fundación SalEduDis. I hold certified training as an Internal Auditor of AI Management Systems (ISO 42001:2023). I have worked with institutions in 19 countries and received the Premio a los Buenos Educadores from the Presidency of the Argentine Nation (2013).</p>
-    </div>
-    <div class="datos-rapidos">
-      <div class="dato"><span class="dato-label">ORCID</span><span class="dato-valor">0000-0002-5291-5750</span></div>
-      <div class="dato"><span class="dato-label">Based in</span><span class="dato-valor">Mendoza, Argentina</span></div>
-      <div class="dato"><span class="dato-label">Experience</span><span class="dato-valor">19 countries · America, Europe and Asia</span></div>
-      <div class="dato"><span class="dato-label">Languages</span><span class="dato-valor">Spanish (native) · Italian (B1) · English (academic reading comprehension)</span></div>
-      <div class="dato"><span class="dato-label">Email</span><span class="dato-valor"><a href="mailto:cangelosisanchez@gmail.com" style="color:var(--azul-acc)">cangelosisanchez@gmail.com</a></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- CREDENCIALES -->
-<section id="credenciales" class="oscuro">
-  <p class="etiqueta">Education, positions and affiliations</p>
-  <h2>Academic and institutional credentials</h2>
-  <p style="color:rgba(255,255,255,0.65); font-size:0.97rem; max-width:680px; margin-bottom:2.5rem;">Training built at the intersection of educational theory, public management and international cooperation.</p>
-
-  <div class="cred-hero">
-    <div class="cred-hero-sello" aria-hidden="true">Dr.</div>
-    <div class="cred-hero-texto">
-      <span class="cred-hero-tag">Highest academic degree</span>
-      <div class="cred-hero-titulo">PhD in Education (Doctor en Educación)</div>
-      <div class="cred-hero-sub">Universidad Católica de Córdoba</div>
-    </div>
-    <img class="cred-hero-logo" src="ucc.png" alt="Universidad Católica de Córdoba" loading="lazy" decoding="async">
-  </div>
-
-  <div class="cred-tabs" role="tablist" aria-label="Credentials">
-    <button type="button" class="cred-tab" role="tab" id="ct-afil" aria-controls="cp-afil" aria-selected="true">Current positions and affiliations <span class="cred-tab-n">10</span></button>
-    <button type="button" class="cred-tab" role="tab" id="ct-tit" aria-controls="cp-tit" aria-selected="false" tabindex="-1">Degrees <span class="cred-tab-n">4</span></button>
-    <button type="button" class="cred-tab" role="tab" id="ct-mast" aria-controls="cp-mast" aria-selected="false" tabindex="-1">Master's programs <span class="cred-tab-n">2</span></button>
-    <button type="button" class="cred-tab" role="tab" id="ct-esp" aria-controls="cp-esp" aria-selected="false" tabindex="-1">Diplomas and certifications <span class="cred-tab-n">5</span></button>
-    <button type="button" class="cred-tab" role="tab" id="ct-eva" aria-controls="cp-eva" aria-selected="false" tabindex="-1">Academic evaluation <span class="cred-tab-n">3</span></button>
-  </div>
-
-  <div class="cred-panel" role="tabpanel" id="cp-afil" aria-labelledby="ct-afil">
-    <div class="afil-grid">
-      <div class="afil-card"><div class="afil-logo"><img src="moving-minds.png" alt="Moving Minds Alliance" loading="lazy" decoding="async"></div><div class="afil-rol">ECD in Crisis Research Fellow</div><div class="afil-inst">Moving Minds Alliance · 2026–2027</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="cenia-chile.png" alt="CENIA" loading="lazy" decoding="async"></div><div class="afil-rol">Collaborating Researcher</div><div class="afil-inst">Centro Nacional de Inteligencia Artificial (CENIA), Chile · 2026–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="logo-fundacion-universitaria-san-martin.png" alt="Fundación Universitaria San Martín" loading="lazy" decoding="async"></div><div class="afil-rol">Coordinating Researcher</div><div class="afil-inst">Fundación Universitaria San Martín, Colombia · 2026–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="cartagena.png" alt="Universidad de Cartagena" loading="lazy" decoding="async"></div><div class="afil-rol">Doctoral Thesis Supervisor</div><div class="afil-inst">Universidad de Cartagena, Colombia. Doctorado en Innovación Educativa y Cultura Digital (PhD program in Educational Innovation and Digital Culture) · 2025–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="marina-mercante.png" alt="Universidad de la Marina Mercante" loading="lazy" decoding="async"></div><div class="afil-rol">Associate Professor</div><div class="afil-inst">Escuela de Negocios y Gobierno, Universidad de la Marina Mercante, Argentina · 2025–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="logo-fundacion-saledudis.png" alt="Fundación SalEduDis" loading="lazy" decoding="async"></div><div class="afil-rol">President</div><div class="afil-inst">Fundación Salud, Educación y Discapacidad (SalEduDis), Argentina · 2022–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="ucc-legal-tech.png" alt="Instituto Legal Tech UCC" loading="lazy" decoding="async"></div><div class="afil-rol">Active member</div><div class="afil-inst">Instituto Legal Tech, Universidad Católica de Córdoba · 2022–present</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="upsb.png" alt="Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async"></div><div class="afil-rol">Artificial Intelligence teacher for older adults</div><div class="afil-inst">Universidad Nacional de la Patagonia San Juan Bosco, Argentina · 2026</div></div>
-      <div class="afil-card"><div class="afil-logo"><img src="ucc-legal-tech.png" alt="Instituto Legal Tech UCC" loading="lazy" decoding="async"></div><div class="afil-rol">Artificial intelligence trainer for business leaders</div><div class="afil-inst">Instituto Legal Tech, Universidad Católica de Córdoba, Río Cuarto · 2026</div></div>
-      <div class="afil-card"><div class="afil-rol">Member</div><div class="afil-inst">Red Latinoamericana y del Caribe en Docencia e Investigación Social · 2022–present</div></div>
-    </div>
-  </div>
-
-  <div class="cred-panel" role="tabpanel" id="cp-tit" aria-labelledby="ct-tit">
-    <ul class="cred-chips">
-      <li>PhD in Education (Doctor en Educación). Universidad Católica de Córdoba, Argentina · 2020–2023</li>
-      <li>Bachelor's degree in Education with a specialization in Learning Disorders (Licenciado en Educación con Mención en Trastornos de Aprendizaje). Universidad Católica del Norte, Chile · 2002–2004</li>
-      <li>Specialized Teacher for Blind and Low-Vision People (Profesor Especializado en Atención de Personas Ciegas y con Baja Visión). ISFD N.º 3, Argentina · 1991–1994</li>
-      <li>Primary School Teacher (Maestro de Escuela Primaria). ISFD N.º 79, Argentina · 1984–1986</li>
-    </ul>
-  </div>
-
-  <div class="cred-panel" role="tabpanel" id="cp-mast" aria-labelledby="ct-mast">
-    <ul class="cred-chips">
-      <li>Maestría Internacional en Cooperación Internacional (International Master's in International Cooperation). ESNECA Business School, Spain. 300 hours. Grade: Notable · 2019</li>
-      <li>Maestría Internacional en Dirección y Gestión de Asociaciones, ONG y otras Entidades sin Ánimo de Lucro (International Master's in Management of Associations, NGOs and other Non-Profit Entities). ESNECA Business School, Spain. 300 hours. Grade: Notable · 2019</li>
-    </ul>
-  </div>
-
-  <div class="cred-panel" role="tabpanel" id="cp-esp" aria-labelledby="ct-esp">
-    <ul class="cred-chips">
-      <li>Internal Auditor of Artificial Intelligence Management Systems ISO 42001:2023. G-CERTi LATAM, Argentina. 12 academic hours · 2026</li>
-      <li>Diploma in Artificial Intelligence Management ISO 42001:2023. G-CERTi LATAM, Argentina. 32 academic hours · 2026</li>
-      <li>PM4R Professional, Agile and Leadership Certification (Project Management for Results). Inter-American Development Bank / doinGlobal. 137 hours · 2021</li>
-      <li>Diploma in Political Science. Universidad Nacional de Tucumán, Argentina · 2019</li>
-      <li>Diploma in Public Policy Design. Universidad Austral, Argentina · 2019</li>
-    </ul>
-  </div>
-
-  <div class="cred-panel" role="tabpanel" id="cp-eva" aria-labelledby="ct-eva">
-    <ul class="cred-chips">
-      <li>Undergraduate and graduate thesis examiner. Universidad Católica de Córdoba · 2024–present</li>
-      <li>Peer reviewer of scientific articles. Revista Diálogos Pedagógicos, Universidad Católica de Córdoba · 2023–present</li>
-      <li>Evaluator of a graduate thesis project. Universidad Gerardo Barrios, El Salvador · 2026</li>
-    </ul>
-  </div>
-
-  <script>
-  (function(){
-    var tabs = Array.prototype.slice.call(document.querySelectorAll('#credenciales .cred-tab'));
-    function activar(t, foco){
-      tabs.forEach(function(b){
-        var on = b === t;
-        b.setAttribute('aria-selected', on ? 'true' : 'false');
-        b.tabIndex = on ? 0 : -1;
-        var p = document.getElementById(b.getAttribute('aria-controls'));
-        if (p) p.hidden = !on;
-      });
-      if (foco) t.focus();
-    }
-    tabs.forEach(function(b, i){
-      b.addEventListener('click', function(){ activar(b, false); });
-      b.addEventListener('keydown', function(e){
-        if (e.key === 'ArrowRight') { e.preventDefault(); activar(tabs[(i + 1) % tabs.length], true); }
-        if (e.key === 'ArrowLeft') { e.preventDefault(); activar(tabs[(i - 1 + tabs.length) % tabs.length], true); }
-      });
-    });
-    if (tabs.length) activar(tabs[0], false);
-  })();
-  </script>
-</section>
-
-<!-- GOBERNANZA IA · ISO 42001 -->
-<section id="gobernanza-ia">
-  <span class="sgia-badge">Diploma in AI Management · Internal Auditor · ISO/IEC 42001:2023</span>
-  <h2 class="sgia-h">Artificial Intelligence without governance is a risk. With an AI Management System, it becomes your greatest competitive advantage.</h2>
-  <p class="sgia-sub">I support boards, business owners and academic authorities in protecting their data, regularizing the use of AI and scaling their operations under the international standard ISO/IEC 42001.</p>
-
-  <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center;">
-    <a class="sgia-btn" href="sistema-gestion-ia.html" style="border:2px solid var(--tinta); box-shadow:none;">Learn what an AI Management System is (in Spanish) <span aria-hidden="true">→</span></a>
-    <a class="sgia-btn" href="sistema-gestion-ia.html#diagnostico" style="background:var(--tinta); color:#FFFFFF; border:2px solid var(--tinta); box-shadow:none;">Request an assessment</a>
-  </div>
-</section>
-
-<!-- SERVICIOS -->
-<section id="servicios">
-  <p class="etiqueta">What I offer</p>
-  <h2>Professional services</h2>
-  <p class="serv-intro">A technical and professional approach with social impact. I provide consulting, training and advisory services in inclusive education, disability, visual health and public education policy.</p>
-  <div class="serv-grid">
-    <div class="serv-card">
-      <div class="serv-roman">I</div>
-      <div class="serv-titulo">AI applied to professional and organizational decision-making</div>
-      <div class="serv-desc">Artificial intelligence training and advice for doctors, lawyers, leaders and business owners: faster decisions, clearer processes, measurable results.</div>
-      <div class="serv-tags">Assessment · Application · Scaling</div>
-    </div>
-    <div class="serv-card">
-      <div class="serv-roman">II</div>
-      <div class="serv-titulo">Training and education programs</div>
-      <div class="serv-desc">Design and delivery of in-person and online programs for teaching staff, school leaders and public policy specialists.</div>
-      <div class="serv-tags">Workshops · Courses · Diplomas</div>
-    </div>
-    <div class="serv-card">
-      <div class="serv-roman">III</div>
-      <div class="serv-titulo">Consulting and advice for institutions</div>
-      <div class="serv-desc">Technical support to assess, design and evaluate inclusive education and disability policies and projects.</div>
-      <div class="serv-tags">Assessment · Design · Evaluation</div>
-    </div>
-    <div class="serv-card">
-      <div class="serv-roman">IV</div>
-      <div class="serv-titulo">Lectures and keynote presentations</div>
-      <div class="serv-desc">Academic and outreach talks at international conferences, seminars and forums on education and rights.</div>
-      <div class="serv-tags">Conferences · Forums · Seminars</div>
-    </div>
-    <div class="serv-card">
-      <div class="serv-roman">V</div>
-      <div class="serv-titulo">Project design and management</div>
-      <div class="serv-desc">Formulation, implementation and monitoring of inclusive education projects with public and international cooperation funding.</div>
-      <div class="serv-tags">Formulation · Management · Monitoring</div>
-    </div>
-  </div>
-</section>
-
-<!-- LIBROS -->
-<section id="libros">
-  <p class="etiqueta">Academic output</p>
-  <h2>Books and publications</h2>
-  <p class="libros-intro">Published books and a work in preparation. Titles are shown in their original language.</p>
-  <div class="libros-grid">
-    <div class="libro-card">
-      <img src="inclusion-educativa-entre-el-apoyo-y-la-negacion-espanol-dr-.jpg" alt="Inclusión educativa: entre el apoyo y la negación — Dr. Daniel Horacio Cangelosi Sánchez" loading="lazy" decoding="async">
-      <div class="libro-titulo">Inclusive education<br>entre el apoyo y la negación</div>
-      <div class="libro-editorial">Visión Jurídica · 2024 · ISBN 978-987-4081-55-1</div>
-    </div>
-    <div class="libro-card">
-      <img src="primero-el-problema-despues-la-tecnologia-guia-practica-de-i.jpg" alt="Primero el problema después la tecnología — Guía práctica de IA para empresarios latinoamericanos" loading="lazy" decoding="async">
-      <div class="libro-titulo">Primero el problema,<br>después la tecnología</div>
-      <div class="libro-editorial">Guía práctica de inteligencia artificial para empresarios latinoamericanos · In preparation, expected 2027</div>
-    </div>
-    <div class="libro-card">
-      <img src="la-integracion-del-nino-discapacitado-visual-daniel-cangelos.jpg" alt="La integración del niño discapacitado visual — Daniel Cangelosi — Noveduc" loading="lazy" decoding="async">
-      <div class="libro-titulo">La integración del niño<br>discapacitado visual</div>
-      <div class="libro-editorial">Noveduc · 2006 · ISBN 978-987-538-176-6</div>
-    </div>
-  </div>
-  <div class="libros-cta">
-    <a href="https://payhip.com/EditorialCangelosiSanchez" target="_blank" rel="noopener" class="btn solido">Visit the publishing store ↗</a>
-  </div>
-</section>
-
-<!-- INVESTIGACIÓN -->
-<section id="investigacion">
-  <p class="etiqueta">Research and academic output</p>
-  <h2>Research that informs policy and practice</h2>
-  <div class="inv-intro">
-    <p>I conduct research on inclusive education, disability, artificial intelligence, public policy and teacher training, several of these studies recognized by national and international bodies.</p>
-    <a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener" aria-label="ORCID profile 0000-0002-5291-5750 (opens in a new tab)"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750</a>
-  </div>
-
-  <h3 class="inv-sub">Ongoing research</h3>
-  <div class="inv-grid uno">
-    <article class="inv-card">
-      <div class="inv-meta"><span>2026</span><span class="inv-live">Ongoing</span></div>
-      <h3>Teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia (Creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia)</h3>
-      <p>Coordinating Researcher.</p>
-      <div class="inv-inst">Fundación Universitaria San Martín · Colombia</div>
-    </article>
-  </div>
-
-  <h3 class="inv-sub">Research with institutional recognition</h3>
-  <div class="inv-grid tres">
-    <article class="inv-card">
-      <div class="inv-meta"><span>2009 · 2011</span><span>Argentina</span></div>
-      <h3>“Retinopatía y prematuridad: realidad y nuevos estudios en la Argentina” (Retinopathy and prematurity: reality and new studies in Argentina)</h3>
-      <p>Hospital Zonal "Andrés Isola" and Escuela N.º 524, Puerto Madryn. Coordinators: Dr. Alejandro Crugley, Prof. María Inés Otero and Lic. Daniel Horacio Cangelosi. Paper submitted to the 13th ICEVI World Conference (Thailand, 2010).</p>
-      <div class="inv-premio">Statement of approval · Argentine Chamber of Deputies (2010)</div>
-    </article>
-    <article class="inv-card">
-      <div class="inv-meta"><span>2011 · 2012</span><span>Chubut, Argentina</span></div>
-      <h3>“El abandono de niños con limitación visual de 0 a 3 años en la ciudad de Puerto Madryn” (Dropout of visually impaired children aged 0 to 3 in the city of Puerto Madryn)</h3>
-      <div class="inv-premio">Ministerio de Educación de Chubut</div>
-    </article>
-    <article class="inv-card">
-      <div class="inv-meta"><span>Esquel</span><span>Argentina · Chile · Malaysia</span></div>
-      <h3>“Rendimiento escolar en niños con déficit de percepción visual” (School performance in children with visual perception deficits)</h3>
-      <p>Presented in Santiago, Chile (2005) and at the 12th World Conference on Visual Impairment, Kuala Lumpur (2006); selected for the 8th World Blindness Congress, Korea (2007).</p>
-      <div class="inv-premio">Declaration of Municipal Interest · Honorable Concejo Deliberante de Esquel (2006)</div>
-    </article>
-  </div>
-
-  <h3 class="inv-sub">Other relevant research</h3>
-  <div class="inv-grid tres">
-    <article class="inv-card">
-      <div class="inv-meta"><span>2020 · 2021</span><span>Completed</span></div>
-      <h3>Prospectiva en educación, formación y desarrollo profesional docente (Foresight in education, training and teacher professional development)</h3>
-      <div class="inv-inst">Universidad Católica de Córdoba</div>
-    </article>
-    <article class="inv-card">
-      <div class="inv-meta"><span>2020 · 2023</span><span>Doctoral thesis</span></div>
-      <h3>“El significado que otorgan a la inclusión educativa de estudiantes con discapacidad la comunidad de profesores del nivel secundario” (The meaning secondary school teachers give to the educational inclusion of students with disabilities)</h3>
-      <div class="inv-inst">Universidad Católica de Córdoba</div>
-    </article>
-    <article class="inv-card">
-      <div class="inv-meta"><span>2021 · 2022</span><span>Published</span></div>
-      <h3>“Significado que otorgan los docentes universitarios a la inclusión educativa de estudiantes con discapacidad en Argentina” (The meaning university teachers give to the educational inclusion of students with disabilities in Argentina)</h3>
-      <p>With Leticia Méndez Jiménez. Chapter published by Ediciones UNEY (2023).</p>
-      <div class="inv-inst">Argentina</div>
-    </article>
-  </div>
-
-  <div class="inv-quote">
-    <span class="qm" aria-hidden="true">“</span>
-    <div>
-      <blockquote>Imagine a platform able to explain limits, derivatives or matrices directly in Sign Language, in real time, with Artificial Intelligence…</blockquote>
-      <div class="attr">Project in development · Centro Nacional de Inteligencia Artificial · University accessibility</div>
-    </div>
-  </div>
-</section>
-
-<!-- DISTINCIONES -->
-<section id="distinciones">
-  <p class="etiqueta">Recognitions</p>
-  <h2>Awards</h2>
-  <p style="max-width:640px; margin-bottom:1.8rem; font-size:0.97rem;">A selection of professional distinctions received throughout my career.</p>
-  <ol class="dist-linea">
-    <li><span class="dl-anio">2026</span><div class="dl-txt">Recognition for the outstanding paper of Block #4: Southern Cone Region. 1st Conference of Latin American Scientists. Organización Americana de Cooperación Internacional y Desarrollo Integral (OACIDI) and Dirección del Programa Internacional de Voluntariado.</div></li>
-    <li><span class="dl-anio">2025</span><div class="dl-txt">Recognition in Italy for the book "Inclusión educativa: entre el apoyo y la negación". Associazione Culturale La Sicilia Vista dall'Alto and Fondazione Trigona.</div></li>
-    <li><span class="dl-anio">2013</span><div class="dl-txt">Premio a los Buenos Educadores de Argentina (Good Educators of Argentina Award). Presidency of the Argentine Nation.</div></li>
-    <li><span class="dl-anio">2010</span><div class="dl-txt">Statement of approval by the Argentine Chamber of Deputies for the participation of the research team of Hospital Zonal "Andrés Isola" and Escuela N.º 524 in the 13th ICEVI World Conference (Thailand).</div></li>
-    <li><span class="dl-anio">2006</span><div class="dl-txt">Declaration of Municipal Interest for the participation in the 12th World Conference on Visual Impairment (Kuala Lumpur). Honorable Concejo Deliberante de Esquel.</div></li>
-    <li><span class="dl-anio">2005</span><div class="dl-txt">Recognition from the city of Esquel "for being an example of one of the Educators Committed to society to improve the quality of life of children and young people". Mayor of Esquel.</div></li>
-    <li><span class="dl-anio">2005</span><div class="dl-txt">Declaration of the Honorable Concejo Deliberante de Esquel in support of intersectoral actions for the prevention and early detection of vision problems, based on the presentation by Lic. María Eugenia Nano and Daniel Cangelosi.</div></li>
-    <li><span class="dl-anio">1997</span><div class="dl-txt">Declaration of Municipal Interest for the radio program "Tal Cual Somos" (FM del Valle). Honorable Concejo Deliberante de Trevelin.</div></li>
-    <li><span class="dl-anio">1987 · 1994</span><div class="dl-txt">Awards as Faculty Advisor at local and provincial Science and Technology fairs (4 in 1987 and 3 in 1994).</div></li>
-  </ol>
-</section>
-
-<!-- EXPERIENCIA INTERNACIONAL -->
-<section id="paises">
-  <p class="etiqueta">International experience</p>
-  <h2>Nineteen countries, three continents</h2>
-  <p class="pais-intro">Work with institutions in 19 countries across America, Europe and Asia, in person and online.</p>
-  <div class="mapa-wrap">
-    <svg id="mapa-svg" viewBox="0 75 1000 345" role="img" aria-labelledby="mapa-titulo">
-      <title id="mapa-titulo">Map of the 19 countries where Dr. Cangelosi Sánchez has worked</title>
-    </svg>
-  </div>
-  <ul class="mapa-lista" id="mapa-lista" aria-label="Countries"></ul>
-</section>
-
-<!-- RED INSTITUCIONAL -->
-<section id="red">
-  <p class="etiqueta">International presence</p>
-  <h2>Institutional network</h2>
-  <div class="galeria-grid">
-    <div class="gal-item grande">
-      <img src="dr-cangelosi-sanchez-en-panel-sobre-educacion-inclusiva.jpg" alt="Dr. Cangelosi Sánchez on a panel on Inclusive Education" loading="lazy" decoding="async">
-      <div class="gal-caption">Academic panel — Inclusive Education</div>
-    </div>
-    <div class="gal-item grande libre">
-      <img src="investigacion-sobre-creencias-y-actitudes-docentes-sobre-el-.jpg" alt="Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia" loading="lazy" decoding="async">
-      <div class="gal-caption">Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia</div>
-    </div>
-    <div class="gal-item">
-      <img src="conferencia-en-universidad-del-congreso-mendoza.jpg" alt="Lecture at Universidad del Congreso, Mendoza" loading="lazy" decoding="async">
-      <div class="gal-caption">Universidad del Congreso · Mendoza</div>
-    </div>
-        <div class="gal-item">
-      <img src="reconocimiento-en-italia-por-el-libro-inclusion-educativa-en.jpg" alt="Recognition in Italy for the book Inclusión educativa: entre el apoyo y la negación" loading="lazy" decoding="async">
-      <div class="gal-caption">Distinction 2025 — Recognition in Italy for the book Inclusión educativa: entre el apoyo y la negación</div>
-    </div>
-        <div class="gal-item">
-      <img src="entrevista-televisiva-en-italia.jpg" alt="Television interview in Italy" loading="lazy" decoding="async">
-      <div class="gal-caption">Television interview · Italy</div>
-    </div>
-        <div class="gal-item">
-      <img src="conferencia-internacional-en-kuala-lumpur.jpg" alt="International conference in Kuala Lumpur" style="object-position:center 15%;" loading="lazy" decoding="async">
-      <div class="gal-caption">International Conference · Kuala Lumpur</div>
-    </div>
-        <div class="gal-item">
-      <img src="trabajo-con-organizaciones-en-venezuela.jpg" alt="Work with organizations in Venezuela" loading="lazy" decoding="async">
-      <div class="gal-caption">Fieldwork · Venezuela</div>
-    </div>
-        <div class="gal-item">
-      <img src="reunion-con-docentes-en-argentina.jpg" alt="Meeting with teachers in Argentina" loading="lazy" decoding="async">
-      <div class="gal-caption">Teacher training · Argentina</div>
-    </div>
-    <div class="gal-item ancha libre">
-      <img src="conferencista-en-el-10-o-congreso-multidisciplinario-de-educ.jpg" alt="Speaker at the 10th Multidisciplinary Congress of Special Education, Puebla, Mexico" loading="lazy" decoding="async">
-      <div class="gal-caption">Puebla, Mexico, 2025 · Speaker at the 10th Special Education Congress</div>
-    </div>
-  </div>
-</section>
-
-<!-- LOGOS CARRUSEL -->
-<section id="instituciones" class="oscuro">
-  <p class="etiqueta">Institutional trust</p>
-  <h2>Universities and institutions that trust my work</h2>
-  <button type="button" class="carrusel-pausa" id="carrusel-pausa" aria-pressed="false">Pause carousel</button>
-  <div class="carrusel-wrapper">
+  <!-- PENDIENTE 8: sección "Casos" cuando termine el primer cliente piloto -->
+  <div class="logos-banda" role="region" aria-label="Institutions">
+    <button type="button" class="carrusel-pausa" id="carrusel-pausa" aria-pressed="false">Pause logos</button>
+    <div class="carrusel-wrapper">
     <div class="carrusel-track">
-      <div class="logo-item"><img src="logo-ministerio-de-educacion-nacion-argentina.png" alt="Ministerio de Educación · Nación Argentina" title="Ministerio de Educación · Nación Argentina" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-chubut.png" alt="Ministerio de Educación · Chubut" title="Ministerio de Educación · Chubut" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-catamarca.png" alt="Ministerio de Educación · Catamarca" title="Ministerio de Educación · Catamarca" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-jujuy.png" alt="Ministerio de Educación · Jujuy" title="Ministerio de Educación · Jujuy" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-la-rioja.png" alt="Ministerio de Educación · La Rioja" title="Ministerio de Educación · La Rioja" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-salta.png" alt="Ministerio de Educación · Salta" title="Ministerio de Educación · Salta" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-san-juan.png" alt="Ministerio de Educación · San Juan" title="Ministerio de Educación · San Juan" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-santiago-del-estero.png" alt="Ministerio de Educación · Santiago del Estero" title="Ministerio de Educación · Santiago del Estero" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-de-educacion-tucuman.png" alt="Ministerio de Educación · Tucumán" title="Ministerio de Educación · Tucumán" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ministerio-del-poder-popular-para-la-educacion-venezuela.png" alt="Ministerio del Poder Popular para la Educación · Venezuela" title="Ministerio del Poder Popular para la Educación · Venezuela" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-secretaria-de-educacion-publica-mexico.png" alt="Secretaría de Educación Pública · México" title="Secretaría de Educación Pública · México" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-catolica-de-cordoba.png" alt="Universidad Católica de Córdoba" title="Universidad Católica de Córdoba" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ucc-instituto-legal-tech.png" alt="UCC · Instituto Legal Tech" title="UCC · Instituto Legal Tech" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-nacional-de-cuyo.png" alt="Universidad Nacional de Cuyo" title="Universidad Nacional de Cuyo" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-del-congreso.png" alt="Universidad del Congreso" title="Universidad del Congreso" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-nacional-de-la-patagonia-san-juan-bosco.png" alt="Universidad Nacional de la Patagonia San Juan Bosco" title="Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-de-guadalajara.png" alt="Universidad de Guadalajara" title="Universidad de Guadalajara" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-complutense-de-madrid.png" alt="Universidad Complutense de Madrid" title="Universidad Complutense de Madrid" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universita-cattolica-del-sacro-cuore.png" alt="Università Cattolica del Sacro Cuore" title="Università Cattolica del Sacro Cuore" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-de-cartagena.png" alt="Universidad de Cartagena" title="Universidad de Cartagena" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-fundacion-universitaria-san-martin.png" alt="Fundación Universitaria San Martín" title="Fundación Universitaria San Martín" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-bicentenaria-de-aragua.png" alt="Universidad Bicentenaria de Aragua" title="Universidad Bicentenaria de Aragua" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-de-carabobo.png" alt="Universidad de Carabobo" title="Universidad de Carabobo" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-universidad-central-de-venezuela.png" alt="Universidad Central de Venezuela" title="Universidad Central de Venezuela" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-unellez.png" alt="UNELLEZ" title="UNELLEZ" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ucla-venezuela.png" alt="UCLA · Venezuela" title="UCLA · Venezuela" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-upel.png" alt="UPEL" title="UPEL" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-pontificia-universidad-catolica-del-peru.png" alt="Pontificia Universidad Católica del Perú" title="Pontificia Universidad Católica del Perú" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-unife-peru.png" alt="UNIFÉ · Perú" title="UNIFÉ · Perú" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-cenia-centro-nacional-de-inteligencia-artificial-chile.png" alt="CENIA · Centro Nacional de Inteligencia Artificial · Chile" title="CENIA · Centro Nacional de Inteligencia Artificial · Chile" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-perkins-school-for-the-blind-international.png" alt="Perkins School for the Blind International" title="Perkins School for the Blind International" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-fundacion-saledudis.png" alt="Fundación SalEduDis" title="Fundación SalEduDis" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-moving-minds-alliance.png" alt="Moving Minds Alliance" title="Moving Minds Alliance" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-fondazione-trigona-ets-italia.png" alt="Fondazione Trigona ETS · Italia" title="Fondazione Trigona ETS · Italia" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-red-icalc.png" alt="Red ICALC" title="Red ICALC" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-union-latinoamericana-de-ciegos.png" alt="Unión Latinoamericana de Ciegos" title="Unión Latinoamericana de Ciegos" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-icevi-latinoamerica.png" alt="ICEVI Latinoamérica" title="ICEVI Latinoamérica" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-fevic-venezuela.png" alt="FEVIC · Venezuela" title="FEVIC · Venezuela" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-redveneo.png" alt="REDVENEO" title="REDVENEO" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-fundacasomi.png" alt="Fundacasomi" title="Fundacasomi" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-instituto-para-ninos-ciegos-pardo-ospina.png" alt="Instituto Para Niños Ciegos · Pardo Ospina" title="Instituto Para Niños Ciegos · Pardo Ospina" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-ieso.png" alt="IESO" title="IESO" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-isfd-801-juana-manso.png" alt="ISFD 801 · Juana Manso" title="ISFD 801 · Juana Manso" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-isfd-804.png" alt="ISFD 804" title="ISFD 804" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-escuela-de-negocios-y-gobierno-de-las-americas-udemm.png" alt="Escuela de Negocios y Gobierno de las Américas · UdeMM" title="Escuela de Negocios y Gobierno de las Américas · UdeMM" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-municipalidad-de-esquel.png" alt="Municipalidad de Esquel" title="Municipalidad de Esquel" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-municipalidad-de-trevelin.png" alt="Municipalidad de Trevelin" title="Municipalidad de Trevelin" loading="lazy" decoding="async"></div>
-<div class="logo-item"><img src="logo-municipalidad-de-mendoza.png" alt="Municipalidad de Mendoza" title="Municipalidad de Mendoza" loading="lazy" decoding="async"></div>
 <div class="logo-item"><img src="logo-ministerio-de-educacion-nacion-argentina.png" alt="Ministerio de Educación · Nación Argentina" title="Ministerio de Educación · Nación Argentina" loading="lazy" decoding="async"></div>
 <div class="logo-item"><img src="logo-ministerio-de-educacion-chubut.png" alt="Ministerio de Educación · Chubut" title="Ministerio de Educación · Chubut" loading="lazy" decoding="async"></div>
 <div class="logo-item"><img src="logo-ministerio-de-educacion-catamarca.png" alt="Ministerio de Educación · Catamarca" title="Ministerio de Educación · Catamarca" loading="lazy" decoding="async"></div>
@@ -1128,22 +833,526 @@
 <div class="logo-item"><img src="logo-municipalidad-de-esquel.png" alt="Municipalidad de Esquel" title="Municipalidad de Esquel" loading="lazy" decoding="async"></div>
 <div class="logo-item"><img src="logo-municipalidad-de-trevelin.png" alt="Municipalidad de Trevelin" title="Municipalidad de Trevelin" loading="lazy" decoding="async"></div>
 <div class="logo-item"><img src="logo-municipalidad-de-mendoza.png" alt="Municipalidad de Mendoza" title="Municipalidad de Mendoza" loading="lazy" decoding="async"></div>
-
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-nacion-argentina.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-chubut.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-catamarca.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-jujuy.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-la-rioja.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-salta.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-san-juan.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-santiago-del-estero.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-de-educacion-tucuman.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ministerio-del-poder-popular-para-la-educacion-venezuela.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-secretaria-de-educacion-publica-mexico.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-catolica-de-cordoba.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ucc-instituto-legal-tech.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-nacional-de-cuyo.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-del-congreso.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-nacional-de-la-patagonia-san-juan-bosco.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-de-guadalajara.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-complutense-de-madrid.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universita-cattolica-del-sacro-cuore.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-de-cartagena.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-fundacion-universitaria-san-martin.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-bicentenaria-de-aragua.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-de-carabobo.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-universidad-central-de-venezuela.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-unellez.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ucla-venezuela.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-upel.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-pontificia-universidad-catolica-del-peru.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-unife-peru.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-cenia-centro-nacional-de-inteligencia-artificial-chile.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-perkins-school-for-the-blind-international.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-fundacion-saledudis.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-moving-minds-alliance.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-fondazione-trigona-ets-italia.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-red-icalc.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-union-latinoamericana-de-ciegos.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-icevi-latinoamerica.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-fevic-venezuela.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-redveneo.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-fundacasomi.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-instituto-para-ninos-ciegos-pardo-ospina.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-ieso.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-isfd-801-juana-manso.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-isfd-804.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-escuela-de-negocios-y-gobierno-de-las-americas-udemm.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-municipalidad-de-esquel.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-municipalidad-de-trevelin.png" alt="" loading="lazy" decoding="async"></div>
+<div class="logo-item" aria-hidden="true"><img src="logo-municipalidad-de-mendoza.png" alt="" loading="lazy" decoding="async"></div>
+    </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACTO -->
-<section id="contacto" class="oscuro">
-  <p class="etiqueta">Let's work together</p>
-  <h2>Contact</h2>
-  <p>Available for consulting, lectures, collaborative research<br>and cooperation projects in Latin America, Europe and Asia.</p>
-  <div class="contacto-btns">
-    <a href="mailto:cangelosisanchez@gmail.com" class="btn solido">Send an email</a>
-    <a href="https://saledudis.github.io/fundacionsaledudis/" target="_blank" rel="noopener" class="btn">Fundación SalEduDis</a>
-    <a href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener" class="btn">ORCID</a>
+<!-- 5. FORMACIÓN -->
+<section id="formacion">
+  <h2>Artificial intelligence training</h2>
+  <p class="bajada">Talks, workshops and courses for organizations that want their people to use AI with judgment, not just enthusiasm.</p>
+  <ul class="tarjetas cinco">
+    <li class="tarjeta"><p class="publico">Companies and leadership teams</p><h3>Decisiones Inteligentes: IA aplicada al liderazgo y la gestión empresarial. A tiered program with follow-up levels.</h3><p>Concrete use of AI to decide, manage and organize teams. It is also Phase 1 of the Method.</p><a class="mas" href="#metodo">See the method <span aria-hidden="true">→</span></a></li>
+    <li class="tarjeta"><p class="publico">Health and legal professionals</p><h3>Workshops on AI applied to professional practice, adapted to each discipline.</h3><p>Safe, useful applications in daily work, with attention to patient and client confidentiality.</p></li>
+    <li class="tarjeta"><p class="publico">Researchers and thesis students</p><h3 lang="es">IA para Investigación Científica y Producción de Tesis de Grado y Posgrado.</h3><p>Use of AI at every stage of research, with rigor and without compromising authorship.</p></li>
+    <li class="tarjeta"><p class="publico">Educational institutions</p><h3>Teacher training and university courses on AI applied to education.</h3><p>Teaching teams that integrate AI with pedagogical judgment.</p></li>
+    <li class="tarjeta"><div class="tarjeta-img"><img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="AI course for older adults, Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async"></div><p class="publico">Older adults</p><h3>IA para Adultos Mayores aplicada a la Vida Diaria. For institutions and groups.</h3><p>Practical, safe use of AI in everyday life.</p></li>
+  </ul>
+  <p class="linea-info"><strong>Formats:</strong> Talk · Workshop · Course · In person or online</p>
+  <p class="idioma-trabajo">Services and training in Spanish. Inquiries also welcome in Italian.</p>
+  <div class="temas">
+    <h3>Talk topics</h3>
+    <ol>
+      <li>First the problem, then the technology: AI for business owners</li>
+      <li>AI management and ISO/IEC 42001: what an executive needs to know</li>
+      <li>AI, education and inclusion</li>
+      <li>AI applied to scientific research</li>
+    </ol>
   </div>
-  <div class="social-links" aria-label="Social media">
+  <div class="bloque-cierre">
+    <div><h3>Do you have an event, a team or a training program?</h3><p>Tell me the institution, the date and the audience. I will send you a tailored proposal.</p></div>
+    <a href="#contacto" class="btn">Request a proposal</a>
+  </div>
+</section>
+
+<!-- 6. INCLUSIÓN EDUCATIVA -->
+<section id="inclusion">
+  <h2>Inclusive education consulting for governments and institutions</h2>
+  <p class="bajada">I support governments, universities, schools and cooperation agencies in designing, implementing and evaluating inclusive education policies and projects.</p>
+  <ul class="tarjetas">
+    <li class="tarjeta"><h3>Policy and program consulting</h3><p>Assessment, design and evaluation of inclusive education and disability policies.</p></li>
+    <li class="tarjeta"><h3>Project design and management</h3><p>From proposal writing for national and international calls to implementation and closure.</p></li>
+    <li class="tarjeta"><h3>Team training</h3><p>Training for teachers, school leaders and technical staff in inclusive education.</p></li>
+  </ul>
+  <div class="respaldo">
+    <ul>
+      <li>Technical School Supervisor for Special Education, Ministry of Education of Chubut (2017–2020)</li>
+      <li>Educational Coordinator and Consultant, Perkins School for the Blind (2022–2024)</li>
+      <li>ECD in Crisis Research Fellow, Moving Minds Alliance</li>
+      <li>Collaborating Researcher, CENIA (Chile)</li>
+    </ul>
+  </div>
+  <div class="fundacion">
+    <img src="logo-fundacion-saledudis.png" alt="" loading="lazy" decoding="async">
+    <p><strong>Fundación SalEduDis.</strong> I chair the Fundación Salud, Educación y Discapacidad (Health, Education and Disability Foundation). Explore its projects.</p>
+    <a href="https://saledudis.github.io/fundacionsaledudis/" target="_blank" rel="noopener" class="btn">Visit SalEduDis<span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+  <div class="acciones"><a href="#contacto" class="btn solido">Request a proposal</a></div>
+</section>
+
+<!-- 7. SOBRE MÍ -->
+<section id="sobre-mi">
+  <h2>About</h2>
+  <div class="bio">
+    <p>I hold a PhD in Education from Universidad Católica de Córdoba and have worked in education, inclusion and disability since 1986. I have been a primary school teacher, a specialist teacher for blind and low-vision people, a school director and a special education supervisor at the Ministry of Education of Chubut. I coordinated training programs for Perkins School for the Blind and have worked with institutions in 19 countries.</p>
+    <p>Today I bring that experience to the management of artificial intelligence. I trained in the ISO/IEC 42001 standard and help organizations use AI with method. I am a collaborating researcher at CENIA (Chile), a doctoral thesis supervisor at Universidad de Cartagena (Colombia), an associate professor at Universidad de la Marina Mercante and president of Fundación SalEduDis. I live in Mendoza, Argentina.</p>
+  </div>
+  <p class="bio-orcid"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (opens in a new tab)</span></a></p>
+  <!-- PENDIENTE 5: retrato_blanco.jpg (alt: "Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." · leyenda: "Imagen generada con IA.") -->
+
+  <div class="desplegables">
+    <details class="desplegable" open>
+      <summary>Experience in 19 countries: I adapt every proposal to your organization's reality.</summary>
+      <div class="desplegable-cuerpo">
+        <p class="leyenda-mapa" aria-hidden="true"><span class="lp">In person</span><span class="lv">Online</span></p>
+        <div class="mapa-claro" id="paises">
+          <div class="mapa-wrap">
+            <svg id="mapa-svg" viewBox="0 75 1000 345" role="img" aria-labelledby="mapa-titulo">
+              <title id="mapa-titulo">Map of the 19 countries where Dr. Cangelosi Sánchez has worked</title>
+            </svg>
+          </div>
+        </div>
+        <ul class="mapa-lista" id="mapa-lista" aria-label="Countries on the map"></ul>
+        <div class="paises-txt">
+          <p><strong>In person:</strong> Argentina, Chile, Colombia, Italy, Malaysia, Mexico, Peru, Venezuela</p>
+          <p><strong>Online:</strong> Bolivia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Panama, Spain, Thailand</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="desplegable">
+      <summary>Academic background</summary>
+      <div class="desplegable-cuerpo con-foto">
+        <ul lang="es" class="formacion-lista">
+          <li>Doctor en Educación, Universidad Católica de Córdoba, Argentina (2020–2023)</li>
+          <li>Certificación PM4R Professional, Agile y Leadership, BID/doinGlobal (2021, 137 h)</li>
+          <li>Maestría Internacional en Cooperación Internacional, ESNECA Business School, España (2019, 300 h)</li>
+          <li>Maestría Internacional en Dirección y Gestión de Asociaciones, ONG y otras Entidades sin Ánimo de Lucro, ESNECA Business School, España (2019, 300 h)</li>
+          <li>Licenciado en Educación con Mención en Trastornos de Aprendizaje, Universidad Católica del Norte, Chile (2002–2004)</li>
+          <li>Diplomado en Ciencias Políticas, Universidad Nacional de Tucumán, Argentina (2019)</li>
+          <li>Diplomado en Diseño de Políticas Públicas, Universidad Austral, Argentina (2019)</li>
+          <li>Profesor Especializado en Atención de Personas Ciegas y con Baja Visión, ISFD Nº 3, Argentina (1991–1994)</li>
+          <li>Maestro de Escuela Primaria, ISFD Nº 79, Argentina (1984–1986)</li>
+        </ul>
+        <figure>
+          <img src="ceremonia_doctorado.jpg" alt="Dr. Daniel Cangelosi Sánchez, in gown and orange stole, at the ceremony where he received his PhD in Education." width="800" height="1066" loading="lazy" decoding="async">
+          <figcaption>PhD in Education degree ceremony, Universidad Católica de Córdoba, December 12, 2023.</figcaption>
+        </figure>
+      </div>
+    </details>
+
+    <details class="desplegable">
+      <summary>Research</summary>
+      <div class="desplegable-cuerpo">
+        <div class="inv-intro"><p>I conduct research on inclusive education, disability, artificial intelligence, public policy and teacher training, several of these studies recognized by national and international bodies.</p></div>
+        <h3 class="inv-sub">Ongoing research</h3>
+  <div class="inv-grid uno">
+    <article class="inv-card">
+      <div class="inv-meta"><span>2026</span><span class="inv-live">Ongoing</span></div>
+      <h3>Teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia (Creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia)</h3>
+      <p>Coordinating Researcher.</p>
+      <div class="inv-inst">Fundación Universitaria San Martín · Colombia</div>
+    </article>
+  </div>
+
+  <h3 class="inv-sub">Research with institutional recognition</h3>
+  <div class="inv-grid tres">
+    <article class="inv-card">
+      <div class="inv-meta"><span>2009 · 2011</span><span>Argentina</span></div>
+      <h3>“Retinopatía y prematuridad: realidad y nuevos estudios en la Argentina” (Retinopathy and prematurity: reality and new studies in Argentina)</h3>
+      <p>Hospital Zonal "Andrés Isola" and Escuela N.º 524, Puerto Madryn. Coordinators: Dr. Alejandro Crugley, Prof. María Inés Otero and Lic. Daniel Horacio Cangelosi. Paper submitted to the 13th ICEVI World Conference (Thailand, 2010).</p>
+      <div class="inv-premio">Statement of approval · Argentine Chamber of Deputies (2010)</div>
+    </article>
+    <article class="inv-card">
+      <div class="inv-meta"><span>2011 · 2012</span><span>Chubut, Argentina</span></div>
+      <h3>“El abandono de niños con limitación visual de 0 a 3 años en la ciudad de Puerto Madryn” (Dropout of visually impaired children aged 0 to 3 in the city of Puerto Madryn)</h3>
+      <div class="inv-premio">Ministry of Education of Chubut</div>
+    </article>
+    <article class="inv-card">
+      <div class="inv-meta"><span>Esquel</span><span>Argentina · Chile · Malaysia</span></div>
+      <h3>“Rendimiento escolar en niños con déficit de percepción visual” (School performance in children with visual perception deficits)</h3>
+      <p>Presented in Santiago, Chile (2005) and at the 12th World Conference on Visual Impairment, Kuala Lumpur (2006); selected for the 8th World Blindness Congress, Korea (2007).</p>
+      <div class="inv-premio">Declaration of Municipal Interest · Honorable Concejo Deliberante de Esquel (2006)</div>
+    </article>
+  </div>
+
+  <h3 class="inv-sub">Other relevant research</h3>
+  <div class="inv-grid tres">
+    <article class="inv-card">
+      <div class="inv-meta"><span>2020 · 2021</span><span>Completed</span></div>
+      <h3>Prospectiva en educación, formación y desarrollo profesional docente (Foresight in education, training and teacher professional development)</h3>
+      <div class="inv-inst">Universidad Católica de Córdoba</div>
+    </article>
+    <article class="inv-card">
+      <div class="inv-meta"><span>2020 · 2023</span><span>Doctoral thesis</span></div>
+      <h3>“El significado que otorgan a la inclusión educativa de estudiantes con discapacidad la comunidad de profesores del nivel secundario” (The meaning secondary school teachers give to the educational inclusion of students with disabilities)</h3>
+      <div class="inv-inst">Universidad Católica de Córdoba</div>
+    </article>
+    <article class="inv-card">
+      <div class="inv-meta"><span>2021 · 2022</span><span>Published</span></div>
+      <h3>“Significado que otorgan los docentes universitarios a la inclusión educativa de estudiantes con discapacidad en Argentina” (The meaning university teachers give to the educational inclusion of students with disabilities in Argentina)</h3>
+      <p>With Leticia Méndez Jiménez. Chapter published by Ediciones UNEY (2023).</p>
+      <div class="inv-inst">Argentina</div>
+    </article>
+  </div>
+
+  <div class="inv-quote">
+    <span class="qm" aria-hidden="true">“</span>
+    <div>
+      <blockquote>Imagine a platform able to explain limits, derivatives or matrices directly in Sign Language, in real time, with Artificial Intelligence…</blockquote>
+      <div class="attr">Project in development · Centro Nacional de Inteligencia Artificial · University accessibility</div>
+    </div>
+  </div>
+        <p class="acciones"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+    </details>
+
+    <details class="desplegable">
+      <summary>Awards</summary>
+      <div class="desplegable-cuerpo">
+        <ol class="dist-linea">
+    <li><span class="dl-anio">2026</span><div class="dl-txt">Recognition for the outstanding paper of Block #4: Southern Cone Region. 1st Conference of Latin American Scientists. Organización Americana de Cooperación Internacional y Desarrollo Integral (OACIDI) and Dirección del Programa Internacional de Voluntariado.</div></li>
+    <li><span class="dl-anio">2025</span><div class="dl-txt">Recognition in Italy for the book "Inclusión educativa: entre el apoyo y la negación". Associazione Culturale La Sicilia Vista dall'Alto and Fondazione Trigona.</div></li>
+    <li><span class="dl-anio">2013</span><div class="dl-txt">Premio a los Buenos Educadores de Argentina (Good Educators of Argentina Award). Presidency of the Argentine Nation.</div></li>
+    <li><span class="dl-anio">2010</span><div class="dl-txt">Statement of approval by the Argentine Chamber of Deputies for the participation of the research team of Hospital Zonal "Andrés Isola" and Escuela N.º 524 in the 13th ICEVI World Conference (Thailand).</div></li>
+    <li><span class="dl-anio">2006</span><div class="dl-txt">Declaration of Municipal Interest for the participation in the 12th World Conference on Visual Impairment (Kuala Lumpur). Honorable Concejo Deliberante de Esquel.</div></li>
+    <li><span class="dl-anio">2005</span><div class="dl-txt">Recognition from the city of Esquel "for being an example of one of the Educators Committed to society to improve the quality of life of children and young people". Mayor of Esquel.</div></li>
+    <li><span class="dl-anio">2005</span><div class="dl-txt">Declaration of the Honorable Concejo Deliberante de Esquel in support of intersectoral actions for the prevention and early detection of vision problems, based on the presentation by Lic. María Eugenia Nano and Daniel Cangelosi.</div></li>
+    <li><span class="dl-anio">1997</span><div class="dl-txt">Declaration of Municipal Interest for the radio program "Tal Cual Somos" (FM del Valle). Honorable Concejo Deliberante de Trevelin.</div></li>
+    <li><span class="dl-anio">1987 · 1994</span><div class="dl-txt">Awards as Faculty Advisor at local and provincial Science and Technology fairs (4 in 1987 and 3 in 1994).</div></li>
+  </ol>
+      </div>
+    </details>
+
+    <details class="desplegable">
+      <summary>In the media</summary>
+      <div class="desplegable-cuerpo">
+        <p class="medio-nuevo">Interview on AI management and ISO/IEC 42001 with Sin Libreto Producciones, FM 94.7 Rivadavia, Río Cuarto (December 2026).</p>
+        <!-- PENDIENTE 3: pie de la foto de televisión (programa y fecha) -->
+        <figure class="foto-real">
+          <img src="entrevista-televisiva-en-italia.jpg" alt="Dr. Daniel Cangelosi Sánchez during an interview in a television studio." loading="lazy" decoding="async">
+        </figure>
+        <div class="actualidad-grid">
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="programa-ia-aplicada-al-liderazgo-universidad-catolica-de-co.jpg" alt="Artificial intelligence training for business leaders · Instituto Legal Tech, Universidad Católica de Córdoba" style="object-position:center 20%;" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">2026</span>
+        <div class="act-titulo">Artificial intelligence trainer for business leaders</div>
+        <div class="act-desc">Instituto Legal Tech · Universidad Católica de Córdoba · Río Cuarto</div>
+      </div>
+    </div>
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="AI course for older adults · Universidad Nacional de la Patagonia San Juan Bosco" style="object-position:center 30%;" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">2026</span>
+        <div class="act-titulo">Artificial Intelligence teacher for older adults</div>
+        <div class="act-desc">Universidad Nacional de la Patagonia San Juan Bosco, Argentina</div>
+      </div>
+    </div>
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="dr-cangelosi-sanchez-ecd-in-crisis-research-fellow-2026-2027.jpg" alt="Dr. Cangelosi Sánchez · ECD in Crisis Research Fellow 2026-2027" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Distinction 2026</span>
+        <div class="act-titulo">1 of 11 selected from more than 420 applicants</div>
+        <div class="act-desc">ECD in Crisis Research Fellow 2026–2027 · Moving Minds Alliance</div>
+      </div>
+    </div>
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="investigador-colaborador-cenia-chile.jpg" alt="Collaborating Researcher, CENIA Chile" style="object-position:center 18%;" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Affiliation</span>
+        <div class="act-titulo">Collaborating Researcher</div>
+        <div class="act-desc">Centro Nacional de Inteligencia Artificial (CENIA) · Chile</div>
+      </div>
+    </div>
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="investigacion-sobre-ia-generativa-en-la-practica-docente.jpg" alt="Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia" style="object-position:center 40%;" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Research</span>
+        <div class="act-titulo">Teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia (Creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia)</div>
+        <div class="act-desc">Fundación Universitaria San Martín</div>
+      </div>
+    </div>
+    <div class="act-card">
+      <div class="act-img-wrap">
+        <img src="revision-de-tesis-doctorales-universidad-gerardo-barrios-el-.jpg" alt="Evaluation of a graduate thesis project · Universidad Gerardo Barrios, El Salvador" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Academic evaluation</span>
+        <div class="act-titulo">Evaluator of a graduate thesis project</div>
+        <div class="act-desc">Universidad Gerardo Barrios · El Salvador</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="ia-para-decisiones-inteligentes-y-nuevos-ingresos-pami-y-uni.jpg" alt="AI for Smart Decisions and New Income · PAMI and Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Course 2025</span>
+        <div class="act-titulo">AI for Smart Decisions and New Income (IA para Decisiones Inteligentes y Nuevos Ingresos)</div>
+        <div class="act-desc">Online · PAMI · Universidad Nacional de la Patagonia San Juan Bosco</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="introduccion-a-la-inteligencia-artificial-para-la-vida-cotid.jpg" alt="Introducción a la Inteligencia Artificial para la Vida Cotidiana. PAMI and Universidad Nacional de la Patagonia San Juan Bosco, Trelew campus" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Course 2025</span>
+        <div class="act-titulo">Introduction to AI for Everyday Life (Introducción a la IA para la Vida Cotidiana)</div>
+        <div class="act-desc">PAMI · Universidad Nacional de la Patagonia San Juan Bosco, Trelew campus · Distance learning</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="ponencia-el-iceberg-de-la-inteligencia-artificial-vii-congre.jpg" alt="Paper: El iceberg de la inteligencia artificial · VII Congreso Internacional San Martín Investiga, Colombia" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Paper 2026</span>
+        <div class="act-titulo">“El iceberg de la inteligencia artificial: gobernanza operativa, impacto ecológico y dilemas éticos bajo la ISO/IEC 42001:2023” (The artificial intelligence iceberg: operational governance, ecological impact and ethical dilemmas under ISO/IEC 42001:2023)</div>
+        <div class="act-desc">VII Congreso Internacional San Martín Investiga · Fundación Universitaria San Martín, Colombia</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="ponencia-de-la-paz-total-a-la-guerra-total-2022-2030-junto-a.jpg" alt="Paper: De la paz total a la guerra total en Colombia, 2022-2030, with Dr. Hugo Hernán Ortiz O." loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Paper 2026</span>
+        <div class="act-titulo">“De la paz total a la guerra total en Colombia, 2022-2030” (From total peace to total war in Colombia, 2022-2030)</div>
+        <div class="act-desc">With H. H. Ortiz · VII Congreso Internacional San Martín Investiga · Fundación Universitaria San Martín, Colombia</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="ponente-en-la-conferencia-de-cientificos-latinoamericanos-oa.jpg" alt="Outstanding paper at the 1st Conference of Latin American Scientists, OACIDI" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Distinction</span>
+        <div class="act-titulo">Recognition for the outstanding paper of Block #4: Southern Cone Region</div>
+        <div class="act-desc">1st Conference of Latin American Scientists · OACIDI · 2026</div>
+      </div>
+    </div>
+    <div class="act-card poster">
+      <div class="act-img-wrap">
+        <img src="dr-cangelosi-sanchez-universita-cattolica-del-sacro-cuore-mi.jpg" alt="Dr. Cangelosi Sánchez · Università Cattolica del Sacro Cuore, Milan" loading="lazy" decoding="async">
+      </div>
+      <div class="act-info">
+        <span class="act-badge">Italy · 2025</span>
+        <div class="act-titulo">Università Cattolica del Sacro Cuore, Milan</div>
+        <div class="act-desc">The role of the inclusion support teacher; the Argentine education system</div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </details>
+
+    <details class="desplegable">
+      <summary>Gallery</summary>
+      <div class="desplegable-cuerpo">
+        <div class="galeria-grid">
+    <div class="gal-item grande">
+      <img src="dr-cangelosi-sanchez-en-panel-sobre-educacion-inclusiva.jpg" alt="Dr. Cangelosi Sánchez on a panel on Inclusive Education" loading="lazy" decoding="async">
+      <div class="gal-caption">Academic panel · Inclusive Education</div>
+    </div>
+    <div class="gal-item grande libre">
+      <img src="investigacion-sobre-creencias-y-actitudes-docentes-sobre-el-.jpg" alt="Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia" loading="lazy" decoding="async">
+      <div class="gal-caption">Research on teachers' beliefs and attitudes about the use of Artificial Intelligence in Colombia</div>
+    </div>
+    <div class="gal-item">
+      <img src="conferencia-en-universidad-del-congreso-mendoza.jpg" alt="Lecture at Universidad del Congreso, Mendoza" loading="lazy" decoding="async">
+      <div class="gal-caption">Universidad del Congreso · Mendoza</div>
+    </div>
+        <div class="gal-item">
+      <img src="reconocimiento-en-italia-por-el-libro-inclusion-educativa-en.jpg" alt="Recognition in Italy for the book Inclusión educativa: entre el apoyo y la negación" loading="lazy" decoding="async">
+      <div class="gal-caption">Distinction 2025 · Recognition in Italy for the book Inclusión educativa: entre el apoyo y la negación</div>
+    </div>
+        <div class="gal-item">
+      <img src="entrevista-televisiva-en-italia.jpg" alt="Television interview in Italy" loading="lazy" decoding="async">
+      <div class="gal-caption">Television interview · Italy</div>
+    </div>
+        <div class="gal-item">
+      <img src="conferencia-internacional-en-kuala-lumpur.jpg" alt="International conference in Kuala Lumpur" style="object-position:center 15%;" loading="lazy" decoding="async">
+      <div class="gal-caption">International Conference · Kuala Lumpur</div>
+    </div>
+        <div class="gal-item">
+      <img src="trabajo-con-organizaciones-en-venezuela.jpg" alt="Work with organizations in Venezuela" loading="lazy" decoding="async">
+      <div class="gal-caption">Fieldwork · Venezuela</div>
+    </div>
+        <div class="gal-item">
+      <img src="reunion-con-docentes-en-argentina.jpg" alt="Meeting with teachers in Argentina" loading="lazy" decoding="async">
+      <div class="gal-caption">Teacher training · Argentina</div>
+    </div>
+    <div class="gal-item ancha libre">
+      <img src="conferencista-en-el-10-o-congreso-multidisciplinario-de-educ.jpg" alt="Speaker at the 10th Multidisciplinary Congress of Special Education, Puebla, Mexico" loading="lazy" decoding="async">
+      <div class="gal-caption">Puebla, Mexico, 2025 · Speaker at the 10th Special Education Congress</div>
+    </div>
+  </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- 8. RECURSOS -->
+<section id="recursos">
+  <h2>Resources</h2>
+  <p class="bajada">Material for leaders who want to understand AI before deciding.</p>
+
+  <article class="libro-prep">
+    <img src="primero-el-problema-despues-la-tecnologia-guia-practica-de-i.jpg" alt="Cover of the book Primero el problema, después la tecnología" loading="lazy" decoding="async">
+    <div>
+      <h3>Primero el problema, después la tecnología (in Spanish)</h3>
+      <p class="sub">A practical guide to artificial intelligence for Latin American business owners.</p>
+      <p>A book to help you decide which problems in your business are worth solving with AI, before choosing any tools.</p>
+      <p class="estado">In preparation, expected 2027.</p>
+      <div><button type="button" class="btn solido" id="aviso-abrir" aria-expanded="false" aria-controls="form-aviso">Notify me when it's out</button></div>
+      <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST" -->
+      <form class="form-breve" id="form-aviso" hidden novalidate data-asunto="Aviso libro: Primero el problema, después la tecnología">
+        <input type="hidden" name="origen" value="aviso libro">
+        <div class="form-resumen" role="alert"></div>
+        <div class="campo">
+          <label for="aviso-email">Email</label>
+          <input type="email" id="aviso-email" name="email" required autocomplete="email" aria-describedby="aviso-email-err">
+          <span class="err" id="aviso-email-err"></span>
+        </div>
+        <button type="submit" class="btn solido">Notify me when it's out</button>
+        <p class="privacidad">I use your email only to send you this material and updates. You can unsubscribe at any time.</p>
+      </form>
+    </div>
+  </article>
+
+  <article class="libro-prep guia">
+    <div lang="es" class="guia-tapa" aria-hidden="true"><span>Guía práctica para directivos</span><strong>Sus primeros 30 días con inteligencia artificial</strong></div>
+    <div>
+      <p class="estado">Free download</p>
+      <h3 lang="es">Sus primeros 30 días con inteligencia artificial</h3>
+      <p class="sub">How to start using AI in your business with concrete results and without exposing your organization.</p>
+      <a href="guia-primeros-30-dias-con-ia.pdf" class="btn solido" download>Download the guide <span class="peso">(PDF, 7 pages, 128 KB, in Spanish)</span></a>
+    </div>
+  </article>
+
+  <h3 class="sub-h">Published books</h3>
+  <div class="publicados">
+    <div class="libro-card">
+      <img src="inclusion-educativa-entre-el-apoyo-y-la-negacion-espanol-dr-.jpg" alt="Inclusión educativa: entre el apoyo y la negación · Dr. Daniel Horacio Cangelosi Sánchez" loading="lazy" decoding="async">
+      <div lang="es" class="libro-titulo">Inclusive education<br>entre el apoyo y la negación</div>
+      <div class="libro-editorial">Visión Jurídica · 2024 · ISBN 978-987-4081-55-1</div>
+    </div>
+    <div class="libro-card">
+      <img src="la-integracion-del-nino-discapacitado-visual-daniel-cangelos.jpg" alt="La integración del niño discapacitado visual · Daniel Cangelosi · Noveduc" loading="lazy" decoding="async">
+      <div lang="es" class="libro-titulo">La integración del niño<br>discapacitado visual</div>
+      <div class="libro-editorial">Noveduc · 2006 · ISBN 978-987-538-176-6</div>
+    </div>
+    <!-- PENDIENTE 4: pie de la foto de la presentación (lugar y fecha) -->
+    <figure class="foto-real">
+      <img src="presentacion_libro_inclusion.jpg" alt="Dr. Daniel Cangelosi Sánchez presents his book Inclusión educativa: entre el apoyo y la negación with a panel." width="1200" height="600" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="libros-cta">
+    <a href="https://payhip.com/EditorialCangelosiSanchez" target="_blank" rel="noopener" class="btn solido">Visit the publishing store <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+</section>
+
+<!-- 9. CONTACTO -->
+<section id="contacto" class="oscuro">
+  <h2>Is your organization already using AI or about to start?</h2>
+  <p class="bajada">Tell me your sector, your team size and what concerns you: current use, risks, training or certification. I will reply within 72 business hours.</p>
+  <div class="contacto-grid">
+    <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST"; mientras tanto se envía por correo -->
+    <form id="form-contacto" novalidate data-asunto="Inquiry from cangelosisanchez.com">
+      <div class="form-resumen" role="alert"></div>
+      <div class="dos-col">
+        <div class="campo"><label for="c-nombre">Full name</label><input id="c-nombre" name="nombre" required autocomplete="name" aria-describedby="c-nombre-err"><span class="err" id="c-nombre-err"></span></div>
+        <div class="campo"><label for="c-org">Organization and role</label><input id="c-org" name="organizacion" required autocomplete="organization" aria-describedby="c-org-err"><span class="err" id="c-org-err"></span></div>
+        <div class="campo"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required autocomplete="email" aria-describedby="c-email-err"><span class="err" id="c-email-err"></span></div>
+        <div class="campo"><label for="c-tel">WhatsApp or phone</label><input id="c-tel" name="telefono" type="tel" autocomplete="tel"></div>
+        <div class="campo"><label for="c-sector">Sector</label><select id="c-sector" name="sector"><option value=""></option><option>Education</option><option>Health</option><option>Legal</option><option>Media</option><option>Other</option></select></div>
+        <div class="campo"><label for="c-tam">Team size</label><select id="c-tam" name="tamano"><option value=""></option><option>1 to 10</option><option>11 to 50</option><option>51 to 250</option><option>Over 250</option></select></div>
+      </div>
+      <fieldset class="campo">
+        <legend>What do you need?</legend>
+        <div class="casillas">
+          <label><input type="checkbox" name="necesita" value="Taller o conferencia"> Workshop or talk</label>
+          <label><input type="checkbox" name="necesita" value="Diagnóstico"> Assessment</label>
+          <label><input type="checkbox" name="necesita" value="Sistema de gestión de IA"> AI management system</label>
+          <label><input type="checkbox" name="necesita" value="Formación"> Training</label>
+          <label><input type="checkbox" name="necesita" value="Inclusión educativa"> Inclusive education</label>
+          <label><input type="checkbox" name="necesita" value="Otro"> Other</label>
+        </div>
+      </fieldset>
+      <div class="campo"><label for="c-msj">Message</label><textarea id="c-msj" name="mensaje" rows="4"></textarea></div>
+      <button type="submit" class="btn solido">Send inquiry</button>
+      <p class="privacidad">I use your data only to answer this inquiry.</p>
+    </form>
+    <div>
+      <ul class="canales">
+        <li><span class="k">WhatsApp</span><a href="https://wa.me/5492616295351?text=Hola%20Dr.%20Cangelosi%2C%20vi%20su%20sitio%20web%20y%20quisiera%20hacerle%20una%20consulta." target="_blank" rel="noopener">+54 9 261 629 5351<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><span class="k">Email</span><a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a></li>
+        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/cangelosi-sanchez/" target="_blank" rel="noopener">linkedin.com/in/cangelosi-sanchez<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><span class="k">ORCID</span><a href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener">0000-0002-5291-5750<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li>Mendoza, Argentina · Working in person and online</li>
+      </ul>
+      <p class="idioma-trabajo">Services and training in Spanish. Inquiries also welcome in Italian.</p>
+      <div class="social-links" aria-label="Social media">
     <a href="https://www.linkedin.com/in/cangelosi-sanchez/" target="_blank" rel="noopener" aria-label="LinkedIn">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21h-4V9z"/></svg>
     </a>
@@ -1154,7 +1363,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23C21.8 8.4 21.8 8.8 21.8 12s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5.01-4.73.07-.9.04-1.39.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.81-.32 1.71C3.43 8.5 3.42 8.85 3.42 12s.01 3.5.07 4.73c.4.9.19 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.81.28 1.71.32 1.23.06 1.58.07 4.73.07s3.5-.01 4.73-.07c.9-.04 1.39-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.81.32-1.71.06-1.23.07-1.58.07-4.73s-.01-3.5-.07-4.73c-.04-.9-.19-1.39-.32-1.71a2.9 2.9 0 0 0-.69-1.06 2.9 2.9 0 0 0-1.06-.69c-.32-.13-.81-.28-1.71-.32C15.5 4.01 15.15 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm5.15-3.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
     </a>
   </div>
+    </div>
+  </div>
 </section>
+</main>
 
 <footer>
   <p>© 2026 Dr. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina · <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a></p>
@@ -1175,19 +1387,19 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm8.5 5.6l-5.5 1.2v4.6l2.4 7.1a1.1 1.1 0 0 1-2.1.7L13 15h-2l-2.3 6.2a1.1 1.1 0 0 1-2.1-.7L9 13.4V8.8L3.5 7.6a1.1 1.1 0 1 1 .5-2.1C6.6 6.1 9.3 6.5 12 6.5s5.4-.4 8-1a1.1 1.1 0 1 1 .5 2.1z"/></svg>
   <span>Accessibility</span>
 </button>
-<div class="a11y-panel" id="a11y-panel" role="dialog" aria-label="Accessibility options" hidden>
+<div class="a11y-panel" id="a11y-panel" role="dialog" aria-label="Accessibility" hidden>
   <h2>Accessibility</h2>
-  <div class="a11y-fila">
-    <span id="a11y-tam-lbl">Text size</span>
-    <div class="a11y-tam" role="group" aria-labelledby="a11y-tam-lbl">
-      <button type="button" id="a11y-menos" aria-label="Decrease text size">A−</button>
-      <output id="a11y-valor" aria-live="polite">100%</output>
-      <button type="button" id="a11y-mas" aria-label="Increase text size">A+</button>
-    </div>
-  </div>
   <div class="a11y-fila">
     <span>High contrast</span>
     <button type="button" id="a11y-hc" aria-pressed="false">Turn on</button>
+  </div>
+  <div class="a11y-fila">
+    <span id="a11y-tam-lbl">Larger text</span>
+    <div class="a11y-tam" role="group" aria-labelledby="a11y-tam-lbl">
+      <button type="button" id="a11y-menos" aria-label="Smaller text">A−</button>
+      <output id="a11y-valor" aria-live="polite">100%</output>
+      <button type="button" id="a11y-mas" aria-label="Larger text">A+</button>
+    </div>
   </div>
   <div class="a11y-fila">
     <span>Underline links</span>
@@ -1234,7 +1446,7 @@
   if (pausa && pista) pausa.addEventListener('click', function(){
     var p = pista.classList.toggle('pausado');
     pausa.setAttribute('aria-pressed', p ? 'true' : 'false');
-    pausa.textContent = p ? 'Resume carousel' : 'Pause carousel';
+    pausa.textContent = p ? 'Resume logos' : 'Pause logos';
   });
 })();
 </script>
@@ -1272,20 +1484,6 @@
   window.addEventListener('scroll', function(){ if (!pend) { pend = true; requestAnimationFrame(alDesplazar); } }, { passive:true });
   alDesplazar();
 
-  var rota = document.getElementById('rota');
-  if (rota && !reducir) {
-    var palabras = ['inclusive education', 'visual impairment', 'public policy', 'artificial intelligence applied to education'], i = 0, vueltas = 0;
-    var timer = setInterval(function(){
-      rota.classList.add('sale');
-      setTimeout(function(){
-        i = (i + 1) % palabras.length;
-        if (i === 0) vueltas++;
-        rota.textContent = palabras[i];
-        rota.classList.remove('sale');
-        if (vueltas >= 2) clearInterval(timer);
-      }, 350);
-    }, 2600);
-  }
 })();
 </script>
 
@@ -1312,6 +1510,7 @@
     if (LAND.some(function(b){ return lo >= b[0] && lo <= b[2] && la >= b[1] && la <= b[3]; })) { var p = xy(la, lo); tierra.appendChild(el('circle', {cx:p[0], cy:p[1], r:1.3, 'class':'punto-tierra'})); }
   }
   svg.appendChild(tierra);
+  var PRES = ['Argentina','Chile','Colombia','Italy','Malaysia','Mexico','Peru','Venezuela'];
   var grupos = [], botones = [];
   function activar(i, si){
     grupos.forEach(function(g, j){ var on = si && j === i; g.classList.toggle('on', on); var r = g.querySelector('.rotulo'); if (r && g.dataset.c) r.style.display = on ? '' : 'none'; g.querySelector('.marca').setAttribute('r', on ? 5 : 3.4); });
@@ -1319,10 +1518,11 @@
   }
   var marcas = el('g', {'aria-hidden':'true'});
   P.forEach(function(c, i){
-    var p = xy(c[1], c[2]), g = el('g', {}), o = {r:[9,4,'start'], l:[-9,4,'end'], t:[0,-11,'middle'], b:[0,17,'middle']}[c[3]];
+    var pres = PRES.indexOf(c[0]) >= 0, mod = pres ? 'in person' : 'online';
+    var p = xy(c[1], c[2]), g = el('g', {'class': pres ? 'm-pres' : 'm-virt'}), o = {r:[9,4,'start'], l:[-9,4,'end'], t:[0,-11,'middle'], b:[0,17,'middle']}[c[3]];
     g.appendChild(el('circle', {cx:p[0], cy:p[1], r:9, 'class':'anillo'}));
     g.appendChild(el('circle', {cx:p[0], cy:p[1], r:3.4, 'class':'marca'}));
-    var t = el('text', {x:p[0] + o[0], y:p[1] + o[1], 'text-anchor':o[2], 'class':'rotulo'}); t.textContent = c[0];
+    var t = el('text', {x:p[0] + o[0], y:p[1] + o[1], 'text-anchor':o[2], 'class':'rotulo'}); t.textContent = c[0] + ' · ' + (pres ? 'In person' : 'Online');
     if (c[4]) { g.dataset.c = '1'; t.style.display = 'none'; }
     g.appendChild(t);
     g.addEventListener('mouseenter', function(){ activar(i, true); });
@@ -1330,7 +1530,7 @@
     g.appendChild(el('circle', {cx:p[0], cy:p[1], r:12, fill:'transparent'}));
     marcas.appendChild(g); grupos.push(g);
     var li = document.createElement('li'), b = document.createElement('button');
-    b.type = 'button'; b.textContent = c[0]; b.setAttribute('aria-pressed', 'false');
+    b.type = 'button'; b.className = pres ? 'm-pres' : 'm-virt'; b.textContent = c[0]; b.setAttribute('aria-label', c[0] + ', ' + mod); b.setAttribute('aria-pressed', 'false');
     b.addEventListener('mouseenter', function(){ activar(i, true); });
     b.addEventListener('mouseleave', function(){ activar(i, false); });
     b.addEventListener('focus', function(){ activar(i, true); });
@@ -1342,6 +1542,41 @@
 })();
 </script>
 
-</body>
+<script>
+(function(){
+  var MSG = { req:'Please fill in this field.', mail:'Please enter a valid email.', resumen:'Please check the highlighted fields.' };
+  var DEST = 'cangelosisanchez@gmail.com';
+  function validar(form){
+    var malos = [];
+    form.querySelectorAll('[required]').forEach(function(c){
+      var err = document.getElementById(c.id + '-err'), m = '';
+      if (!c.value.trim()) m = MSG.req; else if (c.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.value.trim())) m = MSG.mail;
+      c.setAttribute('aria-invalid', m ? 'true' : 'false'); if (err) err.textContent = m; if (m) malos.push(c);
+    });
+    form.querySelector('.form-resumen').textContent = malos.length ? MSG.resumen : '';
+    if (malos.length) malos[0].focus();
+    return !malos.length;
+  }
+  function enviar(form){
+    if (form.getAttribute('action')) { form.submit(); return; }
+    var lineas = [];
+    form.querySelectorAll('input, select, textarea').forEach(function(c){
+      if (c.type === 'checkbox' && !c.checked) return;
+      if (!c.value) return;
+      var lbl = c.type === 'hidden' ? c.name : (c.type === 'checkbox' ? form.querySelector('legend').textContent : (form.querySelector('label[for="' + c.id + '"]') || {}).textContent);
+      lineas.push(lbl + ': ' + c.value);
+    });
+    location.href = 'mailto:' + DEST + '?subject=' + encodeURIComponent(form.getAttribute('data-asunto')) + '&body=' + encodeURIComponent(lineas.join('\n'));
+  }
+  ['form-contacto', 'form-aviso'].forEach(function(id){
+    var f = document.getElementById(id); if (!f) return;
+    f.addEventListener('submit', function(e){ e.preventDefault(); if (validar(f)) enviar(f); });
+  });
+  var ab = document.getElementById('aviso-abrir'), fa = document.getElementById('form-aviso');
+  if (ab && fa) ab.addEventListener('click', function(){ var si = fa.hidden; fa.hidden = !si; ab.setAttribute('aria-expanded', si ? 'true' : 'false'); if (si) document.getElementById('aviso-email').focus(); });
+})();
+</script>
 
+
+</body>
 </html>

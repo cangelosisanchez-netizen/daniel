@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema de Gestión de IA · ISO/IEC 42001 — Dr. Daniel Horacio Cangelosi Sánchez</title>
+  <title>Sistema de Gestión de IA · ISO/IEC 42001 · Dr. Daniel Horacio Cangelosi Sánchez</title>
   <meta name="description" content="Qué es un Sistema de Gestión de Inteligencia Artificial (SGIA) bajo la norma ISO/IEC 42001 y cómo acompaño a organizaciones a implementarlo y auditarlo.">
   <link rel="canonical" href="https://cangelosisanchez.com/sistema-gestion-ia.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,6 +108,15 @@
     }
     @media (min-width: 901px) and (max-width: 1100px) { .grid-4 { grid-template-columns:repeat(2,1fr); row-gap:2rem; } .grid-4 .col:nth-child(2) { border-right:none; } .grid-4 .col:nth-child(3) { padding-left:0; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+    .fases-sgia { list-style:none; padding:0; margin:0; }
+    .fase-n { font-family:var(--sans); font-size:0.74rem; letter-spacing:0.2em; text-transform:uppercase; font-weight:700; color:var(--celeste); margin-bottom:0.3rem; }
+    .fases-sgia dt { font-family:var(--sans); font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; font-weight:600; color:var(--celeste); margin-top:0.8rem; }
+    .fases-sgia dd { margin:0.2rem 0 0; font-size:0.95rem; line-height:1.5; }
+    .fases-sgia dd p + p { margin-top:0.5rem; }
+    .inclusivo-sgia { margin-top:2.4rem; border-left:6px solid var(--celeste); padding:1rem 1.4rem; max-width:900px; background:rgba(255,255,255,0.08); }
+    #proceso .nota-indep { color:rgba(255,255,255,0.85); }
+    .sobre-fig { margin:0; }
+    .leyenda-ia { font-family:var(--sans); font-size:0.72rem; color:#4A4A4A; margin-top:0.45rem; }
   </style>
 </head>
 <body>
@@ -127,8 +136,8 @@
         <h1>Inteligencia artificial con reglas claras</h1>
         <p class="lead">Acompaño a empresas, medios y universidades a ordenar el uso de la inteligencia artificial bajo la norma ISO/IEC 42001: menos riesgos legales y operativos, decisiones que se pueden auditar y supervisión humana en cada etapa.</p>
         <div class="hero-acciones">
-          <a class="btn solido" href="#diagnostico">Solicitar diagnóstico inicial</a>
-          <p class="nota">Sesión de 30 minutos, sin cargo, para directivos y responsables de área.</p>
+          <a class="btn solido" href="index.html#contacto">Solicite una propuesta</a>
+          <a class="btn" href="#proceso">Conozca el método</a>
         </div>
       </div>
     </section>
@@ -209,28 +218,49 @@
       </div>
     </section>
 
-    <!-- PROCESO -->
+    <!-- PROCESO: MÉTODO CANGELOSI -->
     <section id="proceso" aria-labelledby="t-proceso">
       <div class="ancho">
         <p class="etiqueta">Cómo trabajo</p>
-        <h2 id="t-proceso">Tres etapas, a la medida de cada organización</h2>
-        <div class="grid-3">
-          <article class="col">
-            <div class="num">01</div>
-            <h3>Diagnóstico</h3>
-            <p>Relevamiento de las herramientas de IA en uso, de quién las usa y con qué datos, y del grado de madurez de la organización.</p>
-          </article>
-          <article class="col">
-            <div class="num">02</div>
-            <h3>Diseño e implementación</h3>
-            <p>Política de IA, roles y responsabilidades, inventario de sistemas, evaluación de riesgos e impactos y capacitación de los equipos.</p>
-          </article>
-          <article class="col">
-            <div class="num">03</div>
-            <h3>Auditoría interna</h3>
-            <p>Verificación del cumplimiento de los requisitos de la norma ISO/IEC 42001 y plan de mejora continua.</p>
-          </article>
-        </div>
+        <h2 id="t-proceso">Método Cangelosi: de la improvisación a la gestión</h2>
+        <p class="lead" style="margin-bottom:2.4rem;">Tres fases que puede contratar juntas o por separado. Empiece por la que su organización necesita hoy.</p>
+        <ol class="grid-3 fases-sgia">
+          <li class="col">
+            <div class="num" aria-hidden="true">01</div>
+            <p class="fase-n">Fase 1: Conocer</p>
+            <h3>Taller ejecutivo: IA con reglas</h3>
+            <dl>
+              <dt>Para quién</dt><dd>Dueños y equipos directivos</dd>
+              <dt>Qué incluye</dt><dd>Usos reales de la IA en su sector, riesgos más frecuentes y primeras reglas aplicables</dd>
+              <dt>Resultado</dt><dd>Un mapa de cómo usa hoy la IA su organización y sus 3 riesgos prioritarios</dd>
+              <dt>Duración</dt><dd>4 horas</dd>
+            </dl>
+          </li>
+          <li class="col">
+            <div class="num" aria-hidden="true">02</div>
+            <p class="fase-n">Fase 2: Evaluar</p>
+            <h3>Diagnóstico de IA responsable e inclusiva</h3>
+            <dl>
+              <dt>Para quién</dt><dd>Organizaciones que quieren saber dónde están paradas</dd>
+              <dt>Qué incluye</dt><dd>Inventario de herramientas y usos, análisis de brechas frente a ISO/IEC 42001, evaluación de riesgos y de impacto, incluido el impacto en personas con discapacidad</dd>
+              <dt>Resultado</dt><dd>Informe ejecutivo y hoja de ruta con prioridades</dd>
+              <dt>Duración</dt><dd>3 a 4 semanas</dd>
+            </dl>
+          </li>
+          <li class="col">
+            <div class="num" aria-hidden="true">03</div>
+            <p class="fase-n">Fase 3: Gobernar</p>
+            <h3>Sistema de Gestión de IA</h3>
+            <dl>
+              <dt>Para quién</dt><dd>Organizaciones que quieren ordenar o certificar su uso de IA</dd>
+              <dt>Qué incluye</dt><dd><p>Esencial: política de IA, roles, procedimientos y capacitación del equipo.</p><p>Certificable: lo anterior, más controles documentados, evaluación de impacto y preparación para auditoría y certificación.</p></dd>
+              <dt>Resultado</dt><dd>Un sistema de gestión en funcionamiento, listo para auditar</dd>
+              <dt>Duración</dt><dd>Según el tamaño de la organización</dd>
+            </dl>
+          </li>
+        </ol>
+        <p class="inclusivo-sgia"><strong>Con mirada inclusiva.</strong> En el diagnóstico y en el sistema de gestión, la evaluación de impacto considera cómo afectan las decisiones apoyadas en IA a las personas con discapacidad. Lo hago con el criterio que dan 40 años de trabajo en educación inclusiva y discapacidad.</p>
+        <p class="nota nota-indep">Implemento el sistema; no lo certifico. La certificación la otorga un organismo independiente, como exige la buena práctica de la norma.</p>
       </div>
     </section>
 
@@ -267,7 +297,10 @@
     <!-- SOBRE MÍ -->
     <section id="sobre-mi" aria-labelledby="t-sobre">
       <div class="ancho sobre">
-        <img src="dr-daniel-horacio-cangelosi-sanchez.jpg" alt="Dr. Daniel Horacio Cangelosi Sánchez" loading="lazy" decoding="async">
+        <figure class="sobre-fig">
+          <img src="portada_web.jpg" alt="Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." width="900" height="1200" loading="lazy" decoding="async">
+          <figcaption class="leyenda-ia">Imagen generada con IA.</figcaption>
+        </figure>
         <div>
           <p class="etiqueta">Quién lo acompaña</p>
           <h2 id="t-sobre">Dr. Daniel Horacio Cangelosi Sánchez</h2>
@@ -286,13 +319,12 @@
     <!-- CTA -->
     <section id="diagnostico" aria-labelledby="t-cta">
       <div class="ancho">
-        <h2 id="t-cta">Empiece por un diagnóstico</h2>
-        <p class="lead">Solicite una sesión inicial de 30 minutos para conocer el estado del uso de IA en su organización y los primeros pasos para ordenarlo.</p>
+        <h2 id="t-cta">¿Su organización ya usa IA o está por empezar?</h2>
+        <p class="lead">Cuénteme el sector, el tamaño de su equipo y qué le preocupa: el uso que hacen hoy, los riesgos, la capacitación o la certificación. Le respondo en 72 horas hábiles.</p>
         <div class="cta-acciones">
-          <a class="btn solido" href="mailto:cangelosisanchez@gmail.com?subject=Diagn%C3%B3stico%20inicial%20%C2%B7%20Sistema%20de%20Gesti%C3%B3n%20de%20IA%20ISO%2FIEC%2042001">Solicitar por correo</a>
-          <a class="btn" href="https://wa.me/5492616295351?text=Hola%20Dr.%20Cangelosi%2C%20quisiera%20solicitar%20un%20diagn%C3%B3stico%20sobre%20Sistema%20de%20Gesti%C3%B3n%20de%20IA." target="_blank" rel="noopener" aria-label="Solicitar por WhatsApp (se abre en una pestaña nueva)">Solicitar por WhatsApp</a>
+          <a class="btn solido" href="index.html#contacto">Solicite una propuesta</a>
+          <a class="btn" href="https://wa.me/5492616295351?text=Hola%20Dr.%20Cangelosi%2C%20vi%20su%20sitio%20web%20y%20quisiera%20hacerle%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp (se abre en una pestaña nueva)">Escribir por WhatsApp</a>
         </div>
-        <p class="nota">Sin cargo y sin compromiso.</p>
       </div>
     </section>
   </main>
