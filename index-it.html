@@ -517,6 +517,14 @@
     .acciones { margin-top:1.8rem; display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem 1.2rem; }
     .acciones .btn { margin:0; }
     .enlace-flecha { font-family:var(--sans); font-size:0.85rem; font-weight:600; }
+    #que-hago { background:var(--blanco); border-top:1px solid var(--gris-suave); }
+    .que-hago-item { position:relative; transition:border-color 0.2s, box-shadow 0.2s; }
+    .que-hago-item h3 a { color:var(--tinta); text-decoration:none; }
+    .que-hago-item h3 a::after { content:""; position:absolute; inset:0; }
+    .que-hago-item:hover, .que-hago-item:focus-within { border-top-color:var(--tinta); box-shadow:0 6px 18px rgba(10,26,47,0.12); }
+    .que-hago-item h3 a:focus-visible { outline:none; }
+    .que-hago-item:focus-within { outline:3px solid var(--tinta-2); outline-offset:2px; }
+    .que-hago-mas { margin-top:auto; padding-top:0.8rem; font-family:var(--sans); font-size:0.76rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:600; color:var(--tinta-2); }
     #problema { background:var(--papel-2); }
     #metodo { background:var(--blanco); }
     .fases { list-style:none; counter-reset:fase; display:grid; grid-template-columns:repeat(3,1fr); gap:2.2rem; position:relative; }
@@ -556,6 +564,8 @@
     .fundacion img { width:80px; height:auto; }
     .fundacion p { flex:1 1 300px; }
     #sobre-mi { background:var(--blanco); }
+    #trayectoria { background:var(--blanco); }
+    .ver-trayectoria { margin-top:1.2rem; font-family:var(--sans); font-weight:600; }
     .bio { max-width:78ch; }
     .bio p { margin-bottom:1.05rem; font-size:1.02rem; }
     .bio p:first-child::first-letter { font-family:var(--titular); font-weight:700; float:left; font-size:3.6rem; line-height:0.82; padding:0.06em 0.12em 0 0; color:var(--tinta); }
@@ -589,7 +599,7 @@
     figcaption { font-family:var(--sans); font-size:0.78rem; color:#3A3A3A; margin-top:0.5rem; line-height:1.45; }
     .medio-nuevo { background:var(--celeste); border-left:4px solid var(--tinta-2); padding:1rem 1.2rem; margin-bottom:1.6rem; font-size:1rem; color:var(--tinta); max-width:860px; }
     .foto-real { max-width:560px; margin:0 0 2rem; }
-    #recursos { background:var(--papel-2); }
+    #publicaciones { background:var(--papel-2); }
     .libro-prep { display:grid; grid-template-columns:auto 1fr; gap:2rem; align-items:start; background:var(--blanco); border:1px solid var(--tinta); padding:1.6rem; margin-bottom:2.6rem; max-width:980px; }
     .libro-prep img { width:170px; border:1px solid var(--gris-suave); }
     .libro-prep h3 { font-family:var(--titular); font-size:1.45rem; color:var(--tinta); line-height:1.15; margin-bottom:0.3rem; }
@@ -687,12 +697,12 @@
     @media(max-width:520px){ #confianza .logros-grid { grid-template-columns:1fr; } }
     .logos-h { font-family:var(--titular); font-size:clamp(1.15rem,2vw,1.5rem); font-weight:700; color:#FFFFFF; margin:0 6% 0.9rem; }
     /* DISTINCIONES: tabla compacta año + distinción */
-    #sobre-mi .dist-linea { border-left:none; padding-left:0; margin-left:0; max-width:900px; border-top:3px double var(--tinta); }
-    #sobre-mi .dist-linea li { display:grid; grid-template-columns:6.5rem 1fr; gap:0 1rem; padding:0.55rem 0; border-bottom:1px solid var(--gris-suave); align-items:baseline; }
-    #sobre-mi .dist-linea li::before { content:none; }
-    #sobre-mi .dl-anio { font-size:0.95rem; margin:0; }
-    #sobre-mi .dl-txt { font-size:0.88rem; line-height:1.45; }
-    @media(max-width:560px){ #sobre-mi .dist-linea li { grid-template-columns:4.6rem 1fr; gap:0 0.7rem; } #sobre-mi .dl-txt { font-size:0.85rem; } }
+    #trayectoria .dist-linea { border-left:none; padding-left:0; margin-left:0; max-width:900px; border-top:3px double var(--tinta); }
+    #trayectoria .dist-linea li { display:grid; grid-template-columns:6.5rem 1fr; gap:0 1rem; padding:0.55rem 0; border-bottom:1px solid var(--gris-suave); align-items:baseline; }
+    #trayectoria .dist-linea li::before { content:none; }
+    #trayectoria .dl-anio { font-size:0.95rem; margin:0; }
+    #trayectoria .dl-txt { font-size:0.88rem; line-height:1.45; }
+    @media(max-width:560px){ #trayectoria .dist-linea li { grid-template-columns:4.6rem 1fr; gap:0 0.7rem; } #trayectoria .dl-txt { font-size:0.85rem; } }
     .video-tit { font-family:var(--titular); font-weight:700; font-size:1.02rem; color:var(--tinta); margin-bottom:0.5rem; }
     .medios-tv figcaption { font-family:var(--titular); font-style:italic; font-size:1rem; color:var(--tinta); }
   </style>
@@ -705,11 +715,10 @@
   <span class="nav-logo">Dr. Cangelosi Sánchez</span>
   <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-barras" aria-hidden="true"></span>Menu</button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="#metodo">Metodo</a></li>
-    <li><a href="#formacion">Formazione</a></li>
-    <li><a href="#inclusion">Inclusione</a></li>
     <li><a href="#sobre-mi">Chi sono</a></li>
-    <li><a href="#recursos">Risorse</a></li>
+    <li><a href="#que-hago">Cosa faccio</a></li>
+    <li><a href="#trayectoria">Percorso</a></li>
+    <li><a href="#publicaciones">Pubblicazioni</a></li>
     <li><a href="#contacto">Contatti</a></li>
   </ul>
 </nav>
@@ -720,10 +729,10 @@
   <div class="hero-texto">
     <p class="idiomas"><span class="sr-only">Lingua: </span><a href="index.html" hreflang="es" lang="es">Español</a> · <a href="index-en.html" hreflang="en" lang="en">English</a> · <a href="index-it.html" hreflang="it" lang="it" aria-current="page">Italiano</a></p>
     <h1>Gestire l'IA non è ciò che costa. Ciò che costa è improvvisare.</h1>
-    <p class="hero-bajada">Accompagno piccole e medie imprese nell'uso dell'intelligenza artificiale con regole chiare, rischi sotto controllo e criteri di inclusione, attraverso un sistema di gestione basato sulla norma ISO/IEC 42001.</p>
+    <p class="hero-bajada">Accompagno aziende e istituzioni nell'uso dell'intelligenza artificiale con regole chiare, rischi sotto controllo e criteri di inclusione, attraverso un sistema di gestione basato sulla norma ISO/IEC 42001.</p>
     <p class="hero-identidad">Dott. Daniel Cangelosi Sánchez · Dottorato in Educazione · Formato come auditor interno ISO/IEC 42001</p>
     <a href="#contacto" class="btn solido">Richieda una proposta</a>
-    <a href="#metodo" class="btn">Scopra il metodo</a>
+    <a href="#metodo" class="btn">Scopra come lavoro</a>
     <div class="hero-cifras">
       <div class="hero-cifra"><span class="num" data-n="40">40</span><span class="lbl">anni di esperienza</span></div>
       <div class="hero-cifra"><span class="num" data-n="19">19</span><span class="lbl">paesi</span></div>
@@ -736,6 +745,29 @@
   </figure>
 </header>
 
+<!-- 7. SOBRE MÍ -->
+<section id="sobre-mi">
+  <h2>Chi sono</h2>
+  <div class="bio">
+    <p>Ho conseguito il Dottorato in Educazione presso la Universidad Católica de Córdoba e dal 1986 lavoro nell'educazione, nell'inclusione e nella disabilità. Sono stato maestro, professore specializzato per persone cieche e ipovedenti, direttore di scuole e supervisore di educazione speciale presso il Ministero dell'Educazione del Chubut. Ho coordinato programmi di formazione per la Perkins School for the Blind e ho lavorato con istituzioni di 19 paesi.</p>
+    <p>Oggi unisco questa esperienza alla gestione dell'intelligenza artificiale. Mi sono formato sulla norma ISO/IEC 42001 e accompagno le organizzazioni a usare l'IA con metodo. Sono ricercatore collaboratore presso il CENIA (Cile), direttore di tesi di dottorato presso la Universidad de Cartagena (Colombia), professore associato presso la Universidad de la Marina Mercante e presidente della Fundación SalEduDis. Vivo a Mendoza, in Argentina.</p>
+  </div>
+  <p class="bio-orcid"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
+  <!-- PENDIENTE 5: retrato_blanco.jpg (alt: "Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." · leyenda: "Imagen generada con IA.") -->
+
+  <p class="ver-trayectoria"><a href="#trayectoria">Veda il mio percorso completo ↓</a></p>
+</section>
+
+<!-- QUÉ HAGO -->
+<section id="que-hago">
+  <h2>Cosa faccio</h2>
+  <ul class="tarjetas">
+    <li class="tarjeta que-hago-item"><h3><a href="#problema">IA per aziende e istituzioni</a></h3><p>Accompagno aziende e istituzioni nell'uso dell'intelligenza artificiale con regole chiare, rischi sotto controllo e criteri di inclusione, attraverso un sistema di gestione basato sulla norma ISO/IEC 42001.</p><span class="que-hago-mas" aria-hidden="true">Scopra di più →</span></li>
+    <li class="tarjeta que-hago-item"><h3><a href="#formacion">Corsi di IA</a></h3><p>Conferenze, workshop e corsi per organizzazioni che vogliono che le proprie persone usino l'IA con criterio, non solo con entusiasmo.</p><span class="que-hago-mas" aria-hidden="true">Scopra di più →</span></li>
+    <li class="tarjeta que-hago-item"><h3><a href="#inclusion">Educazione inclusiva</a></h3><p>Accompagno governi, università, scuole e organismi di cooperazione nella progettazione, attuazione e valutazione di politiche e progetti di educazione inclusiva.</p><span class="que-hago-mas" aria-hidden="true">Scopra di più →</span></li>
+  </ul>
+</section>
+
 <!-- 2. EL PROBLEMA -->
 <section id="problema">
   <h2>Le suona familiare qualcuna di queste situazioni?</h2>
@@ -745,7 +777,7 @@
     <li class="tarjeta"><h3>Ci sono decisioni supportate dall'IA che nessuno verifica.</h3><p>Relazioni, risposte ai clienti o selezioni del personale escono senza controllo umano. Questo apre la porta a errori, distorsioni e all'esclusione delle persone con disabilità.</p></li>
   </ul>
   <p class="cierre">Mettere ordine nell'uso dell'IA non significa frenare l'innovazione. Significa lavorare con metodo.</p>
-  <a href="#metodo" class="btn">Scopra il metodo</a>
+  <a href="#metodo" class="btn">Scopra come lavoro</a>
 </section>
 
 <!-- 3. IMPLEMENTACIÓN DE UN SGIA -->
@@ -1005,16 +1037,9 @@
   <div class="acciones"><a href="#contacto" class="btn solido">Richieda una proposta</a></div>
 </section>
 
-<!-- 7. SOBRE MÍ -->
-<section id="sobre-mi">
-  <h2>Chi sono</h2>
-  <div class="bio">
-    <p>Ho conseguito il Dottorato in Educazione presso la Universidad Católica de Córdoba e dal 1986 lavoro nell'educazione, nell'inclusione e nella disabilità. Sono stato maestro, professore specializzato per persone cieche e ipovedenti, direttore di scuole e supervisore di educazione speciale presso il Ministero dell'Educazione del Chubut. Ho coordinato programmi di formazione per la Perkins School for the Blind e ho lavorato con istituzioni di 19 paesi.</p>
-    <p>Oggi unisco questa esperienza alla gestione dell'intelligenza artificiale. Mi sono formato sulla norma ISO/IEC 42001 e accompagno le organizzazioni a usare l'IA con metodo. Sono ricercatore collaboratore presso il CENIA (Cile), direttore di tesi di dottorato presso la Universidad de Cartagena (Colombia), professore associato presso la Universidad de la Marina Mercante e presidente della Fundación SalEduDis. Vivo a Mendoza, in Argentina.</p>
-  </div>
-  <p class="bio-orcid"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
-  <!-- PENDIENTE 5: retrato_blanco.jpg (alt: "Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." · leyenda: "Imagen generada con IA.") -->
-
+<!-- TRAYECTORIA -->
+<section id="trayectoria">
+  <h2>Percorso professionale</h2>
   <div class="desplegables">
     <details class="desplegable" open>
       <summary>Esperienza in 19 paesi: so adattare ogni proposta alla realtà della Sua organizzazione.</summary>
@@ -1405,9 +1430,10 @@
   </div>
 </section>
 
+
 <!-- 8. RECURSOS -->
-<section id="recursos">
-  <h2>Risorse</h2>
+<section id="publicaciones">
+  <h2>Pubblicazioni</h2>
   <p class="bajada">Materiali per dirigenti che vogliono capire l'IA prima di decidere.</p>
 
   <article class="libro-prep">
