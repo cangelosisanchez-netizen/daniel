@@ -108,6 +108,9 @@
     .act-img-wrap img { width:100%; height:100%; object-fit:contain; object-position:center center !important; display:block; transition:transform 0.4s; }
     .act-card:hover .act-img-wrap img { transform:scale(1.02); }
     .act-card.poster .act-img-wrap { aspect-ratio:3/4; }
+    .inv-card .inv-foto { width:100%; max-width:560px; height:auto; display:block; margin:0 0 1rem; }
+    .act-img-wrap.libre { aspect-ratio:auto; display:block; }
+    .act-img-wrap.libre img { height:auto; }
     .actualidad-grid .act-card:last-child,
     .serv-grid .serv-card:last-child,
     .cred-grid .cred-item:last-child { border-right:none; padding-right:0; }
@@ -369,6 +372,17 @@
     .libro-titulo { font-family:var(--titular); font-size:0.98rem; font-weight:700; letter-spacing:-0.01em; line-height:1.2; color:var(--tinta); margin-bottom:0.35rem; }
     .libro-editorial { font-family:var(--sans); font-size:0.68rem; color:var(--rojo); text-transform:uppercase; letter-spacing:0.14em; }
     .libros-cta { margin-top:2.4rem; text-align:center; }
+    .testimonios { display:grid; grid-template-columns:minmax(0,320px) 1fr; gap:2rem; align-items:center; margin:1.6rem 0 2.4rem; padding:1.6rem; background:var(--celeste); }
+    .testimonios h3 { font-family:var(--titular); font-size:1.5rem; margin:0.3rem 0 0.6rem; }
+    @media(max-width:800px){ .testimonios { grid-template-columns:1fr; } }
+    .prensa-tit { margin:2.4rem 0 0.4rem; }
+    .prensa-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.4rem; margin-top:1.2rem; }
+    .prensa-grid figure { margin:0; }
+    .prensa-grid a { display:block; border:1px solid var(--gris-suave); background:var(--papel-2); }
+    .prensa-grid img { width:100%; aspect-ratio:4/3; object-fit:cover; object-position:top center; display:block; }
+    .prensa-grid figcaption { font-family:var(--sans); font-size:0.82rem; line-height:1.4; margin-top:0.5rem; color:var(--tinta); }
+    @media(max-width:800px){ .prensa-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    .video-libro { max-width:320px; }
 
     /* DISTINCIONES */
     #distinciones { background:var(--blanco); }
@@ -653,11 +667,34 @@
     html.a11y-hc .mapa-wrap .m-virt path { fill:#FFE600 !important; }
     .a11y-btn { opacity:1; }
     .a11y-btn span { max-width:none; margin:0 0.3rem 0 0.45rem; }
-    .medios-tv { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,360px); gap:2rem; align-items:start; margin-bottom:2rem; }
+    .medios-tv { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,300px) minmax(0,300px); gap:2rem; align-items:start; margin-bottom:2rem; }
     .medios-tv .foto-real { margin:0; }
     .video-ig iframe { width:100%; aspect-ratio:9/16; max-height:640px; border:1px solid var(--gris-suave); background:var(--papel-2); display:block; }
     .video-ig p { font-family:var(--sans); font-size:0.85rem; margin-top:0.5rem; }
     @media(max-width:800px){ .medios-tv { grid-template-columns:1fr; } }
+    .aclara-sgia { font-family:var(--sans); font-size:0.9rem; color:var(--tinta-2); margin:-1.4rem 0 1.4rem; }
+    .aclara-sgia abbr { text-decoration:none; font-weight:700; }
+    /* LOGROS: cinta de insignias */
+    #confianza #logros { padding:1.3rem 6vw 1.4rem; }
+    #confianza .logros-h { font-size:0.78rem; font-family:var(--sans); letter-spacing:0.22em; text-transform:uppercase; border-bottom:none; padding-bottom:0; margin-bottom:0.8rem; color:var(--rojo-claro); }
+    #confianza .logros-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0.7rem; }
+    #confianza .logro { padding:0.7rem 0.85rem 0.75rem; box-shadow:none; border:1px solid rgba(255,255,255,0.35); border-left:4px solid var(--celeste); background:rgba(255,255,255,0.04); }
+    #confianza .logro-big { font-size:1.25rem; margin-bottom:0.15rem; display:inline; }
+    #confianza .logro-yr { display:inline; margin:0 0 0 0.45rem; font-size:0.64rem; }
+    #confianza .logro-tit { font-family:var(--sans); font-weight:500; font-size:0.78rem; line-height:1.35; margin:0.3rem 0 0; color:rgba(255,255,255,0.92); }
+    #confianza .logro-desc { display:none; }
+    @media(max-width:1000px){ #confianza .logros-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:520px){ #confianza .logros-grid { grid-template-columns:1fr; } }
+    .logos-h { font-family:var(--titular); font-size:clamp(1.15rem,2vw,1.5rem); font-weight:700; color:#FFFFFF; margin:0 6% 0.9rem; }
+    /* DISTINCIONES: tabla compacta año + distinción */
+    #sobre-mi .dist-linea { border-left:none; padding-left:0; margin-left:0; max-width:900px; border-top:3px double var(--tinta); }
+    #sobre-mi .dist-linea li { display:grid; grid-template-columns:6.5rem 1fr; gap:0 1rem; padding:0.55rem 0; border-bottom:1px solid var(--gris-suave); align-items:baseline; }
+    #sobre-mi .dist-linea li::before { content:none; }
+    #sobre-mi .dl-anio { font-size:0.95rem; margin:0; }
+    #sobre-mi .dl-txt { font-size:0.88rem; line-height:1.45; }
+    @media(max-width:560px){ #sobre-mi .dist-linea li { grid-template-columns:4.6rem 1fr; gap:0 0.7rem; } #sobre-mi .dl-txt { font-size:0.85rem; } }
+    .video-tit { font-family:var(--titular); font-weight:700; font-size:1.02rem; color:var(--tinta); margin-bottom:0.5rem; }
+    .medios-tv figcaption { font-family:var(--titular); font-style:italic; font-size:1rem; color:var(--tinta); }
   </style>
 </head>
 <body>
@@ -711,10 +748,11 @@
   <a href="#metodo" class="btn">Conozca el método</a>
 </section>
 
-<!-- 3. MÉTODO CANGELOSI -->
+<!-- 3. IMPLEMENTACIÓN DE UN SGIA -->
 <section id="metodo">
-  <h2>Método Cangelosi: de la improvisación a la gestión</h2>
-  <p class="bajada">Tres fases que puede contratar juntas o por separado. Empiece por la que su organización necesita hoy.</p>
+  <h2>Implementación de un SGIA</h2>
+  <p class="aclara-sgia"><abbr title="Sistema de Gestión de Inteligencia Artificial">SGIA</abbr>: Sistema de Gestión de Inteligencia Artificial, según la norma ISO/IEC 42001.</p>
+  <p class="bajada">Un SGIA se implementa como un proceso integral, en tres fases sucesivas.</p>
   <ol class="fases">
     <li class="fase">
       <p class="fase-nombre">Fase 1: Conocer</p>
@@ -801,7 +839,8 @@
   </div>
   </div>
   <!-- PENDIENTE 8: sección "Casos" cuando termine el primer cliente piloto -->
-  <div class="logos-banda" role="region" aria-label="Instituciones">
+  <div class="logos-banda" role="region" aria-labelledby="logos-h">
+    <h3 class="logos-h" id="logos-h">Instituciones que confiaron en mi trabajo</h3>
     <button type="button" class="carrusel-pausa" id="carrusel-pausa" aria-pressed="false">Pausar logos</button>
     <div class="carrusel-wrapper">
     <div class="carrusel-track">
@@ -908,14 +947,21 @@
 
 <!-- 5. FORMACIÓN -->
 <section id="formacion">
-  <h2>Formación en inteligencia artificial</h2>
+  <h2>Cursos, talleres y conferencias de IA que dicto</h2>
   <p class="bajada">Conferencias, talleres y cursos para organizaciones que quieren que su gente use la IA con criterio, no solo con entusiasmo.</p>
+  <div class="testimonios">
+    <div class="video-ig video-libro">
+      <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1078611835190661&amp;show_text=false" title="Video de testimonios de alumnos de los cursos de IA (Facebook)" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe>
+      <p><a href="https://www.facebook.com/reel/1078611835190661" target="_blank" rel="noopener">Ver el video en Facebook<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+    </div>
+    <div><p class="estado">Video · 5 minutos · 2026</p><h3>Testimonios de alumnos de mis cursos de IA</h3><p>Alumnos de mis cursos cuentan su experiencia.</p></div>
+  </div>
   <ul class="tarjetas cinco">
-    <li class="tarjeta"><p class="publico">Empresas y equipos directivos</p><h3>Decisiones Inteligentes: IA aplicada al liderazgo y la gestión empresarial. Programa en niveles, con continuidad.</h3><p>Uso concreto de la IA para decidir, gestionar y organizar equipos. Es además la Fase 1 del Método.</p><a class="mas" href="#metodo">Conozca el método <span aria-hidden="true">→</span></a></li>
+    <li class="tarjeta"><div class="tarjeta-img"><img src="ia-para-empresarios-ucc-rio-cuarto-grupo.jpg" alt="El Dr. Daniel Cangelosi Sánchez con participantes del programa de IA para empresarios, Universidad Católica de Córdoba, Río Cuarto." width="1280" height="720" style="object-fit:contain" loading="lazy" decoding="async"></div><p class="publico">Empresas y equipos directivos</p><h3>Decisiones Inteligentes: IA aplicada al liderazgo y la gestión empresarial. Programa en niveles, con continuidad.</h3><p>Uso concreto de la IA para decidir, gestionar y organizar equipos. Es además la Fase 1 de la implementación de un SGIA.</p><a class="mas" href="#metodo">Conozca el método <span aria-hidden="true">→</span></a></li>
     <li class="tarjeta"><p class="publico">Profesionales de la salud y del derecho</p><h3>Talleres de IA aplicada a la práctica profesional, adaptados a cada disciplina.</h3><p>Usos seguros y útiles en su trabajo diario, con atención a la confidencialidad de pacientes y clientes.</p></li>
     <li class="tarjeta"><p class="publico">Investigadores y tesistas</p><h3>IA para Investigación Científica y Producción de Tesis de Grado y Posgrado.</h3><p>Uso de la IA en cada etapa de la investigación, con rigor y sin comprometer la autoría.</p></li>
     <li class="tarjeta"><p class="publico">Instituciones educativas</p><h3>Capacitación docente y cursos universitarios de IA aplicada a la educación.</h3><p>Equipos docentes que integran la IA con criterio pedagógico.</p></li>
-    <li class="tarjeta"><div class="tarjeta-img"><img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="Curso de IA para Adultos Mayores, Universidad Nacional de la Patagonia San Juan Bosco" loading="lazy" decoding="async"></div><p class="publico">Adultos mayores</p><h3>IA para Adultos Mayores aplicada a la Vida Diaria. Para instituciones y grupos.</h3><p>Uso práctico y seguro de la IA en la vida cotidiana.</p></li>
+    <li class="tarjeta"><p class="publico">Adultos mayores</p><h3>IA para Adultos Mayores aplicada a la Vida Diaria. Para instituciones y grupos.</h3><p>Uso práctico y seguro de la IA en la vida cotidiana.</p></li>
   </ul>
   <p class="linea-info"><strong>Formatos:</strong> Conferencia · Taller · Curso · Presencial o virtual</p>
   <p class="idioma-trabajo">Servicios y formación en español. Consultas también en italiano.</p>
@@ -1006,7 +1052,7 @@
           <li>Maestro de Escuela Primaria, ISFD Nº 79, Argentina (1984–1986)</li>
         </ul>
         <figure>
-          <img src="ceremonia_doctorado.jpg" alt="El Dr. Daniel Cangelosi Sánchez, con toga y estola naranja, en la ceremonia de entrega de su título de Doctor en Educación." width="800" height="1066" loading="lazy" decoding="async">
+          <img src="ceremonia-doctorado-diploma-ucc.jpg" alt="El Dr. Daniel Cangelosi Sánchez, con toga y estola naranja, muestra su diploma de Doctor en Educación en el 62.º Acto de Colación de la Universidad Católica de Córdoba." width="1587" height="1436" loading="lazy" decoding="async">
           <figcaption>Ceremonia de entrega del título de Doctor en Educación, Universidad Católica de Córdoba, 12 de diciembre de 2023.</figcaption>
         </figure>
       </div>
@@ -1018,7 +1064,8 @@
         <div class="inv-intro"><p>Desarrollo investigaciones sobre inclusión educativa, discapacidad, inteligencia artificial, políticas públicas y formación docente, varias de ellas reconocidas por organismos nacionales e internacionales.</p></div>
         <h3 class="inv-sub">Investigaciones en curso</h3>
   <div class="inv-grid uno">
-    <article class="inv-card">
+    <article class="inv-card con-foto">
+      <img class="inv-foto" src="investigacion-colombia-sesion-virtual.jpg" alt="El Dr. Daniel Cangelosi Sánchez, por videoconferencia, en una sesión de la investigación en Colombia." width="1600" height="900" loading="lazy" decoding="async">
       <div class="inv-meta"><span>2026</span><span class="inv-live">En curso</span></div>
       <h3>Creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia</h3>
       <p>Investigador Coordinador.</p>
@@ -1031,7 +1078,7 @@
     <article class="inv-card">
       <div class="inv-meta"><span>2009 · 2011</span><span>Argentina</span></div>
       <h3>Retinopatía y prematuridad: realidad y nuevos estudios en la Argentina</h3>
-      <p>Hospital Zonal "Andrés Isola" y Escuela N.º 524, Puerto Madryn. Coordinadores: Dr. Alejandro Crugley, Prof. María Inés Otero y Lic. Daniel Horacio Cangelosi. Trabajo enviado a la 13.ª Conferencia Mundial del ICEVI (Tailandia, 2010).</p>
+      <p>Hospital Zonal "Andrés Isola" y Escuela N.º 524, Puerto Madryn. Trabajo enviado a la 13.ª Conferencia Mundial del ICEVI (Tailandia, 2010).</p>
       <div class="inv-premio">Expresión de beneplácito · Honorable Cámara de Diputados de la Nación (2010)</div>
     </article>
     <article class="inv-card">
@@ -1099,15 +1146,28 @@
       <summary>En los medios</summary>
       <div class="desplegable-cuerpo">
         <p class="medio-nuevo">Entrevista sobre gestión de IA e ISO/IEC 42001 en Sin Libreto Producciones, FM 94.7 Rivadavia, Río Cuarto (diciembre de 2026).</p>
+        <p class="medio-nuevo">Ministerio de Educación de Salta, parte de prensa (abril de 2023): reunión de trabajo con el Ministro de Educación y la Coordinación de Educación Especial, como parte del equipo de Perkins. <a href="https://www.edusalta.gov.ar/index.php/informacion/partes-de-prensa/7975-el-gobierno-fortalece-la-inclusion-escolar-de-alumnos-con-discapacidad-multiple" target="_blank" rel="noopener">Leer la nota<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
         <!-- PENDIENTE 3: pie de la foto de televisión (programa y fecha) -->
         <div class="medios-tv">
           <figure class="foto-real">
-            <img src="entrevista-televisiva-en-italia.jpg" alt="El Dr. Daniel Cangelosi Sánchez durante una entrevista en la televisión italiana." loading="lazy" decoding="async">
+            <img src="entrevista-televisiva-en-italia.jpg" alt="El Dr. Daniel Cangelosi Sánchez durante una entrevista sobre inclusión educativa realizada en Italia." loading="lazy" decoding="async">
+            <figcaption>Inclusión educativa, una mirada desde Argentina: entrevista realizada en Italia.</figcaption>
           </figure>
           <div class="video-ig">
-            <iframe src="https://www.instagram.com/reel/Dgh4klNh3Pj/embed" title="Video de la entrevista en la televisión italiana (Instagram)" loading="lazy" allowfullscreen></iframe>
+            <p class="video-tit">Entrevista emitida por radio y televisión en Italia, noviembre de 2025.</p>
+            <iframe src="https://www.instagram.com/reel/Dgh4klNh3Pj/embed" title="Video de la entrevista emitida en Italia (Instagram)" loading="lazy" allowfullscreen></iframe>
             <p><a href="https://www.instagram.com/reel/Dgh4klNh3Pj/" target="_blank" rel="noopener">Ver el video en Instagram<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
           </div>
+          <div class="video-ig">
+            <p class="video-tit">Otro fragmento de la entrevista.</p>
+            <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1637553143102948&amp;show_text=false" title="Video de la entrevista (Facebook)" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe>
+            <p><a href="https://www.facebook.com/reel/1637553143102948" target="_blank" rel="noopener">Ver el video en Facebook<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+          </div>
+        </div>
+        <div class="video-ig video-libro" style="margin-bottom:2rem">
+          <p class="video-tit">Jornadas de inclusión, Fundación Bologna, Mendoza: fragmentos de la conferencia.</p>
+          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1179528349985973&amp;show_text=false" title="Video de las Jornadas de inclusión de la Fundación Bologna, Mendoza (Facebook)" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe>
+          <p><a href="https://www.facebook.com/reel/1179528349985973" target="_blank" rel="noopener">Ver el video en Facebook<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
         </div>
         <div class="actualidad-grid">
     <div class="act-card">
@@ -1121,9 +1181,10 @@
       </div>
     </div>
     <div class="act-card">
-      <div class="act-img-wrap">
-        <img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="Curso de IA para Adultos Mayores · Universidad Nacional de la Patagonia San Juan Bosco" style="object-position:center 30%;" loading="lazy" decoding="async">
-      </div>
+      <figure class="act-img-wrap" style="margin:0">
+        <img src="curso-de-ia-para-adultos-mayores-universidad-nacional-de-la-.jpg" alt="Curso de IA para Adultos Mayores · Universidad Nacional de la Patagonia San Juan Bosco. Imagen generada con inteligencia artificial." width="700" height="849" loading="lazy" decoding="async">
+      </figure>
+      <p class="leyenda-ia">Imagen generada con IA.</p>
       <div class="act-info">
         <span class="act-badge">2026</span>
         <div class="act-titulo">Profesor de Inteligencia Artificial para personas adultas mayores</div>
@@ -1231,6 +1292,18 @@
       </div>
     </div>
   </div>
+        <h3 class="sub-h prensa-tit">Archivo de prensa</h3>
+        <p>Notas y registros de mi trabajo en educación inclusiva y discapacidad visual. Toque una imagen para verla completa.</p>
+        <div class="prensa-grid">
+          <figure><a href="prensa-jornada-escuela-524.jpg" target="_blank" rel="noopener"><img src="prensa-jornada-escuela-524.jpg" alt="Recorte del diario Jornada: el gobernador del Chubut entrega elementos al director de la Escuela N.º 524 de Puerto Madryn, Daniel Cangelosi." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"La Escuela 524 de ciegos y disminuidos visuales como ejemplo de educación inclusiva en Chubut" · Diario Jornada</figcaption></figure>
+          <figure><a href="prensa-jornada-2011-seres-con-luz.jpg" target="_blank" rel="noopener"><img src="prensa-jornada-2011-seres-con-luz.jpg" alt="Recorte del diario Jornada del 27 de junio de 2011 sobre el relevamiento de la Fundación Seres con Luz en Puerto Madryn." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"Relevamiento para conocer el número de disminuidos visuales en Madryn" · Diario Jornada, 27/06/2011</figcaption></figure>
+          <figure><a href="prensa-el-chubut-2004-campana-trevelin.jpg" target="_blank" rel="noopener"><img src="prensa-el-chubut-2004-campana-trevelin.jpg" alt="Recorte del Diario El Chubut del 10 de junio de 2004 sobre la campaña de detección de déficit visuales en Trevelin y Lago Rosario." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"Campaña para la detección y tratamiento de déficit visuales" · Diario El Chubut, 10/06/2004</figcaption></figure>
+          <figure><a href="prensa-esquel-2006-williams-malasia.jpg" target="_blank" rel="noopener"><img src="prensa-esquel-2006-williams-malasia.jpg" alt="Recorte de un diario de Esquel: el intendente Rafael Williams recibe a Daniel Cangelosi tras su ponencia en Kuala Lumpur." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"Williams con Daniel Cangelosi": ponencia en Malasia · Prensa de Esquel, 2006</figcaption></figure>
+          <figure><a href="prensa-el-chubut-2019-biblioteca-pedagogica-trelew.jpg" target="_blank" rel="noopener"><img src="prensa-el-chubut-2019-biblioteca-pedagogica-trelew.jpg" alt="Recorte del Diario El Chubut del 8 de junio de 2019 sobre la capacitación en Educación Especial en la Biblioteca Pedagógica 2 de Trelew." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"Se llevó a cabo una capacitación sobre Educación Especial en la Biblioteca Pedagógica 2 de Trelew" · Diario El Chubut, 08/06/2019</figcaption></figure>
+          <figure><a href="icevi-unce-2005-santiago-de-chile.jpg" target="_blank" rel="noopener"><img src="icevi-unce-2005-santiago-de-chile.jpg" alt="Fotografía en blanco y negro de Daniel Cangelosi en la Conferencia Subregional de ICEVI y UMCE, Santiago de Chile, octubre de 2005." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>Conferencia Subregional ICEVI · UMCE, Santiago de Chile, 24 al 28 de octubre de 2005</figcaption></figure>
+          <figure><a href="prensa-el-chubut-2005-congreso-santiago.jpg" target="_blank" rel="noopener"><img src="prensa-el-chubut-2005-congreso-santiago.jpg" alt="Recorte del Diario El Chubut del 16 de octubre de 2005: Daniel Cangelosi viaja al congreso de ICEVI en Santiago de Chile." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"Docente de Esquel estará presente en congreso internacional sobre discapacidad visual" · Diario El Chubut, 16/10/2005</figcaption></figure>
+          <figure><a href="prensa-paginas-del-sur-2006-kuala-lumpur.jpg" target="_blank" rel="noopener"><img src="prensa-paginas-del-sur-2006-kuala-lumpur.jpg" alt="Recorte de Páginas del Sur de agosto de 2006 sobre la participación de Daniel Cangelosi en la 12.ª Conferencia Mundial de ICEVI." loading="lazy" decoding="async"><span class="sr-only"> (se abre en una pestaña nueva)</span></a><figcaption>"De Esquel a Kuala Lumpur" · Páginas del Sur, 22 al 24/08/2006</figcaption></figure>
+        </div>
       </div>
     </details>
 
@@ -1247,32 +1320,84 @@
       <div class="gal-caption">Investigación sobre creencias y actitudes de los profesores acerca del uso de la Inteligencia Artificial en Colombia</div>
     </div>
     <div class="gal-item">
-      <img src="conferencia-en-universidad-del-congreso-mendoza.jpg" alt="Conferencia en Universidad del Congreso, Mendoza" loading="lazy" decoding="async">
-      <div class="gal-caption">Universidad del Congreso · Mendoza</div>
+      <img src="congreso-fundacion-bologna-universidad-de-congreso.jpg" alt="El Dr. Daniel Cangelosi Sánchez dicta una conferencia en la Universidad de Congreso, Mendoza, en un congreso organizado por la Fundación Bologna." loading="lazy" decoding="async">
+      <div class="gal-caption">Congreso organizado por la Fundación Bologna · Universidad de Congreso · Mendoza</div>
     </div>
         <div class="gal-item">
-      <img src="reconocimiento-en-italia-por-el-libro-inclusion-educativa-en.jpg" alt="Reconocimiento en Italia por el libro Inclusión Educativa entre el apoyo y la negación" loading="lazy" decoding="async">
+      <img src="reconocimiento-italia-entrega-placa-2025.jpg" alt="Reconocimiento en Italia por el libro Inclusión Educativa entre el apoyo y la negación" loading="lazy" decoding="async">
       <div class="gal-caption">Distinción 2025 · Reconocimiento en Italia por el libro Inclusión educativa: entre el apoyo y la negación</div>
     </div>
         <div class="gal-item">
       <img src="entrevista-televisiva-en-italia.jpg" alt="Entrevista televisiva en Italia" loading="lazy" decoding="async">
-      <div class="gal-caption">Entrevista televisiva · Italia</div>
+      <div class="gal-caption">Entrevista en radio y televisión · Italia, 2025</div>
     </div>
         <div class="gal-item">
       <img src="conferencia-internacional-en-kuala-lumpur.jpg" alt="Conferencia internacional en Kuala Lumpur" style="object-position:center 15%;" loading="lazy" decoding="async">
       <div class="gal-caption">Conferencia Internacional · Kuala Lumpur</div>
     </div>
-        <div class="gal-item">
-      <img src="trabajo-con-organizaciones-en-venezuela.jpg" alt="Trabajo con organizaciones en Venezuela" loading="lazy" decoding="async">
-      <div class="gal-caption">Trabajo en terreno · Venezuela</div>
+        <div class="gal-item grande">
+      <img src="reunion-con-docentes-en-argentina.jpg" alt="El Dr. Daniel Cangelosi Sánchez en una reunión de trabajo con docentes de una escuela de La Pampa, como consultor de Perkins." loading="lazy" decoding="async">
+      <div class="gal-caption">Asesoría en escuelas · La Pampa · Perkins</div>
     </div>
         <div class="gal-item">
-      <img src="reunion-con-docentes-en-argentina.jpg" alt="Reunión con docentes en Argentina" loading="lazy" decoding="async">
-      <div class="gal-caption">Formación docente · Argentina</div>
+      <img src="mexico-libro-inclusion-educativa-1.jpg" alt="El Dr. Daniel Cangelosi Sánchez junto a una lectora con su libro Inclusión educativa: entre el apoyo y la negación, en México." style="object-position:center 25%;" loading="lazy" decoding="async">
+      <div class="gal-caption">México, 2025 · Inclusión educativa: entre el apoyo y la negación</div>
+    </div>
+        <div class="gal-item">
+      <img src="mexico-libro-inclusion-educativa-2.jpg" alt="El Dr. Daniel Cangelosi Sánchez junto a una lectora con su libro Inclusión educativa: entre el apoyo y la negación, en México." style="object-position:center 15%;" loading="lazy" decoding="async">
+      <div class="gal-caption">México, 2025 · Con lectores del libro</div>
     </div>
     <div class="gal-item ancha libre">
       <img src="conferencista-en-el-10-o-congreso-multidisciplinario-de-educ.jpg" alt="Conferencista en el 10.º Congreso Multidisciplinario de Educación Especial, Puebla, México" loading="lazy" decoding="async">
       <div class="gal-caption">Puebla, México, 2025 · Conferencista en el 10.º Congreso de Educación Especial</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-la-pampa-reunion-de-trabajo.jpg" alt="El Dr. Daniel Cangelosi Sánchez en una reunión de trabajo con docentes de una escuela de La Pampa, como consultor de Perkins." loading="lazy" decoding="async">
+      <div class="gal-caption">Asesoría en escuelas · La Pampa · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-la-pampa-colegio-olga-cossettini-guatrache.jpg" alt="El Dr. Daniel Cangelosi Sánchez con docentes del Colegio Secundario Olga Cossettini, Guatraché, La Pampa." loading="lazy" decoding="async">
+      <div class="gal-caption">Colegio Secundario Olga Cossettini · Guatraché, La Pampa · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-la-pampa-escuela-de-apoyo-a-la-inclusion.jpg" alt="El Dr. Daniel Cangelosi Sánchez con el equipo de una Escuela de Apoyo a la Inclusión, La Pampa." loading="lazy" decoding="async">
+      <div class="gal-caption">Escuela de Apoyo a la Inclusión · La Pampa · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-la-pampa-educacion-inclusiva.jpg" alt="El Dr. Daniel Cangelosi Sánchez con el equipo de Educación Inclusiva de La Pampa." loading="lazy" decoding="async">
+      <div class="gal-caption">Con Educación Inclusiva · La Pampa · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-salta-escuela.jpg" alt="El Dr. Daniel Cangelosi Sánchez con docentes de una escuela de Salta, como consultor de Perkins." style="object-position:center 30%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Visita a escuelas · Salta · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-salta-capacitacion-250-docentes.jpg" alt="El Dr. Daniel Cangelosi Sánchez dicta una capacitación para 250 docentes en Salta." style="object-position:center center;" loading="lazy" decoding="async">
+      <div class="gal-caption">Capacitación para 250 docentes · Salta · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="conferencia-fundacion-bologna-mendoza.jpg" alt="Vista del auditorio durante la conferencia del Dr. Daniel Cangelosi Sánchez en las Jornadas de inclusión de la Fundación Bologna, Mendoza." style="object-position:center 40%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Jornadas de inclusión · Fundación Bologna · Mendoza</div>
+    </div>
+    <div class="gal-item">
+      <img src="panel-ciudades-del-bienestar-mercociudades-mendoza.jpg" alt="El Dr. Daniel Cangelosi Sánchez en el panel Ciudades del Bienestar, organizado con Mercociudades y la Ciudad de Mendoza." style="object-position:center 55%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Panel Ciudades del Bienestar · Mercociudades · Mendoza, 2024</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-salta-reunion-de-trabajo.jpg" alt="El Dr. Daniel Cangelosi Sánchez en una reunión de trabajo de Perkins School for the Blind en Salta." style="object-position:center 40%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Reunión de trabajo · Salta · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-salta-hogar-escuela-corina-lona.jpg" alt="El Dr. Daniel Cangelosi Sánchez frente al Hogar Escuela para Ciegos &quot;Corina Lona&quot;, Salta." style="object-position:center 45%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Hogar Escuela para Ciegos &quot;Corina Lona&quot; · Salta · Perkins</div>
+    </div>
+    <div class="gal-item">
+      <img src="perkins-salta-ministerio-de-educacion.jpg" alt="El Dr. Daniel Cangelosi Sánchez en una reunión con autoridades del Ministerio de Educación de Salta." style="object-position:center 40%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Reunión con el Ministerio de Educación de Salta · Perkins, 2023</div>
+    </div>
+    <div class="gal-item">
+      <img src="supervision-escuelas-especiales-region-iv-trelew.jpg" alt="El Dr. Daniel Cangelosi Sánchez, como supervisor escolar, junto a directoras y directores de escuelas especiales de la Región IV, Trelew, Chubut." style="object-position:20% 40%;" loading="lazy" decoding="async">
+      <div class="gal-caption">Supervisión de escuelas especiales · Región IV, Trelew · Chubut</div>
     </div>
   </div>
       </div>
@@ -1330,10 +1455,11 @@
       <div class="libro-titulo">La integración del niño<br>discapacitado visual</div>
       <div class="libro-editorial">Noveduc · 2006 · ISBN 978-987-538-176-6</div>
     </div>
-    <!-- PENDIENTE 4: pie de la foto de la presentación (lugar y fecha) -->
-    <figure class="foto-real">
-      <img src="presentacion_libro_inclusion.jpg" alt="El Dr. Daniel Cangelosi Sánchez presenta su libro Inclusión educativa: entre el apoyo y la negación junto a un panel." width="1200" height="600" loading="lazy" decoding="async">
-    </figure>
+      <div class="video-ig video-libro">
+      <p class="video-tit">Presentación de mi libro <cite>Inclusión educativa: entre el apoyo y la negación</cite>.</p>
+      <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F902406888443286&amp;show_text=false" title="Video de presentación del libro (Facebook)" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe>
+      <p><a href="https://www.facebook.com/reel/902406888443286" target="_blank" rel="noopener">Ver el video en Facebook<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+    </div>
   </div>
   <div class="libros-cta">
     <a href="https://payhip.com/EditorialCangelosiSanchez" target="_blank" rel="noopener" class="btn solido">Visitar la tienda editorial <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
