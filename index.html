@@ -448,6 +448,11 @@
     footer .social-links a { width:34px; height:34px; border-color:rgba(242,239,231,0.28); color:rgba(242,239,231,0.7); }
     footer .social-links svg { width:15px; height:15px; }
 
+    .aviso-priv { max-width:860px; margin:2.5rem auto 0; text-align:left; border-top:1px solid rgba(255,255,255,0.35); padding-top:1rem; font-family:var(--sans); }
+    .aviso-priv summary { cursor:pointer; color:var(--papel); font-weight:600; font-size:0.95rem; }
+    #contacto .aviso-priv p { color:rgba(255,255,255,0.85); font-size:0.88rem; line-height:1.55; margin:0.8rem 0 0; }
+    .aviso-priv a, #contacto .privacidad a { color:inherit; text-decoration:underline; }
+
     footer { background:#061220; color:rgba(242,239,231,0.5); text-align:center; padding:1.4rem; font-family:var(--sans); font-size:0.73rem; letter-spacing:0.06em; }
     footer a { color:rgba(242,239,231,0.72); text-decoration:none; }
     footer a:hover { color:var(--papel); }
@@ -760,7 +765,6 @@
     <p>Hoy uno esa experiencia con la gestión de la inteligencia artificial. Me formé en la norma ISO/IEC 42001 y acompaño a organizaciones a usar la IA con método. Soy investigador colaborador en CENIA (Chile), director de tesis doctorales en la Universidad de Cartagena (Colombia), profesor asociado en la Universidad de la Marina Mercante y presidente de la Fundación SalEduDis. Vivo en Mendoza, Argentina.</p>
   </div>
   <p class="bio-orcid"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
-  <!-- PENDIENTE 5: retrato_blanco.jpg (alt: "Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." · leyenda: "Imagen generada con IA.") -->
 
   <p class="ver-trayectoria"><a href="#trayectoria">Ver mi trayectoria completa ↓</a></p>
 </section>
@@ -830,13 +834,12 @@
   </div>
 </section>
 
-<!-- 4. POR QUÉ CONFIAR (PENDIENTE 1: título A hasta confirmación; alternativas B "Experiencia que se traduce en resultados", C "Por qué confiar en este método") -->
+<!-- 4. POR QUÉ CONFIAR -->
 <section id="confianza">
   <h2>Lo que respalda cada propuesta</h2>
   <ul class="tarjetas cinco">
     <li class="tarjeta"><p class="dato-t">Diplomado en Gestión de IA ISO/IEC 42001:2023 y Formación como Auditor Interno ISO/IEC 42001:2023 (G-CERTi LATAM, 2026)</p><p>Trabajo con la norma internacional, no con recetas propias.</p></li>
     <li class="tarjeta"><p class="dato-t">Doctor en Educación (Universidad Católica de Córdoba, 2023)</p><p>Cada diagnóstico se apoya en método y en evidencia, no en impresiones.</p></li>
-    <!-- PENDIENTE 2: nombre oficial del programa con la UCC -->
     <li class="tarjeta"><p class="dato-t">Programa de IA para empresarios con la Universidad Católica de Córdoba (Río Cuarto) e Instituto Legal Tech (UCC)</p><p>Conozco las preguntas y los tiempos de un directivo de empresa.</p></li>
     <li class="tarjeta"><p class="dato-t">260 acciones formativas en 40 años</p><p>Sé formar equipos de adultos para que apliquen lo que aprenden.</p></li>
     <li class="tarjeta"><p class="dato-t">Trabajo con instituciones de 19 países</p><p>Adapto cada propuesta a la realidad de su organización.</p></li>
@@ -877,7 +880,6 @@
     </article>
   </div>
   </div>
-  <!-- PENDIENTE 8: sección "Casos" cuando termine el primer cliente piloto -->
   <div class="logos-banda" role="region" aria-labelledby="logos-h">
     <h3 class="logos-h" id="logos-h">Instituciones que confiaron en mi trabajo</h3>
     <button type="button" class="carrusel-pausa" id="carrusel-pausa" aria-pressed="false">Pausar logos</button>
@@ -1181,7 +1183,6 @@
       <div class="desplegable-cuerpo">
         <p class="medio-nuevo">Entrevista sobre gestión de IA e ISO/IEC 42001 en Sin Libreto Producciones, FM 94.7 Rivadavia, Río Cuarto (diciembre de 2026).</p>
         <p class="medio-nuevo">Ministerio de Educación de Salta, parte de prensa (abril de 2023): reunión de trabajo con el Ministro de Educación y la Coordinación de Educación Especial, como parte del equipo de Perkins. <a href="https://www.edusalta.gov.ar/index.php/informacion/partes-de-prensa/7975-el-gobierno-fortalece-la-inclusion-escolar-de-alumnos-con-discapacidad-multiple" target="_blank" rel="noopener">Leer la nota<span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
-        <!-- PENDIENTE 3: pie de la foto de televisión (programa y fecha) -->
         <div class="medios-tv">
           <figure class="foto-real">
             <img src="entrevista-televisiva-en-italia.jpg" alt="El Dr. Daniel Cangelosi Sánchez durante una entrevista sobre inclusión educativa realizada en Italia." loading="lazy" decoding="async">
@@ -1453,8 +1454,9 @@
       <p>Un libro para decidir qué problemas de su empresa vale la pena resolver con IA, antes de elegir herramientas.</p>
       <p class="estado">En preparación, prevista 2027.</p>
       <div><button type="button" class="btn solido" id="aviso-abrir" aria-expanded="false" aria-controls="form-aviso">Avíseme cuando salga</button></div>
-      <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST" -->
       <form class="form-breve" id="form-aviso" hidden novalidate data-asunto="Aviso libro: Primero el problema, después la tecnología">
+        <input type="hidden" name="_subject" value="Aviso libro: Primero el problema, después la tecnología">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="origen" value="aviso libro">
         <div class="form-resumen" role="alert"></div>
         <div class="campo">
@@ -1463,7 +1465,7 @@
           <span class="err" id="aviso-email-err"></span>
         </div>
         <button type="submit" class="btn solido">Avíseme cuando salga</button>
-        <p class="privacidad">Uso su email solo para enviarle este material y novedades. Puede darse de baja cuando quiera.</p>
+        <p class="privacidad">Uso su email solo para enviarle este material y novedades. Puede darse de baja cuando quiera. <a href="#privacidad">Cómo trato sus datos</a>.</p>
       </form>
     </div>
   </article>
@@ -1506,8 +1508,9 @@
   <h2>¿Su organización ya usa IA o está por empezar?</h2>
   <p class="bajada">Cuénteme el sector, el tamaño de su equipo y qué le preocupa: el uso que hacen hoy, los riesgos, la capacitación o la certificación. Le respondo en 72 horas hábiles.</p>
   <div class="contacto-grid">
-    <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST"; mientras tanto se envía por correo -->
     <form id="form-contacto" novalidate data-asunto="Consulta desde cangelosisanchez.com">
+        <input type="hidden" name="_subject" value="Consulta desde cangelosisanchez.com">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-resumen" role="alert"></div>
       <div class="dos-col">
         <div class="campo"><label for="c-nombre">Nombre y apellido</label><input id="c-nombre" name="nombre" required autocomplete="name" aria-describedby="c-nombre-err"><span class="err" id="c-nombre-err"></span></div>
@@ -1530,7 +1533,7 @@
       </fieldset>
       <div class="campo"><label for="c-msj">Mensaje</label><textarea id="c-msj" name="mensaje" rows="4"></textarea></div>
       <button type="submit" class="btn solido">Enviar consulta</button>
-      <p class="privacidad">Uso sus datos solo para responder esta consulta.</p>
+      <p class="privacidad">Uso sus datos solo para responder esta consulta. <a href="#privacidad">Cómo trato sus datos</a>.</p>
     </form>
     <div>
       <ul class="canales">
@@ -1554,11 +1557,21 @@
   </div>
     </div>
   </div>
+  <details class="aviso-priv" id="privacidad">
+    <summary>Privacidad y protección de datos</summary>
+    <p><strong>Responsable.</strong> Dr. Daniel Horacio Cangelosi Sánchez, Mendoza, Argentina. Contacto: <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a>.</p>
+    <p><strong>Finalidad.</strong> Los datos del formulario de consulta se usan solo para responderla. El email del aviso del libro se usa solo para enviarle ese material y novedades. Ambos se guardan en un archivo a cargo del responsable.</p>
+    <p><strong>Quién los recibe.</strong> El responsable. Intervienen como proveedores técnicos Formspree (recepción del formulario) y Google (correo electrónico), que pueden almacenar los datos fuera de la Argentina.</p>
+    <p><strong>Datos obligatorios.</strong> En la consulta: nombre, organización y cargo, y email. En el aviso del libro: email. Los demás son optativos. Sin los obligatorios, o si son inexactos, no podré responderle. No incluya datos de salud ni otra información sensible en el mensaje.</p>
+    <p><strong>Sus derechos.</strong> Puede pedir el acceso, la rectificación o la supresión de sus datos, o darse de baja de los envíos, escribiendo a ese email. El acceso es gratuito a intervalos no inferiores a seis meses, salvo interés legítimo acreditado (Ley 25.326, art. 14, inc. 3).</p>
+    <p><strong>Órgano de control.</strong> La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.</p>
+    <p><strong>Contenido de terceros.</strong> La página muestra videos de Facebook e Instagram y usa fuentes de Google. Esos servicios pueden recibir datos técnicos de su navegador, como la dirección IP.</p>
+  </details>
 </section>
 </main>
 
 <footer>
-  <p>© 2026 Dr. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina · <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a></p>
+  <p>© 2026 Dr. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina · <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a> · <a href="#privacidad">Privacidad</a></p>
 </footer>
 
 <!-- CONTACTO FLOTANTE -->
@@ -1721,6 +1734,7 @@
 (function(){
   var MSG = { req:'Complete este campo.', mail:'Escriba un email válido.', resumen:'Revise los campos marcados.' };
   var DEST = 'cangelosisanchez@gmail.com';
+  var FORMSPREE = 'xeakrdqq';
   function validar(form){
     var malos = [];
     form.querySelectorAll('[required]').forEach(function(c){
@@ -1733,11 +1747,11 @@
     return !malos.length;
   }
   function enviar(form){
-    if (form.getAttribute('action')) { form.submit(); return; }
+    if (FORMSPREE) { form.method = 'POST'; form.action = 'https://formspree.io/f/' + FORMSPREE; form.submit(); return; }
     var lineas = [];
     form.querySelectorAll('input, select, textarea').forEach(function(c){
       if (c.type === 'checkbox' && !c.checked) return;
-      if (!c.value) return;
+      if (!c.value || c.name.charAt(0) === '_') return;
       var lbl = c.type === 'hidden' ? c.name : (c.type === 'checkbox' ? form.querySelector('legend').textContent : (form.querySelector('label[for="' + c.id + '"]') || {}).textContent);
       lineas.push(lbl + ': ' + c.value);
     });
@@ -1747,6 +1761,8 @@
     var f = document.getElementById(id); if (!f) return;
     f.addEventListener('submit', function(e){ e.preventDefault(); if (validar(f)) enviar(f); });
   });
+  document.querySelectorAll('a[href="#privacidad"]').forEach(function(a){ a.addEventListener('click', function(){ document.getElementById('privacidad').open = true; }); });
+  if (location.hash === '#privacidad') document.getElementById('privacidad').open = true;
   var ab = document.getElementById('aviso-abrir'), fa = document.getElementById('form-aviso');
   if (ab && fa) ab.addEventListener('click', function(){ var si = fa.hidden; fa.hidden = !si; ab.setAttribute('aria-expanded', si ? 'true' : 'false'); if (si) document.getElementById('aviso-email').focus(); });
 })();

@@ -448,6 +448,11 @@
     footer .social-links a { width:34px; height:34px; border-color:rgba(242,239,231,0.28); color:rgba(242,239,231,0.7); }
     footer .social-links svg { width:15px; height:15px; }
 
+    .aviso-priv { max-width:860px; margin:2.5rem auto 0; text-align:left; border-top:1px solid rgba(255,255,255,0.35); padding-top:1rem; font-family:var(--sans); }
+    .aviso-priv summary { cursor:pointer; color:var(--papel); font-weight:600; font-size:0.95rem; }
+    #contacto .aviso-priv p { color:rgba(255,255,255,0.85); font-size:0.88rem; line-height:1.55; margin:0.8rem 0 0; }
+    .aviso-priv a, #contacto .privacidad a { color:inherit; text-decoration:underline; }
+
     footer { background:#061220; color:rgba(242,239,231,0.5); text-align:center; padding:1.4rem; font-family:var(--sans); font-size:0.73rem; letter-spacing:0.06em; }
     footer a { color:rgba(242,239,231,0.72); text-decoration:none; }
     footer a:hover { color:var(--papel); }
@@ -760,7 +765,6 @@
     <p>Oggi unisco questa esperienza alla gestione dell'intelligenza artificiale. Mi sono formato sulla norma ISO/IEC 42001 e accompagno le organizzazioni a usare l'IA con metodo. Sono ricercatore collaboratore presso il CENIA (Cile), direttore di tesi di dottorato presso la Universidad de Cartagena (Colombia), professore associato presso la Universidad de la Marina Mercante e presidente della Fundación SalEduDis. Vivo a Mendoza, in Argentina.</p>
   </div>
   <p class="bio-orcid"><a class="orcid-link" href="https://orcid.org/0000-0002-5291-5750" target="_blank" rel="noopener"><b aria-hidden="true">iD</b>ORCID · 0000-0002-5291-5750<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
-  <!-- PENDIENTE 5: retrato_blanco.jpg (alt: "Retrato del Dr. Daniel Cangelosi Sánchez generado con inteligencia artificial a partir de fotografías reales." · leyenda: "Imagen generada con IA.") -->
 
   <p class="ver-trayectoria"><a href="#trayectoria">Veda il mio percorso completo ↓</a></p>
 </section>
@@ -830,13 +834,12 @@
   </div>
 </section>
 
-<!-- 4. POR QUÉ CONFIAR (PENDIENTE 1: título A hasta confirmación; alternativas B "Experiencia que se traduce en resultados", C "Por qué confiar en este método") -->
+<!-- 4. POR QUÉ CONFIAR -->
 <section id="confianza">
   <h2>Ciò che sostiene ogni proposta</h2>
   <ul class="tarjetas cinco">
     <li class="tarjeta"><p class="dato-t">Diploma in Gestione dell'IA ISO/IEC 42001:2023 e formazione come Auditor Interno ISO/IEC 42001:2023 (G-CERTi LATAM, 2026)</p><p>Lavoro con la norma internazionale, non con ricette proprie.</p></li>
     <li class="tarjeta"><p class="dato-t">Dottorato in Educazione (Universidad Católica de Córdoba, 2023)</p><p>Ogni diagnosi si basa su metodo ed evidenze, non su impressioni.</p></li>
-    <!-- PENDIENTE 2: nombre oficial del programa con la UCC -->
     <li class="tarjeta"><p class="dato-t">Programma di IA per imprenditori con la Universidad Católica de Córdoba (Río Cuarto) e l'Instituto Legal Tech (UCC)</p><p>Conosco le domande e i tempi di un dirigente d'impresa.</p></li>
     <li class="tarjeta"><p class="dato-t">260 attività formative in 40 anni</p><p>So formare team di adulti perché applichino ciò che imparano.</p></li>
     <li class="tarjeta"><p class="dato-t">Lavoro con istituzioni di 19 paesi</p><p>Adatto ogni proposta alla realtà della Sua organizzazione.</p></li>
@@ -877,7 +880,6 @@
     </article>
   </div>
   </div>
-  <!-- PENDIENTE 8: sección "Casos" cuando termine el primer cliente piloto -->
   <div class="logos-banda" role="region" aria-labelledby="logos-h">
     <h3 class="logos-h" id="logos-h">Istituzioni che hanno dato fiducia al mio lavoro</h3>
     <button type="button" class="carrusel-pausa" id="carrusel-pausa" aria-pressed="false">Metti in pausa i loghi</button>
@@ -1181,7 +1183,6 @@
       <div class="desplegable-cuerpo">
         <p class="medio-nuevo">Intervista sulla gestione dell'IA e la ISO/IEC 42001 per Sin Libreto Producciones, FM 94.7 Rivadavia, Río Cuarto (dicembre 2026).</p>
         <p class="medio-nuevo">Ministero dell'Istruzione di Salta, comunicato stampa (aprile 2023): riunione di lavoro con il Ministro dell'Istruzione e il Coordinamento di Educazione Speciale, come parte del team di Perkins. <a href="https://www.edusalta.gov.ar/index.php/informacion/partes-de-prensa/7975-el-gobierno-fortalece-la-inclusion-escolar-de-alumnos-con-discapacidad-multiple" target="_blank" rel="noopener">Leggi la nota (in spagnolo)<span class="sr-only"> (si apre in una nuova scheda)</span></a></p>
-        <!-- PENDIENTE 3: pie de la foto de televisión (programa y fecha) -->
         <div class="medios-tv">
           <figure class="foto-real">
             <img src="entrevista-televisiva-en-italia.jpg" alt="Il Dott. Daniel Cangelosi Sánchez durante un'intervista sull'educazione inclusiva realizzata in Italia." loading="lazy" decoding="async">
@@ -1453,8 +1454,9 @@
       <p>Un libro per decidere quali problemi della Sua impresa vale la pena risolvere con l'IA, prima di scegliere gli strumenti.</p>
       <p class="estado">In preparazione, uscita prevista nel 2027.</p>
       <div><button type="button" class="btn solido" id="aviso-abrir" aria-expanded="false" aria-controls="form-aviso">Mi avvisi quando esce</button></div>
-      <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST" -->
       <form class="form-breve" id="form-aviso" hidden novalidate data-asunto="Aviso libro: Primero el problema, después la tecnología">
+        <input type="hidden" name="_subject" value="Aviso libro: Primero el problema, después la tecnología">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="origen" value="aviso libro">
         <div class="form-resumen" role="alert"></div>
         <div class="campo">
@@ -1463,7 +1465,7 @@
           <span class="err" id="aviso-email-err"></span>
         </div>
         <button type="submit" class="btn solido">Mi avvisi quando esce</button>
-        <p class="privacidad">Uso il Suo indirizzo email solo per inviarLe questo materiale e aggiornamenti. Può cancellarsi quando vuole.</p>
+        <p class="privacidad">Uso il Suo indirizzo email solo per inviarLe questo materiale e aggiornamenti. Può cancellarsi quando vuole. <a href="#privacidad">Come tratto i Suoi dati</a>.</p>
       </form>
     </div>
   </article>
@@ -1506,8 +1508,9 @@
   <h2>La Sua organizzazione usa già l'IA o sta per iniziare?</h2>
   <p class="bajada">Mi indichi il settore, la dimensione del Suo team e cosa La preoccupa: l'uso attuale, i rischi, la formazione o la certificazione. Le rispondo entro 72 ore lavorative.</p>
   <div class="contacto-grid">
-    <!-- PENDIENTE 6: reemplazar por action="https://formspree.io/f/XXXX" method="POST"; mientras tanto se envía por correo -->
     <form id="form-contacto" novalidate data-asunto="Richiesta da cangelosisanchez.com">
+        <input type="hidden" name="_subject" value="Richiesta da cangelosisanchez.com">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-resumen" role="alert"></div>
       <div class="dos-col">
         <div class="campo"><label for="c-nombre">Nome e cognome</label><input id="c-nombre" name="nombre" required autocomplete="name" aria-describedby="c-nombre-err"><span class="err" id="c-nombre-err"></span></div>
@@ -1530,7 +1533,7 @@
       </fieldset>
       <div class="campo"><label for="c-msj">Messaggio</label><textarea id="c-msj" name="mensaje" rows="4"></textarea></div>
       <button type="submit" class="btn solido">Invii la richiesta</button>
-      <p class="privacidad">Uso i Suoi dati solo per rispondere a questa richiesta.</p>
+      <p class="privacidad">Uso i Suoi dati solo per rispondere a questa richiesta. <a href="#privacidad">Come tratto i Suoi dati</a>.</p>
     </form>
     <div>
       <ul class="canales">
@@ -1554,11 +1557,21 @@
   </div>
     </div>
   </div>
+  <details class="aviso-priv" id="privacidad">
+    <summary>Privacy e protezione dei dati</summary>
+    <p><strong>Titolare.</strong> Dott. Daniel Horacio Cangelosi Sánchez, Mendoza, Argentina. Contatto: <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a>.</p>
+    <p><strong>Finalità.</strong> I dati del modulo di richiesta sono usati solo per rispondere. L'indirizzo email lasciato per l'avviso sul libro è usato solo per inviarLe quel materiale e aggiornamenti. Entrambi sono conservati in un archivio a cura del titolare.</p>
+    <p><strong>Chi li riceve.</strong> Il titolare. Intervengono come fornitori tecnici Formspree (ricezione del modulo) e Google (posta elettronica), che possono conservare i dati fuori dall'Argentina.</p>
+    <p><strong>Dati obbligatori.</strong> Per la richiesta: nome, organizzazione e ruolo, ed email. Per l'avviso sul libro: email. Gli altri sono facoltativi. Senza i dati obbligatori, o se sono inesatti, non potrò risponderLe. Non inserisca nel messaggio dati sulla salute o altre informazioni sensibili.</p>
+    <p><strong>I Suoi diritti.</strong> Può chiedere l'accesso, la rettifica o la cancellazione dei Suoi dati, o cancellarsi dagli invii, scrivendo a quell'indirizzo email. L'accesso è gratuito a intervalli non inferiori a sei mesi, salvo interesse legittimo comprovato (Legge argentina 25.326, art. 14, comma 3).</p>
+    <p><strong>Autorità di controllo.</strong> L'Agenzia per l'accesso all'informazione pubblica (Agencia de Acceso a la Información Pública), organo di controllo della Legge argentina 25.326, riceve le segnalazioni e i reclami di chi subisce una lesione dei propri diritti per violazione delle norme sulla protezione dei dati personali.</p>
+    <p><strong>Contenuti di terzi.</strong> La pagina mostra video di Facebook e Instagram e usa i font di Google. Questi servizi possono ricevere dati tecnici dal Suo browser, come l'indirizzo IP.</p>
+  </details>
 </section>
 </main>
 
 <footer>
-  <p>© 2026 Dott. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina · <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a></p>
+  <p>© 2026 Dott. Daniel Horacio Cangelosi Sánchez · Mendoza, Argentina · <a href="mailto:cangelosisanchez@gmail.com">cangelosisanchez@gmail.com</a> · <a href="#privacidad">Privacy</a></p>
 </footer>
 
 <!-- CONTACTO FLOTANTE -->
@@ -1721,6 +1734,7 @@
 (function(){
   var MSG = { req:'Compili questo campo.', mail:'Inserisca un indirizzo email valido.', resumen:'Controlli i campi evidenziati.' };
   var DEST = 'cangelosisanchez@gmail.com';
+  var FORMSPREE = 'xeakrdqq';
   function validar(form){
     var malos = [];
     form.querySelectorAll('[required]').forEach(function(c){
@@ -1733,11 +1747,11 @@
     return !malos.length;
   }
   function enviar(form){
-    if (form.getAttribute('action')) { form.submit(); return; }
+    if (FORMSPREE) { form.method = 'POST'; form.action = 'https://formspree.io/f/' + FORMSPREE; form.submit(); return; }
     var lineas = [];
     form.querySelectorAll('input, select, textarea').forEach(function(c){
       if (c.type === 'checkbox' && !c.checked) return;
-      if (!c.value) return;
+      if (!c.value || c.name.charAt(0) === '_') return;
       var lbl = c.type === 'hidden' ? c.name : (c.type === 'checkbox' ? form.querySelector('legend').textContent : (form.querySelector('label[for="' + c.id + '"]') || {}).textContent);
       lineas.push(lbl + ': ' + c.value);
     });
@@ -1747,6 +1761,8 @@
     var f = document.getElementById(id); if (!f) return;
     f.addEventListener('submit', function(e){ e.preventDefault(); if (validar(f)) enviar(f); });
   });
+  document.querySelectorAll('a[href="#privacidad"]').forEach(function(a){ a.addEventListener('click', function(){ document.getElementById('privacidad').open = true; }); });
+  if (location.hash === '#privacidad') document.getElementById('privacidad').open = true;
   var ab = document.getElementById('aviso-abrir'), fa = document.getElementById('form-aviso');
   if (ab && fa) ab.addEventListener('click', function(){ var si = fa.hidden; fa.hidden = !si; ab.setAttribute('aria-expanded', si ? 'true' : 'false'); if (si) document.getElementById('aviso-email').focus(); });
 })();
